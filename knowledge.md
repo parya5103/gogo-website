@@ -231,3 +231,11 @@ Last verified: 2026-11-27
 - Sarkari Sarthi PR #256 head `9eb7cc88107a0a62a369a614a0cb2bd3b805ad23`: Daily Job Fetch and Deploy, Security scan and CodeQL all complete with success.
 - PikaNews PR #100 head `d69429d540a9f5df3a4bb1d7e498864fdd7aa5af`: CI, Security scan and CodeQL all complete with success.
 - Live MP Government Jobs URL was rechecked and still returned 404 before any merge/deployment. It must be rechecked after the approved PR #172 change is integrated and the product sync workflow completes.
+
+
+## Follow-up full-site audit and CI repair (2026-11-29)
+- A fresh OpenSEO crawl/Lighthouse audit was started for https://gogocompany.in/ (audit ID 5bebad72-fd0b-4893-b3cd-cf181c619b7d; 33 discovered URLs at last poll). It was still running at the time of this note; do not report findings as complete until the audit reaches a terminal status and issue/page/Lighthouse reports are read.
+- Post-sync responsive regression succeeded on GoGo PR #173 head 51fc4b425d68d8ad3c41b8fa362ef9717d25b35c (workflow run 46181270957; artifact responsive-regression-report uploaded). The duplicate push run 46181261356 also passed. The earlier note that responsive was pending is superseded by this result.
+- CI Tests on PR #173 failed for one concrete SEO assertion: ai/index.html meta description was 180 characters, over the regression suite's 160-character AI hub cap. Build and protected-path checks passed; the failing test was the SEO regression suite. A correction is now staged on branch fix/ai-hub-meta-description-ci with description length 157 characters: "Daily global AI news, GPT/Gemini/Claude and open-source model releases, AI tools, API pricing, research, robotics and industry updates with original sources.".
+- Vite emitted a non-fatal dependency-scan shutdown warning during build; the production build and homepage prerender/publish steps completed. Treat this as cleanup candidate, not as the cause of CI failure.
+- PR #173 remains open and must not be merged while CI is red. Re-run CI after the AI description fix; keep documentation status aligned with actual check outcomes.
