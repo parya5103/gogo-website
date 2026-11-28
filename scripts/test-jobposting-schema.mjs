@@ -91,9 +91,17 @@ assert.equal(isIndexableJob({ ...completeIndexableJob, location: null }), false,
 assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: null }), false, "JobPosting pages require a supported employment type");
 assert.equal(isIndexableJob({ ...completeIndexableJob, valid_through: null }), false, "JobPosting pages require a verified future expiry date");
 
-for (const id of ["en_e720d528a5699f9ac7d3cf27f799ce9c", "en_214e74070f15cf22b137f10a8019fbe1"]) {
-  const page = await readFile(new URL("../sarkari-sarthi/job/" + id + "/index.html", import.meta.url), "utf8");
-  assert.match(page, /<meta name="robots" content="noindex,follow">/, "incomplete detail page " + id + " must remain directly accessible but noindex");
-  const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
-  assert.doesNotMatch(sitemap, new RegExp("sarkari-sarthi/job/" + id + "/"), "incomplete detail page " + id + " must be excluded from the product sitemap");
-}
+const incompleteId = "en_e720d528a5699f9ac7d3cf27f799ce9c";
+const incompletePage = await readFile(new URL("../sarkari-sarthi/job/" + incompleteId + "/index.html", import.meta.url), "utf8");
+assert.match(incompletePage, /<meta name="robots" content="noindex,follow">/, "incomplete detail page must remain directly accessible but noindex");
+const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
+assert.doesNotMatch(sitemap, new RegExp("sarkari-sarthi/job/" + incompleteId + "/"), "incomplete detail page must be excluded from the product sitemap");
+
+const verifiedId = "en_214e74070f15cf22b137f10a8019fbe1";
+const verifiedPage = await readFile(new URL("../sarkari-sarthi/job/" + verifiedId + "/index.html", import.meta.url), "utf8");
+assert.match(verifiedPage, /<meta name="robots" content="index,follow,max-image-preview:large">/, "complete official IHMCT detail page must be indexable after persistent SEO enhancement");
+assert.match(verifiedPage, /<link rel="canonical" href="https:\/\/gogocompany\.in\/sarkari-sarthi\/job\/en_214e74070f15cf22b137f10a8019fbe1\/">/, "IHMCT page must retain its GoGo canonical");
+assert.match(verifiedPage, /"@type"\s*:\s*"JobPosting"/, "verified IHMCT page must retain JobPosting JSON-LD");
+assert.match(verifiedPage, /"validThrough"\s*:\s*"2026-11-30T17:00:00\+05:30"/, "JobPosting expiry must match the verified 5 PM IST deadline");
+assert.ok(sitemap.includes("https://gogocompany.in/sarkari-sarthi/job/" + verifiedId + "/"), "verified IHMCT detail page must be included in the product sitemap");
+assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: "OTHER" }), true, "OTHER is a valid schema enum when the official notice does not classify employment type");
