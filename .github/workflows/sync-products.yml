@@ -196,6 +196,40 @@ jobs:
           print(f"MP jobs title sync verified ({len(source_title)} characters): {source_title}")
           PY
 
+          # Preserve indexability, canonical and JobPosting data for the verified IHMCT detail page.
+          python - <<'PY'
+          from pathlib import Path
+          import re
+
+          source_path = Path("src-sarkari/job/en_214e74070f15cf22b137f10a8019fbe1/index.html")
+          central_path = Path("sarkari-sarthi/job/en_214e74070f15cf22b137f10a8019fbe1/index.html")
+          sitemap = Path("sarkari-sarthi/sitemap.xml").read_text(encoding="utf-8")
+          source = source_path.read_text(encoding="utf-8")
+          central = central_path.read_text(encoding="utf-8")
+
+          def metadata(document):
+              robots = re.search(r'<meta name="robots" content="([^"]+)"', document, re.I)
+              canonical = re.search(r'<link rel="canonical" href="([^"]+)"', document, re.I)
+              return (robots.group(1).strip() if robots else None,
+                      canonical.group(1).strip() if canonical else None,
+                      '"@type": "JobPosting"' in document)
+
+          source_robots, source_canonical, source_jobposting = metadata(source)
+          central_robots, central_canonical, central_jobposting = metadata(central)
+          if not source_robots or source_robots != central_robots:
+              raise SystemExit(f"IHMCT robots mismatch: source={source_robots!r}, central={central_robots!r}")
+          if not source_canonical or source_canonical != central_canonical:
+              raise SystemExit(f"IHMCT canonical mismatch: source={source_canonical!r}, central={central_canonical!r}")
+          if source_robots == "index,follow":
+              if source_canonical not in sitemap:
+                  raise SystemExit("Indexable IHMCT page is missing from the central sitemap")
+              if not source_jobposting or not central_jobposting:
+                  raise SystemExit("Indexable IHMCT page must retain JobPosting JSON-LD")
+          elif source_canonical in sitemap:
+              raise SystemExit("Noindex IHMCT page must not appear in the central sitemap")
+          print(f"IHMCT source-to-central SEO sync verified: {source_robots}, {source_canonical}")
+          PY
+
           # Sarkari source is now the Sarkari-Sarthi repo's own published
           # gh-pages branch (the previously used lowercase repo no longer
           # exists). Base portal checks: honest manifest error state,
