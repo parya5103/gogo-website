@@ -173,6 +173,28 @@ jobs:
           test -f src-sarkari/mp-government-jobs.html
           test -f sarkari-sarthi/mp-government-jobs.html
           grep -Fq 'https://gogocompany.in/sarkari-sarthi/mp-government-jobs.html' sarkari-sarthi/sitemap.xml
+          # Keep the MP portal directory title within the search snippet limit and
+          # ensure the central copy matches the Sarkari Sarthi published source.
+          python - <<'PY'
+          from pathlib import Path
+          import html
+          import re
+
+          def page_title(path):
+              content = Path(path).read_text(encoding="utf-8")
+              match = re.search(r"<title>(.*?)</title>", content, re.IGNORECASE | re.DOTALL)
+              if not match:
+                  raise SystemExit(f"Missing title in {path}")
+              return html.unescape(match.group(1)).strip()
+
+          source_title = page_title("src-sarkari/mp-government-jobs.html")
+          central_title = page_title("sarkari-sarthi/mp-government-jobs.html")
+          if source_title != central_title:
+              raise SystemExit(f"MP jobs title mismatch: source={source_title!r}, central={central_title!r}")
+          if len(source_title) > 60:
+              raise SystemExit(f"MP jobs title is {len(source_title)} characters; expected <= 60")
+          print(f"MP jobs title sync verified ({len(source_title)} characters): {source_title}")
+          PY
 
           # Sarkari source is now the Sarkari-Sarthi repo's own published
           # gh-pages branch (the previously used lowercase repo no longer
