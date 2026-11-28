@@ -231,3 +231,13 @@ Last verified: 2026-11-27
 - Sarkari Sarthi PR #256 head `9eb7cc88107a0a62a369a614a0cb2bd3b805ad23`: Daily Job Fetch and Deploy, Security scan and CodeQL all complete with success.
 - PikaNews PR #100 head `d69429d540a9f5df3a4bb1d7e498864fdd7aa5af`: CI, Security scan and CodeQL all complete with success.
 - Live MP Government Jobs URL was rechecked and still returned 404 before any merge/deployment. It must be rechecked after the approved PR #172 change is integrated and the product sync workflow completes.
+
+
+## Post-merge product sync and live verification (2026-11-29)
+- The following previously approved PRs are merged: GoGo #170, #171 and #172; Sarkari Sarthi #256; PikaNews #100. Do not describe these as pending.
+- GoGo product sync run #46125869703 completed successfully after the Sarkari Sarthi source update. The MP Government Jobs source-first directory was confirmed live at https://gogocompany.in/sarkari-sarthi/mp-government-jobs.html with HTTP content, title/description, index,follow and a self-canonical URL. The page is an official recruitment-portal directory, not a live vacancy feed.
+- GoGo Pages deployment run #46152850865 completed successfully on 2026-11-28 for commit b849685296d1184def0f8596affb254b2810fc48.
+- Post-sync responsive regression is NOT yet verified. The most recent Responsive regression run found in the checked history was run #1773 / workflow run 46041629432 on 2026-11-27; it failed before the latest product sync. Do not reuse the earlier green responsive result as evidence for the newly synced product payload.
+- The authoritative responsive workflow is .github/workflows/responsive-regression.yml (workflow ID 420018949). It runs on pushes, pull requests, weekly Monday 09:00 IST (03:30 UTC), and workflow_dispatch. The connected GitHub action interface exposes GET/read and rerun operations but no workflow-dispatch write operation; the next scheduled run is Monday 2026-11-30 at 09:00 IST. Confirm its run and inspect the uploaded viewport report for 320/360/390/430px and tablet before closing this verification item.
+- PikaNews scheduled collector cadence remains a monitoring item: the :07/:37 schedule is in place and several recent runs succeeded, but occasional historical failures mean do not promise every scheduled run will execute or every feed will refresh successfully.
+- GSC access remains limited to a three-day finalized sample; no 28-day trend or traffic uplift is established. Continue to avoid claiming organic-click gains without fresh GSC evidence.
