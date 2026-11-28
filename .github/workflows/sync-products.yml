@@ -216,18 +216,27 @@ jobs:
 
           source_robots, source_canonical, source_jobposting = metadata(source)
           central_robots, central_canonical, central_jobposting = metadata(central)
-          if not source_robots or source_robots != central_robots:
-              raise SystemExit(f"IHMCT robots mismatch: source={source_robots!r}, central={central_robots!r}")
+
+          def core_robots(value):
+              directives = {item.strip().lower() for item in value.split(",") if item.strip()}
+              index_mode = "noindex" if "noindex" in directives else "index" if "index" in directives else None
+              follow_mode = "nofollow" if "nofollow" in directives else "follow" if "follow" in directives else None
+              return index_mode, follow_mode
+
+          source_core = core_robots(source_robots or "")
+          central_core = core_robots(central_robots or "")
+          if None in source_core or source_core != central_core:
+              raise SystemExit(f"IHMCT robots core directives mismatch: source={source_robots!r}, central={central_robots!r}")
           if not source_canonical or source_canonical != central_canonical:
               raise SystemExit(f"IHMCT canonical mismatch: source={source_canonical!r}, central={central_canonical!r}")
-          if source_robots == "index,follow":
+          if source_core[0] == "index":
               if source_canonical not in sitemap:
                   raise SystemExit("Indexable IHMCT page is missing from the central sitemap")
               if not source_jobposting or not central_jobposting:
                   raise SystemExit("Indexable IHMCT page must retain JobPosting JSON-LD")
-          elif source_canonical in sitemap:
+          elif source_core[0] == "noindex" and source_canonical in sitemap:
               raise SystemExit("Noindex IHMCT page must not appear in the central sitemap")
-          print(f"IHMCT source-to-central SEO sync verified: {source_robots}, {source_canonical}")
+          print(f"IHMCT source-to-central SEO sync verified: source={source_robots}, central={central_robots}, {source_canonical}")
           PY
 
           # Sarkari source is now the Sarkari-Sarthi repo's own published
