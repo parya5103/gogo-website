@@ -4,7 +4,10 @@ import json,re,math,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parents[1]
 page=(root/"ai/index.html").read_text(encoding="utf-8")
 assert '<title>AI News &amp; Model Updates | GoGo AI Intelligence</title>' in page
-assert 'name="description"' in page and 'name="keywords"' in page
+description=re.search(r'<meta name="description" content="([^"]*)"',page,re.I)
+assert description, "AI hub meta description is required"
+assert 70 <= len(description.group(1)) <= 160, f"AI hub meta description is {len(description.group(1))} chars; expected 70–160"
+assert 'name="keywords"' in page
 assert 'rel="canonical" href="https://gogocompany.in/ai/"' in page
 assert 'application/ld+json' in page and 'CollectionPage' in page
 assert 'id="latest"' in page and 'id="models"' in page and 'id="research"' in page and 'id="tools"' in page

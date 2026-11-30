@@ -91,9 +91,18 @@ assert.equal(isIndexableJob({ ...completeIndexableJob, location: null }), false,
 assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: null }), false, "JobPosting pages require a supported employment type");
 assert.equal(isIndexableJob({ ...completeIndexableJob, valid_through: null }), false, "JobPosting pages require a verified future expiry date");
 
-for (const id of ["en_e720d528a5699f9ac7d3cf27f799ce9c", "en_214e74070f15cf22b137f10a8019fbe1"]) {
-  const page = await readFile(new URL("../sarkari-sarthi/job/" + id + "/index.html", import.meta.url), "utf8");
-  assert.match(page, /<meta name="robots" content="noindex,follow">/, "incomplete detail page " + id + " must remain directly accessible but noindex");
-  const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
-  assert.doesNotMatch(sitemap, new RegExp("sarkari-sarthi/job/" + id + "/"), "incomplete detail page " + id + " must be excluded from the product sitemap");
-}
+const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
+const incompleteId = "en_e720d528a5699f9ac7d3cf27f799ce9c";
+const incompletePage = await readFile(new URL("../sarkari-sarthi/job/" + incompleteId + "/index.html", import.meta.url), "utf8");
+assert.match(incompletePage, /<meta name="robots" content="noindex,follow">/, "thin, unverified Employment News excerpts must remain directly accessible but noindex");
+assert.doesNotMatch(sitemap, new RegExp("sarkari-sarthi/job/" + incompleteId + "/"), "thin, unverified detail pages must be excluded from the product sitemap");
+
+// This Employment News record was subsequently enriched with official
+// notification/application links, complete facts, a verified deadline and
+// a substantial description. The old hard-coded noindex assertion became
+// stale: it now satisfies the central and source indexation gates.
+const verifiedId = "en_214e74070f15cf22b137f10a8019fbe1";
+const verifiedPage = await readFile(new URL("../sarkari-sarthi/job/" + verifiedId + "/index.html", import.meta.url), "utf8");
+assert.match(verifiedPage, /<meta name="robots" content="index,follow,max-image-preview:large">/, "fully verified, complete and current job detail should be indexable");
+assert.match(verifiedPage, /"@type": "JobPosting"/, "eligible verified job detail should carry JobPosting structured data");
+assert.match(sitemap, new RegExp("sarkari-sarthi/job/" + verifiedId + "/"), "eligible verified job detail must be included in the product sitemap");
