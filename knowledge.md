@@ -9,7 +9,7 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 - GoGo PR #178 merged as `8611332c38cacea32ed8fdb30cb058cf5cb769a8`. The AI hub meta description is 157 characters in both `ai/index.html` and `scripts/update-ai-hub.py`; `scripts/test-ai-hub.py` enforces the 70–160 character range. The IHMCT indexing regression expectation was corrected. PR checks, Cubic review (0 issues), responsive tests, security scans and the Pages deployment completed successfully.
 - GoGo PR #179 merged as `8a4f64e3fd3caf993c1618752c35b5cdf053d06f`. It adds the missing JobPosting regression assertion that `employment_type=OTHER` is a valid schema enum when the official notice does not classify the employment type. All PR checks and AI review passed.
 - GoGo PR #177 was closed as superseded. Its remaining unique `OTHER` assertion was carried forward into PR #179; the IHMCT page/sitemap checks are already present on `main`.
-- Sarkari Sarthi PR #254 merged as `6644da18840985940665575cdbcf183ef0caa373`. It adds `overflow-x: clip` to the document body to address residual mobile horizontal overflow. Source tests, Lighthouse, security scans, daily fetch/deploy and health-check succeeded. The published `gh-pages/style.css` contains the body-level clip rule; Pages deployment run #46408445967 succeeded.
+- Sarkari Sarthi PR #256 first shipped the body-level `overflow-x: clip` rule plus the `overflow-x: hidden` fallback in merge `f456d01262534029e032b19d3b1fce5727e576b9`. PR #254 later also merged as `6644da18840985940665575cdbcf183ef0caa373`; its original one-line fix was already present from #256, so it did not add a second distinct behavior. Final `main` and published `gh-pages/style.css` contain one body-level clip rule and the fallback. The later PR #254 source tests, Lighthouse, security scans, daily fetch/deploy and health-check also succeeded; Pages deployment run #46408445967 succeeded.
 - GoGo PR #180 is a comment-only trigger for the existing product-sync workflow, so the latest Sarkari Sarthi `gh-pages` output is copied into GoGo Central immediately instead of waiting for the daily schedule. Do not mark the central copy synced until that workflow run and its Pages deployment succeed.
 
 ### IHMCT verified job record
@@ -220,18 +220,18 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 - PikaNews sitemap audit: committed regular sitemap contains 10 URLs (homepage, three quality-qualified topic hubs and six static trust/legal pages); News sitemap is empty because there is no reviewed original editorial item meeting the author/content/review/date gate. This is intentional, not a sitemap failure. Aggregated third-party article pages remain noindex and excluded.
 - GoGo root `robots.txt` allows crawling and advertises the PikaNews sitemap. PikaNews homepage is explicitly `index,follow` with the correct canonical URL. Search-engine snippets are not authoritative for source markup; direct source inspection confirmed the Editorial & Corrections Policy HTML is correctly structured.
 - Sarkari source manifest still has 324 records (281 marked active, 43 expired) with 238 `secondary_source_only`, 42 `needs_review`, 1 `official_verified` and 43 expired labels. Do not describe the 281 active records as officially verified vacancies.
-- Sarkari's open PR #254 (mobile document overflow) remains separate from #255. The default-branch stylesheet already contains an `overflow-x: clip` guard and a fallback on `html`; recheck its current diff and responsive evidence before deciding whether #254 is still needed. Do not merge or close it automatically.
+- Historical snapshot: PR #254 was still open when this note was written. It was later superseded by merged PR #256 (merge `f456d01262534029e032b19d3b1fce5727e576b9`) and subsequently merged itself as `6644da18840985940665575cdbcf183ef0caa373`; do not treat this old open-PR status as current.
 - Next follow-up: monitor PikaNews scheduled-run cadence, inspect the 10 undated/invalid-date feed records from the latest collector audit without inventing dates, and validate central product sync + published sitemap before claiming every source change is live.
 
 
-- Additional PR #254 detail from the current diff comparison: its head `b4a53d972f00feb3804e784e4455257adb1dac55` adds a distinct `body { overflow-x: clip; }` declaration. Current `main` has the `html` overflow guard and fallback but not this body declaration. PR #254 is one commit ahead and eight commits behind current `main`; rebase/update it before merging, then publish `gh-pages` and rerun the full 320/360/390/430px + tablet responsive matrix. The PR's own Daily Job Fetch and Deploy, Security scan and CodeQL runs passed, but that does not replace the post-publish GoGo responsive test.
+- Historical snapshot: PR #254 head `b4a53d972f00feb3804e784e4455257adb1dac55` proposed the body-level clip declaration. PR #256 subsequently merged the same required behavior plus the unsupported-browser fallback. PR #254 later merged after its source checks; the current stylesheet has one body-level clip declaration, not duplicate rules.
 
 
 ## Follow-up verification — 2026-11-28 (continued)
 - Sarkari Sarthi PR #255 is closed and its MP Government Jobs directory is present on default-branch `main`; latest source workflow checks on head `90dd28fbd68e62db9705cf8ad117076859848e22` completed successfully for Daily Job Fetch and Deploy, Security scan and CodeQL.
 - PikaNews PR #99 is closed; the default-branch collector cron is `7,37 * * * *`. PikaNews PR #100 records the verified sitemap and indexation audit; its CI, CodeQL and Security scan all passed on head `d69429d540a9f5df3a4bb1d7e498864fdd7aa5af`. The News sitemap remains empty by design until reviewed original editorial qualifies.
-- Sarkari Sarthi PR #254 was eight commits behind current main. Rather than merge stale history, a clean replacement PR #256 was opened from current main with only the body overflow clipping and fallback change. Head `9eb7cc88107a0a62a369a614a0cb2bd3b805ad23` is one commit ahead and zero behind. Vercel reports success; source CI/CodeQL and a fresh post-publish GoGo responsive matrix are still required before treating it as complete.
-- Do not merge PR #256 or close PR #254 without owner approval. If #256 is accepted, close #254 as superseded after confirming the published result.
+- Historical snapshot: the clean replacement PR #256 was opened from current main at head `9eb7cc88107a0a62a369a614a0cb2bd3b805ad23`; it later merged as `f456d01262534029e032b19d3b1fce5727e576b9`. Its source and fallback fix are already part of the final published stylesheet.
+- Historical owner-approval note for the then-open alternatives; superseded by the subsequent merges of PR #256 and PR #254.
 - Current known remaining product follow-ups: monitor PikaNews scheduled-run cadence over several days; investigate failed/undated feeds without inventing dates; verify central GoGo sync after source PRs are merged; rerun Sarkari Sarthi responsive checks at 320/360/390/430px and tablet after publish.
 
 
@@ -240,7 +240,7 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 
 ## Final check verification and latest GSC opportunities (2026-11-28)
 - GoGo PR #171 head `ae262dda23743de11510c5d53b2e74d7016f0e87`: CI Tests, SEO validation, frontend performance asset build, Security scan, CodeQL and Responsive regression all completed successfully. The responsive matrix is green for the test workflow; the PR remains open and unmerged.
-- Sarkari Sarthi PR #256 head `9eb7cc88107a0a62a369a614a0cb2bd3b805ad23`: Daily Job Fetch and Deploy, Security scan and CodeQL all completed successfully. This validates the source PR workflow, not a post-merge publication or central-site responsive run. PR #256 remains open; PR #254 remains a stale alternative and is not closed automatically.
+- Historical verification snapshot: PR #256's Daily Job Fetch and Deploy, Security scan and CodeQL passed before merge. It subsequently merged as `f456d01262534029e032b19d3b1fce5727e576b9`; PR #254 later merged as well. The current source publication and responsive results are recorded in the authoritative 2026-11-30 status above.
 - PikaNews PR #100 head `d69429d540a9f5df3a4bb1d7e498864fdd7aa5af`: CI, Security scan and CodeQL all completed successfully. PR remains open and unmerged.
 - GoGo PR #170 documentation head `48f4ae44cbb5131120ec9face685308335ff88d8`: CI Tests, Security scan, CodeQL and Responsive regression all completed successfully. This update is being recorded on its existing docs branch.
 - Latest SMEPost GSC opportunity response for `sc-domain:gogocompany.in` is restricted to the finalized three-day window 2026-11-23..2026-11-25; no comparison period is available. Homepage: 19 impressions, 0 clicks, average position 7.53 (low-CTR candidate); `/sarkari-sarthi/mp-govt-jobs/`: 17 impressions, 0 clicks, avg position 20.24; `/pikanews/`: 8 impressions, 0 clicks, avg position 9.63; query `gogo`: 6 impressions, 0 clicks, avg position 8.33; query `gogo company`: homepage and legacy `/about.html` both surfaced, with 9 homepage impressions at avg position 3.78 and related rows showing 8 homepage impressions / 5 legacy impressions. These tiny samples identify inspection candidates only; they are not evidence of a trend or proven cannibalization.
@@ -263,7 +263,7 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 - PR #172 is open and its head is one commit ahead of main with no divergence; checks are pending. It does not itself trigger a deployment or sync run.
 - GoGo PR #170 latest head `bc70526b3a3b442d3c2244e62d7af41a3687ba4a`: CI Tests, Security scan, CodeQL and Responsive regression all passed.
 - The GoGo responsive regression completed successfully on the docs branch; all listed steps, including route viewport audit and report upload, passed.
-- PR #171 canonical About internal links and PR #256 Sarkari mobile overflow remain open, mergeable, and unmerged. Their post-publication verification gates remain unchanged.
+- Historical snapshot superseded: GoGo PR #171 and Sarkari PR #256 were subsequently merged. See the authoritative status at the top of this file.
 
 
 ## PikaNews collector failed-run root cause (2026-11-28)
@@ -275,13 +275,13 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 ## Final follow-up after PR #172 checks (2026-11-28)
 - GoGo PR #170 latest head `d10998abe61a6f483e8012af8c5d0327e40db464`: CI Tests, Security scan, CodeQL and Responsive regression are all complete with success. The responsive viewport audit and report upload completed successfully.
 - GoGo PR #172 latest head `7d275d4c7287824090bf25eb62f6a36f864d5485`: CI Tests, Security scan, CodeQL and Responsive regression are all complete with success. Its sync guard checks source page, central destination page, and canonical sitemap URL.
-- Sarkari Sarthi PR #256 head `9eb7cc88107a0a62a369a614a0cb2bd3b805ad23`: Daily Job Fetch and Deploy, Security scan and CodeQL all complete with success.
+- Historical verification snapshot: PR #256's Daily Job Fetch and Deploy, Security scan and CodeQL passed before merge. It subsequently merged as `f456d01262534029e032b19d3b1fce5727e576b9`; PR #254 later merged as well. The current source publication and responsive results are recorded in the authoritative 2026-11-30 status above.
 - PikaNews PR #100 head `d69429d540a9f5df3a4bb1d7e498864fdd7aa5af`: CI, Security scan and CodeQL all complete with success.
 - Live MP Government Jobs URL was rechecked and still returned 404 before any merge/deployment. It must be rechecked after the approved PR #172 change is integrated and the product sync workflow completes.
 
 
 ## Post-merge product sync and live verification (2026-11-29)
-- The following previously approved PRs are merged: GoGo #170, #171 and #172; Sarkari Sarthi #256; PikaNews #100. Do not describe these as pending.
+- The following previously approved PRs were merged at the time of this snapshot: GoGo #170, #171 and #172; Sarkari Sarthi #256; PikaNews #100. Later merges are recorded in the authoritative section at the top.
 - GoGo product sync run #46125869703 completed successfully after the Sarkari Sarthi source update. The MP Government Jobs source-first directory was confirmed live at https://gogocompany.in/sarkari-sarthi/mp-government-jobs.html with HTTP content, title/description, index,follow and a self-canonical URL. The page is an official recruitment-portal directory, not a live vacancy feed.
 - GoGo Pages deployment run #46152850865 completed successfully on 2026-11-28 for commit b849685296d1184def0f8596affb254b2810fc48.
 - Post-sync responsive regression succeeded on GoGo PR #173 at head `226b5f278cb74e6f690ebba0aaedc4a983a2d549` (workflow run 46181750496; report artifact uploaded). CI Tests, Security scan and CodeQL also passed on that head. Subsequent central-title/sync-guard commits were added to the same PR, so their checks must finish before merge.
