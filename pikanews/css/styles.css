@@ -2638,3 +2638,12 @@ body { font-size: 15.5px; line-height: 1.68; }
 .for-you-section {
     margin-bottom: 28px;
 }
+
+
+/* GoGo mobile regression fixes (kept after upstream PikaNews sync) */
+.mobile-menu { overflow-x: hidden; }
+@media (max-width: 420px) {
+  .section-header { align-items: flex-start; flex-wrap: wrap; gap: 8px; }
+  .section-title { min-width: 0; max-width: 100%; font-size: 21px; overflow-wrap: anywhere; }
+  .see-all-link { max-width: 100%; white-space: normal; }
+}
