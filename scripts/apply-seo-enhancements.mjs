@@ -83,7 +83,7 @@ const pikaResponsiveFixes=`
 }
 `;
 if(!pikaCss.includes("/* GoGo mobile regression fixes (kept after upstream PikaNews sync) */")){
-  pikaCss += "\\n" + pikaResponsiveFixes;
+  pikaCss += "\n" + pikaResponsiveFixes;
   await write("pikanews/css/styles.css",pikaCss);
 }
 console.log("SEO post-sync enhancements applied.");
