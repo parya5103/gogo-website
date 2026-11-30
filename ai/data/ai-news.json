@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-11-30T11:07:29.356468+00:00",
+  "generatedAt": "2026-11-30T13:48:10.575596+00:00",
   "successfulFeeds": 15,
   "articles": [
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "category": "Independent reporting",
+      "publishedAt": "2026-11-30T13:00:00+00:00",
+      "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "category": "Open source",
+      "publishedAt": "2026-11-30T11:16:32+00:00",
+      "description": ""
+    },
     {
       "title": "AI learns from us. How can we learn from AI?",
       "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
@@ -9,6 +25,14 @@
       "category": "Independent reporting",
       "publishedAt": "2026-11-30T10:00:00+00:00",
       "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
+    },
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "source": "The Verge AI",
+      "category": "Technology reporting",
+      "publishedAt": "2026-11-30T08:14:30-05:00",
+      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]"
     },
     {
       "title": "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models",
@@ -1211,14 +1235,6 @@
       "description": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
     },
     {
-      "title": "Meta’s Muse Charm might cost $300",
-      "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-      "source": "The Verge AI",
-      "category": "Technology reporting",
-      "publishedAt": "2026-11-19T15:29:21-05:00",
-      "description": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300, according to The Information. CEO Mark Zuckerberg revealed the gadget earlier this year and said the company expected to ship the Charm \"in time for the holidays in December,\" but […]"
-    },
-    {
       "title": "Not If, But How: Responding to Security Incidents in the Age of AI Attackers",
       "url": "https://www.marktechpost.com/2026/11/19/ai-security-incident-response-playbook-2026/",
       "source": "MarkTechPost",
@@ -1425,22 +1441,6 @@
       "category": "Research and academia",
       "publishedAt": "2026-11-13T05:00:00+00:00",
       "description": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses."
-    },
-    {
-      "title": "Microsoft Research Focus – Edition #98",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
-      "source": "Microsoft Research",
-      "category": "Research",
-      "publishedAt": "2026-11-12T21:31:57+00:00",
-      "description": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research ."
-    },
-    {
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "Hugging Face",
-      "category": "Open source",
-      "publishedAt": "2026-11-12T19:07:35+00:00",
-      "description": ""
     }
   ],
   "sourceStatus": [
@@ -1462,7 +1462,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "items": 274
+      "items": 275
     },
     {
       "source": "arXiv AI",
@@ -1502,7 +1502,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Microsoft Research",
