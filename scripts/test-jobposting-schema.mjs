@@ -90,6 +90,7 @@ assert.equal(isIndexableJob({ ...completeIndexableJob, published_date: null }), 
 assert.equal(isIndexableJob({ ...completeIndexableJob, location: null }), false, "JobPosting pages require a real locality");
 assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: null }), false, "JobPosting pages require a supported employment type");
 assert.equal(isIndexableJob({ ...completeIndexableJob, valid_through: null }), false, "JobPosting pages require a verified future expiry date");
+assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: "OTHER" }), true, "OTHER is a valid schema enum when the official notice does not classify employment type");
 
 const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
 const incompleteId = "en_e720d528a5699f9ac7d3cf27f799ce9c";
