@@ -68,4 +68,22 @@ if(crystalGuide&&!crystalGuide.includes('href="strategy.html"')){
   crystalGuide=crystalGuide.replace('    <p class="note">','    <p>For practical move-by-move decision tips, see the <a href="strategy.html">Crystal Quest strategy guide</a>, including advice for cascades, layered blockers, Resonance veins and Guardian shields.</p>\n\n    <p class="note">');
   await write("crystalquest/guide.html",crystalGuide);
 }
-await sarkari();await pika();console.log("SEO post-sync enhancements applied.");
+await sarkari();await pika();
+// Persistent PikaNews responsive fixes: this script runs after upstream rsync,
+// so these rules survive every scheduled source refresh.
+let pikaCss=await read("pikanews/css/styles.css");
+if(!pikaCss)throw new Error("Missing PikaNews stylesheet after source sync.");
+const pikaResponsiveFixes=`
+/* GoGo mobile regression fixes (kept after upstream PikaNews sync) */
+.mobile-menu { overflow-x: hidden; }
+@media (max-width: 420px) {
+  .section-header { align-items: flex-start; flex-wrap: wrap; gap: 8px; }
+  .section-title { min-width: 0; max-width: 100%; font-size: 21px; overflow-wrap: anywhere; }
+  .see-all-link { max-width: 100%; white-space: normal; }
+}
+`;
+if(!pikaCss.includes("/* GoGo mobile regression fixes (kept after upstream PikaNews sync) */")){
+  pikaCss += "\n" + pikaResponsiveFixes;
+  await write("pikanews/css/styles.css",pikaCss);
+}
+console.log("SEO post-sync enhancements applied.");
