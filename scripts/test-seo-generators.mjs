@@ -129,5 +129,11 @@ assert.match(homepageSource, /item\.guideLinks\?\.length/,
   "homepage product cards must render their guide links");
 assert.ok(homepageHtml.includes('href="/arrowout/guide/"'),
   "prerendered homepage must link directly to the canonical Arrow Out guide");
+assert.ok(homepageHtml.includes('href="/arrowout/strategy.html"'),
+  "prerendered homepage must link directly to the canonical Arrow Out strategy page");
 assert.ok(homepageHtml.includes('href="/crystalquest/guide/"'),
   "prerendered homepage must link directly to the canonical Crystal Quest guide");
+assert.ok(homepageHtml.includes('href="/crystalquest/strategy.html"'),
+  "prerendered homepage must link directly to the canonical Crystal Quest strategy page");
+assert.ok(homepageHtml.includes('href="/free-online-games/"'),
+  "homepage footer must link to the indexable free online games hub");
