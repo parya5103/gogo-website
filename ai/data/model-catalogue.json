@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:13:05.075505+00:00",
+  "generatedAt": "2026-12-03T02:26:07.140252+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -416,6 +416,20 @@
       "output": 7.5
     },
     {
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "context": 1048576,
+      "input": 1.4,
+      "output": 4.4
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "context": 1048576,
+      "input": 1.0,
+      "output": 3.0
+    },
+    {
       "id": "~google/gemini-hydrogen-latest",
       "name": "Google: Gemini Hydrogen Latest",
       "context": 1048576,
@@ -447,8 +461,8 @@
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "context": 1048576,
-      "input": 0.5,
-      "output": 1.0
+      "input": 0.25,
+      "output": 0.5
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -477,13 +491,6 @@
       "context": 1048576,
       "input": 0.07,
       "output": 0.281
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "context": 1048576,
-      "input": 0.3,
-      "output": 0.9
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -573,8 +580,8 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "context": 1048576,
-      "input": 0.075,
-      "output": 0.3
+      "input": 0.15,
+      "output": 0.6
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -589,6 +596,13 @@
       "context": 1048576,
       "input": 0.035,
       "output": 0.149
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "context": 1048576,
+      "input": 0.3,
+      "output": 1.2
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -685,22 +699,8 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "context": 1048576,
-      "input": 0.0999,
+      "input": 0.2475,
       "output": 4.4
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "context": 1048576,
-      "input": 0.02,
-      "output": 0.2
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "context": 1048576,
-      "input": 0.051,
-      "output": 0.567
     }
   ]
 }
