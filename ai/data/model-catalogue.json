@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:26:07.140252+00:00",
+  "generatedAt": "2026-12-04T04:23:51.909668+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -458,6 +458,13 @@
       "output": 8.1523
     },
     {
+      "id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
+      "context": 1048576,
+      "input": 1.0,
+      "output": 2.7
+    },
+    {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "context": 1048576,
@@ -535,13 +542,6 @@
       "output": 0.5
     },
     {
-      "id": "ricursiveai/ripple-65b-preview",
-      "name": "Ricursive: Ripple 65B Preview",
-      "context": 1048576,
-      "input": 0.1,
-      "output": 0.3
-    },
-    {
       "id": "tencent/hy4",
       "name": "Tencent: Hy4",
       "context": 1048576,
@@ -561,6 +561,13 @@
       "context": 1048576,
       "input": 0.07,
       "output": 0.5
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context": 1048576,
+      "input": 0.0,
+      "output": 0.0
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -608,7 +615,7 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "context": 1048576,
-      "input": 0.25,
+      "input": 0.3,
       "output": 1.0
     },
     {
@@ -657,8 +664,8 @@
       "id": "inclusionai/ling-3.1-flash",
       "name": "inclusionAI: Ling 3.1 Flash",
       "context": 1048576,
-      "input": 0.075,
-      "output": 0.225
+      "input": 0.3,
+      "output": 0.9
     },
     {
       "id": "fireworks/ember-1",
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 0.37,
       "output": 1.25
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "context": 1048576,
-      "input": 0.2475,
-      "output": 4.4
     }
   ]
 }
