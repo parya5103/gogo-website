@@ -13,6 +13,7 @@ secrets here by design. Last updated: 2026-12-05 (GSC CTR review, SEO changes, P
 - The mobile-responsive workflow must run `npm run build:site` and `node scripts/test-site-build.mjs` before starting the local static server. Otherwise it can test an old committed homepage bundle instead of the PR's React source.
 - The final Chromium responsive run passed 47 tests across GoGo, PikaNews, Arrow Out, Crystal Quest and Sarkari Sarthi. The viewport matrix includes 320, 360, 390, 430, 768, 1024 and 1280px.
 - PikaNews desktop header fit at 1280px is fixed upstream in `PikaNews/frontend/css/styles.css` (source PR #114) and mirrored to `pikanews/css/styles.css`. Never make a one-off change in the central synced copy.
+- Arrow Out guide Play CTA is maintained upstream in `Fletch_Game/guide/index.html`; source PR #70 changed it to `../index.html`, and the GoGo product sync workflow verifies that the published copy returns to the game homepage.
 
 ## What this repo is
 
