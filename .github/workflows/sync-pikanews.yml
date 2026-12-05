@@ -95,6 +95,8 @@ jobs:
           grep -Fq "verify-news-online-india.html" pikanews/sitemap.xml
           grep -Fq 'href="verify-news-online-india.html"' pikanews/index.html
           test -f pikanews/css/styles.css
+          # Preserve the verified desktop-header fit at the 1280px breakpoint.
+          grep -Fq '@media (min-width: 1121px) and (max-width: 1280px)' pikanews/css/styles.css
           test -f pikanews/js/app.js
           test -f pikanews/js/data.js
           test -f pikanews/js/utils.js
