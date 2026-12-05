@@ -26,12 +26,12 @@ function upsertUniqueTag(html, pattern, tag) {
   return output;
 }
 function meta(h,attr,key,val){
-  const r=new RegExp(String.raw\`<meta\b(?=[^>]*\b\${attr}=["']\${rx(key)}["'])[^>]*>\`,"gi");
+  const r=new RegExp("<meta\\b(?=[^>]*\\b"+attr+"=[\\\"']"+rx(key)+"[\\\"'])[^>]*>","gi");
   const tag='<meta '+attr+'="'+esc(key)+'" content="'+esc(val)+'">';
   return upsertUniqueTag(h,r,tag);
 }
 function link(h,rel,href,extra=""){
-  const r=new RegExp(String.raw\`<link\b(?=[^>]*\brel=["']\${rel}["'])[^>]*>\`,"gi");
+  const r=new RegExp("<link\\b(?=[^>]*\\brel=[\\\"']"+rel+"[\\\"'])[^>]*>","gi");
   const tag='<link rel="'+rel+'" href="'+esc(href)+'"'+(extra?" "+extra:"")+">";
   return upsertUniqueTag(h,r,tag);
 }
