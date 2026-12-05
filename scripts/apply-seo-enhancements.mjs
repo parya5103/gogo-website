@@ -8,19 +8,7 @@ const rx=s=>s, esc=s=>String(s).replaceAll("&","&amp;").replaceAll('"',"&quot;")
 async function read(p){try{return await readFile(resolve(ROOT,p),"utf8")}catch{return null}}
 async function write(p,s){const f=resolve(ROOT,p);await mkdir(f.slice(0,f.lastIndexOf("/")),{recursive:true});await writeFile(f,s.endsWith("\n")?s:s+"\n","utf8")}
 function removeJobPostingJsonLd(html){
-  return html.replace(/<script\s+type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, script => {
-    const body = script.match(/<script\b[^>]*>([\s\S]*?)<\/script>/i)?.[1];
-    if (!body) return script;
-    let data;
-    try { data = JSON.parse(body); } catch { return script; }
-    const isJobPosting = value => {
-      const types = Array.isArray(value?.["@type"]) ? value["@type"] : [value?.["@type"]];
-      return types.includes("JobPosting");
-    };
-    if (Array.isArray(data)) return data.some(isJobPosting) ? "" : script;
-    if (isJobPosting(data) || (Array.isArray(data["@graph"]) && data["@graph"].some(isJobPosting))) return "";
-    return script;
-  });
+  return html.replace(/<script\s+type=["']application\/ld\+json["'][^>]*>(?:(?!<\/script>)[\s\S])*?"@type"\s*:\s*"JobPosting"(?:(?!<\/script>)[\s\S])*?<\/script>/gi, "");
 }
 function robotsMeta(h,value){
   const tags=[...h.matchAll(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi)];
