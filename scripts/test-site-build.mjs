@@ -35,7 +35,7 @@ const arrowGuideTitle = arrowGuide.match(/<title>(.*?)<\/title>/s)?.[1] ?? '';
 const arrowGuideH1 = arrowGuide.match(/<h1[^>]*>(.*?)<\/h1>/s)?.[1] ?? '';
 assert.match(arrowGuideTitle, /Arrow Out/i, 'Arrow Out guide title retains the product name');
 assert.match(arrowGuideTitle, /Puzzle/i, 'Arrow Out guide title retains the puzzle search intent');
-assert.match(arrowGuideH1, /Arrow/i, 'Arrow Out guide H1 describes the arrow puzzle');
+assert.match(arrowGuideH1, /Arrow Out/i, 'Arrow Out guide H1 retains the product name');
 assert.match(arrowGuideH1, /Puzzle/i, 'Arrow Out guide H1 retains the puzzle intent');
 assert.match(arrowGuide, /<a class="btn" href="[^"]+">Play Arrow Out!/, 'Arrow Out guide retains a visible play CTA');
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
