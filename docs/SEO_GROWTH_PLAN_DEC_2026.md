@@ -90,3 +90,14 @@ The guide links to PIB Fact Check only for claims within the Union Government's 
 
 ## PikaNews guide synced to GoGo — 5 December 2026
 GoGo `sync-pikanews` run `47552082167` successfully copied the new guide, passed the new required-file/canonical/homepage-link/sitemap checks, applied persistent SEO enhancements, regenerated the Google News sitemap, refreshed programmatic hubs and submitted 10 changed URLs to IndexNow (HTTP 200). The resulting GoGo main sync commit is `e11c157d80c10b4803db7cda3525c2703d8d1024`. The synced file and canonical URL were confirmed in the central repository. PikaNews post-merge tests (194 passed), collector, homepage SEO, analyze, Lighthouse, Trivy, Gitleaks and Scorecard completed successfully. GoGo CI, responsive regression, Lighthouse, CodeQL, Scorecard, Trivy and Gitleaks checks on the workflow-triggering commit passed; its Pages build/deploy check was cancelled, and direct public URL fetch was unavailable, so public deployment availability remains to be independently confirmed. IndexNow acceptance is not proof of indexing or ranking gains.
+
+
+## Technical foundation and deployment verification — 5 December 2026
+
+- GoGo PR #190 (`4b388b9`) completed the Vite 8.4.1 / Rolldown migration and aligned esbuild to 0.28.2.
+- GoGo PR #197 (`14ae54d`) upgraded Firebase to 13.4.0, rules-unit-testing to 6.0.0 and dependency workflows to Node 24.12.0. The lockfile was synchronized; `npm ci`, homepage build and repository tests passed.
+- The homepage mobile navigation now includes a mobile-only backdrop, body scroll lock, Escape close, focus restoration and cleanup when resizing to desktop. The mobile-responsive workflow builds from PR source before Playwright. Final Chromium regression: 47 passed.
+- PikaNews source PR #114 (`6bc0418`) fixed the desktop header fit at 1280px. The central sync workflow verifies the CSS breakpoint and the synced copy is deployed.
+- After the merged work, the central product sync run `47556315977` succeeded. Main commit `eace99e` was deployed by GitHub Pages run `47556391870`.
+- The original PikaNews news-verification guide remains a reader education `WebPage`, not original news reporting. It is included in the normal sitemap; it is intentionally not marked as `NewsArticle` or placed in the Google News sitemap. The later Pages deployment is confirmed, but direct public retrieval and Google indexing were not independently confirmed. Do not claim indexing or ranking gains.
+- These engineering and indexability improvements establish a healthier technical baseline; they do not themselves prove increased organic traffic. The latest finalized Search Console data still covers only 2026-11-30 through 2026-12-02, so wait for a comparable 28-day dataset before judging CTR or growth.
