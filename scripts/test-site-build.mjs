@@ -4,7 +4,7 @@ import { readFile, stat } from 'node:fs/promises';
 const root = process.cwd();
 const html = await readFile(root + '/index.html','utf8');
 assert.match(html, /GoGo Company: Browser Games, AI &amp; Digital Media/, 'homepage has a descriptive SSR SEO heading');
-assert.match(html, /<title>GoGo Company India \\| Browser Games, AI &amp; Digital Media<\\/title>/, 'homepage title clearly identifies the Indian brand');
+assert.match(html, /<title>GoGo Company India \| Browser Games, AI &amp; Digital Media<\/title>/, 'homepage title clearly identifies the Indian brand');
 assert.match(html, /GoGo Company is an independent Indian digital products organization/, 'homepage description disambiguates the brand');
 assert.match(html, /href="\/arrowout\//, 'Arrow Out link is crawlable');
 assert.match(html, /href="\/crystalquest\//, 'Crystal Quest link is crawlable');
@@ -26,10 +26,10 @@ assert.match(html, /Brand disambiguation/i, 'brand disambiguation is in initial 
 assert.match(html, /Frequently asked[\s\S]*?questions/i, 'FAQ is in initial HTML');
 assert.doesNotMatch(html, /window\.__GOGO_FEEDS__=|Today on GoGo Company|TRENDING SEARCHES IN INDIA|trends-strip|gogo-trending/i, 'homepage must not embed feeds or volatile search-trend keywords');
 const pikanews = await readFile(root + '/pikanews/index.html','utf8');
-assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI &amp; Gaming<\\/title>/, 'PikaNews title describes its news topics');
+assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI & Gaming<\/title>/, 'PikaNews title describes its news topics');
 assert.match(pikanews, /PikaNews attributes stories to original publishers/, 'PikaNews snippet explains its publisher attribution');
 const arrowGuide = await readFile(root + '/arrowout/guide/index.html','utf8');
-assert.match(arrowGuide, /<title>Arrow Out Game Tips &amp; Guide: Solve Tap-Away Puzzles<\\/title>/, 'Arrow Out guide targets game-tips intent');
+assert.match(arrowGuide, /<title>Arrow Out Game Tips & Guide: Solve Tap-Away Puzzles<\/title>/, 'Arrow Out guide targets game-tips intent');
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
   await stat(root + '/' + path);
 }
