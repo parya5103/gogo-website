@@ -8,8 +8,8 @@ const rx=s=>s, esc=s=>String(s).replaceAll("&","&amp;").replaceAll('"',"&quot;")
 async function read(p){try{return await readFile(resolve(ROOT,p),"utf8")}catch{return null}}
 async function write(p,s){const f=resolve(ROOT,p);await mkdir(f.slice(0,f.lastIndexOf("/")),{recursive:true});await writeFile(f,s.endsWith("\n")?s:s+"\n","utf8")}
 function removeJobPostingJsonLd(html){
-  return html.replace(/<script\\s+type=["']application\\/ld\\+json["'][^>]*>[\\s\\S]*?<\\/script>/gi, script => {
-    const body = script.match(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/i)?.[1];
+  return html.replace(/<script\s+type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, script => {
+    const body = script.match(/<script\b[^>]*>([\s\S]*?)<\/script>/i)?.[1];
     if (!body) return script;
     let data;
     try { data = JSON.parse(body); } catch { return script; }
