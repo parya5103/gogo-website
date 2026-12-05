@@ -27,7 +27,7 @@ assert.match(html, /Frequently asked[\s\S]*?questions/i, 'FAQ is in initial HTML
 assert.doesNotMatch(html, /window\.__GOGO_FEEDS__=|Today on GoGo Company|TRENDING SEARCHES IN INDIA|trends-strip|gogo-trending/i, 'homepage must not embed feeds or volatile search-trend keywords');
 const pikanews = await readFile(root + '/pikanews/index.html','utf8');
 assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI & Gaming<\/title>/, 'PikaNews title describes its news topics');
-assert.match(pikanews, /PikaNews attributes stories to original publishers/, 'PikaNews snippet explains its publisher attribution');
+assert.match(pikanews, /PikaNews links every story to its original publisher/, 'PikaNews snippet explains its publisher attribution');
 const arrowGuide = await readFile(root + '/arrowout/guide/index.html','utf8');
 assert.match(arrowGuide, /<title>Arrow Out Game Tips & Guide: Solve Tap-Away Puzzles<\/title>/, 'Arrow Out guide targets game-tips intent');
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
