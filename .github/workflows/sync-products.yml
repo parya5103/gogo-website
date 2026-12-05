@@ -148,6 +148,8 @@ jobs:
         run: |
           set -e
           test -f arrowout/index.html
+          test -f arrowout/guide/index.html
+          grep -Fq '<a class="btn" href="../index.html">Play Arrow Out!' arrowout/guide/index.html
           test -f arrowout/manifest.webmanifest
           test -f arrowout/sw.js
           test -f arrowout/js/game.js
