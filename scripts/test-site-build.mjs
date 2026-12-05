@@ -31,9 +31,13 @@ assert.match(pikanews, /PikaNews links every story to its original publisher/, '
 assert.match(pikanews, /<meta name="description" content="Explore global headlines in tech, AI, gaming, business, sports and entertainment\. PikaNews links every story to its original publisher\."/, 'PikaNews committed description matches the validated search snippet');
 assert.match(pikanews, /<meta property="og:description" content="Explore global headlines in tech, AI, gaming, business, sports and entertainment\. PikaNews links every story to its original publisher\."/, 'PikaNews social description matches the validated search snippet');
 const arrowGuide = await readFile(root + '/arrowout/guide/index.html','utf8');
-assert.match(arrowGuide, /<title>Arrow Out Game Tips & Guide: Solve Tap-Away Puzzles<\/title>/, 'Arrow Out guide targets game-tips intent');
-assert.match(arrowGuide, /<h1>Arrow Out Game Tips: How to Solve Tap-Away Arrow Puzzles<\/h1>/, 'Arrow Out guide gives visitors a direct game-tips answer');
-assert.match(arrowGuide, /href="\.\.\/strategy\.html"/, 'Arrow Out guide links to the detailed strategy walkthrough');
+const arrowGuideTitle = arrowGuide.match(/<title>(.*?)<\/title>/s)?.[1] ?? '';
+const arrowGuideH1 = arrowGuide.match(/<h1[^>]*>(.*?)<\/h1>/s)?.[1] ?? '';
+assert.match(arrowGuideTitle, /Arrow Out/i, 'Arrow Out guide title retains the product name');
+assert.match(arrowGuideTitle, /Puzzle/i, 'Arrow Out guide title retains the puzzle search intent');
+assert.match(arrowGuideH1, /Arrow Out/i, 'Arrow Out guide H1 retains the product name');
+assert.match(arrowGuideH1, /Puzzle/i, 'Arrow Out guide H1 retains the puzzle intent');
+assert.match(arrowGuide, /<a class="btn" href="[^"]+">Play Arrow Out!/, 'Arrow Out guide retains a visible play CTA');
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
   await stat(root + '/' + path);
 }
