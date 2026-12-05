@@ -72,3 +72,7 @@ Source: user-provided Search Console ZIP export. The Filters.csv says Last 3 mon
 - Search Console page/query dimensions can differ from chart totals; do not sum dimension rows as if mutually exclusive or complete.
 - These observations do not establish that recent SEO changes caused clicks. Wait for recrawl and compare the same date window after changes are live.
 - Next content work should focus on original, useful PikaNews editorial explainers, substantive Arrow Out walkthroughs with real board examples, and verified MP jobs pages only when current listings are available.
+
+
+## PikaNews editorial content gate — 5 December 2026
+A substantive reader-guide draft, `docs/content-drafts/pikanews-verify-news-before-sharing.md`, has been prepared from the existing PikaNews product/editorial policy and authoritative verification resources. It is **not published** and is not included in any sitemap. The current PikaNews editorial policy requires a named author, at least 1,200 characters of original text, explicit editorial review approval and a valid publication date before an original editorial item can become indexable. Do not create an author byline, mark the item reviewed, or add it to the News sitemap until the owner confirms the real author and approves the final text.
