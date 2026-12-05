@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const BASE = process.env.BASE_URL || 'https://gogocompany.in';
-// 1280px also covers the desktop-header fit boundary, not just phone layouts.
+// Cover both narrow phones and the 1280px desktop-header fit boundary.
 const widths = [320, 360, 390, 430, 768, 1024, 1280];
 const routes = [
   { name: 'GoGo home', path: '/', kind: 'gogo' },
