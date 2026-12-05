@@ -1,9 +1,32 @@
 # GoGo Company SEO & Repository Knowledge
 
-Last verified: 2026-11-30
+Last verified: 2026-12-05
 
-## Current status — 2026-11-30
-This section is authoritative and supersedes older dated PR/status snapshots below. Recheck GitHub and live production before treating any older “open”, “pending” or “not yet deployed” note as current.
+## Current status — 2026-12-05
+
+This section is authoritative and supersedes older dated PR/status snapshots below. Recheck GitHub and live production before treating an older “open”, “pending” or “not yet deployed” note as current.
+
+### Merged work and verified deployment
+- GoGo PR #190 merged as `4b388b960917ededce2c7dc1ad1729c3a699449f`: Vite 8.4.1 / Rolldown and esbuild 0.28.2. The Vite config now uses `build.rolldownOptions.output.codeSplitting`; do not restore the old Rollup `manualChunks` object.
+- PikaNews PR #114 merged as `6bc041859e37013decb006d8f376f747ba3f6731`: desktop header spacing is tightened between 1121px and 1280px. The upstream CSS was synced into GoGo; the central sync workflow now verifies that breakpoint exists.
+- GoGo PR #197 merged as `14ae54d72803c9da778b6415e9ac4c1a9a09ae7d`: Firebase 13.4.0, `@firebase/rules-unit-testing` 6.0.0, Node 24.12.0 workflows, synchronized lockfile, and the React homepage navigation fixes described below. PR #188 was closed as superseded; it was not separately merged.
+- The post-merge frontend build published the account bundle, prerendered homepage and updated lockfile in commit `109dd7373aaa1f79c24deacf63ebaf7dcb7772ee`. The subsequent product sync commit is `eace99e47c151c4424258b964446965a92683943`; Sync product apps run `47556315977` succeeded and GitHub Pages deployment run `47556391870` succeeded.
+- PikaNews source PR #113 added the original reader-facing news-verification guide. The guide is a regular `WebPage` in the ordinary PikaNews sitemap, not a `NewsArticle` and not a Google News sitemap entry. It is not evidence of original reporting.
+
+### Verified responsive and build baseline
+- The GoGo root build regression for Arrow Out now checks that the synced guide title/H1 retain the product name and puzzle intent instead of pinning exact copy; upstream product sync can legitimately refresh editorial text.
+- Current toolchain: Node.js 24.12.0+, Vite 8.4.1 / Rolldown, esbuild 0.28.2, Firebase 13.4.0 and `@firebase/rules-unit-testing` 6.0.0. Use `npm ci --no-audit --no-fund` to validate the committed lockfile.
+- The React homepage mobile menu now has a mobile-only backdrop, body scroll lock, Escape close, focus restoration, and automatic close/unlock when resizing above 800px.
+- The mobile-responsive workflow builds and prerenders the PR homepage before serving it; it no longer tests stale committed bundles. The final Chromium suite passed **47 tests**, including GoGo navigation, PikaNews 320–1280px overflow, Arrow Out, Crystal Quest and Sarkari Sarthi flows.
+- CI tests, homepage build, SEO validation, responsive regression, CodeQL, Trivy and Gitleaks passed on the merged work. The post-merge product sync and Pages deployment also succeeded.
+
+### Current SEO caveats
+- The latest available Search Console snapshot remains the short finalized range 2026-11-30 through 2026-12-02. Do not describe it as a 28-day trend or claim traffic/ranking gains from code changes.
+- The guide's canonical and sitemap entry are present in the central repository and included in the later Pages deployment. A direct public-page fetch and exact Google search did not independently establish Google indexing; indexing and ranking remain unconfirmed.
+- IndexNow HTTP 200 means the changed URLs were accepted for notification, not indexed. Keep aggregated RSS/Reddit stories distinct from original editorial reporting and do not label them `NewsArticle`.
+
+## Historical status — 2026-11-30 (superseded by the 2026-12-05 update)
+This section is historical only. Do not treat its “open”, “pending” or “not yet deployed” notes as current; use the 2026-12-05 status above.
 
 ### Merged implementation and production checks
 - GoGo PR #178 merged as `8611332c38cacea32ed8fdb30cb058cf5cb769a8`. The AI hub meta description is 157 characters in both `ai/index.html` and `scripts/update-ai-hub.py`; `scripts/test-ai-hub.py` enforces the 70–160 character range. The IHMCT indexing regression expectation was corrected. PR checks, Cubic review (0 issues), responsive tests, security scans and the Pages deployment completed successfully.
