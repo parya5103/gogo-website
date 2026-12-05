@@ -76,3 +76,7 @@ Source: user-provided Search Console ZIP export. The Filters.csv says Last 3 mon
 
 ## Arrow Out game-tips content update — 5 December 2026
 The existing Arrow Out guide now leads with the observed search intent, `arrow out game tips`, and adds a concise, actionable method: trace the full exit lane, inspect the entire corridor, clear safe moves, rescan after each launch, and use zoom/hints deliberately. It links readers to the deeper crowded-board strategy guide. This is a content-relevance improvement; ranking or click gains must be measured after Google recrawls the page.
+
+
+## PikaNews committed metadata consistency — 5 December 2026
+The metadata generator now uses a 135-character PikaNews description, within the SEO regression limit of 70–160 characters. The committed `pikanews/index.html` and Twitter description are aligned to the same text, and the build regression test checks the committed snippet so generated and deployed HTML cannot silently drift.
