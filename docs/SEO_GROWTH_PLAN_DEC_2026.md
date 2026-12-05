@@ -101,3 +101,11 @@ GoGo `sync-pikanews` run `47552082167` successfully copied the new guide, passed
 - After the merged work, the central product sync run `47556315977` succeeded. Main commit `eace99e` was deployed by GitHub Pages run `47556391870`.
 - The original PikaNews news-verification guide remains a reader education `WebPage`, not original news reporting. It is included in the normal sitemap; it is intentionally not marked as `NewsArticle` or placed in the Google News sitemap. The later Pages deployment is confirmed, but direct public retrieval and Google indexing were not independently confirmed. Do not claim indexing or ranking gains.
 - These engineering and indexability improvements establish a healthier technical baseline; they do not themselves prove increased organic traffic. The latest finalized Search Console data still covers only 2026-11-30 through 2026-12-02, so wait for a comparable 28-day dataset before judging CTR or growth.
+
+
+## Arrow Out guide journey fix — 5 December 2026
+
+- Fletch_Game PR #70 (`acffee0`) corrected the Arrow Out guide's Play CTA from a self-link to `../index.html`, returning visitors to the actual game homepage.
+- The GoGo Sync product apps run `47557650584` copied the upstream page, passed the new CTA verification guard, and committed central sync `b3cba7b`. GitHub Pages deployment `47557710975` succeeded.
+- A subsequent PikaNews sync `47557723034` succeeded and final Pages deployment `47557781167` succeeded on `dc9a3da`.
+- This fixes a user-journey defect and preserves a correct internal path; it is not evidence of increased rankings or organic traffic.
