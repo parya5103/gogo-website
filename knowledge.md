@@ -26,7 +26,7 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 - IndexNow HTTP 200 means the changed URLs were accepted for notification, not indexed. Keep aggregated RSS/Reddit stories distinct from original editorial reporting and do not label them `NewsArticle`.
 
 ## Historical status — 2026-11-30 (superseded by the 2026-12-05 update)
-This section is authoritative and supersedes older dated PR/status snapshots below. Recheck GitHub and live production before treating any older “open”, “pending” or “not yet deployed” note as current.
+This section is historical only. Do not treat its “open”, “pending” or “not yet deployed” notes as current; use the 2026-12-05 status above.
 
 ### Merged implementation and production checks
 - GoGo PR #178 merged as `8611332c38cacea32ed8fdb30cb058cf5cb769a8`. The AI hub meta description is 157 characters in both `ai/index.html` and `scripts/update-ai-hub.py`; `scripts/test-ai-hub.py` enforces the 70–160 character range. The IHMCT indexing regression expectation was corrected. PR checks, Cubic review (0 issues), responsive tests, security scans and the Pages deployment completed successfully.
