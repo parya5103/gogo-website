@@ -6,7 +6,7 @@ secrets here by design. Last updated: 2026-12-05 (GSC CTR review, SEO changes, P
 
 ## Current verified toolchain and responsive baseline — 2026-12-05
 
-- Node.js 24.12.0+ is required for the current Firebase 13.4.0 dependency set and CI workflows.
+- Node.js 24.12.0+ is required for the current Firebase 13.4.0 dependency set and the build, test and deploy CI workflows; the advisory Lighthouse workflow still uses Node 20.
 - Vite 8.4.1 uses Rolldown code splitting via `build.rolldownOptions.output.codeSplitting`; esbuild is 0.28.2. Do not reintroduce the Vite 7 Rollup `manualChunks` object.
 - Firebase client SDK is 13.4.0 and Firestore rules tests use `@firebase/rules-unit-testing` 6.0.0. The committed lockfile was regenerated and `npm ci` passed.
 - The React homepage mobile navigation uses a mobile-only backdrop, body scroll lock, Escape close, focus restoration, and a media-query listener that closes/unlocks when the viewport grows above 800px.
