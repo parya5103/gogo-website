@@ -106,7 +106,7 @@ A unified Firebase Authentication + Cloud Firestore bundle (`src/gogo-account.ts
 Build & test commands:
 
 ```bash
-npm run build:account   # Bundles src/gogo-account.ts -> assets/js/gogo-account.js
+npm run build           # Bundles src/gogo-account.ts -> assets/js/gogo-account.js
 npm test                # Runs unit tests, ESLint security rules check, and upstream game tests
 ```
 
