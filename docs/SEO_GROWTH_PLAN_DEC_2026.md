@@ -72,3 +72,7 @@ Source: user-provided Search Console ZIP export. The Filters.csv says Last 3 mon
 - Search Console page/query dimensions can differ from chart totals; do not sum dimension rows as if mutually exclusive or complete.
 - These observations do not establish that recent SEO changes caused clicks. Wait for recrawl and compare the same date window after changes are live.
 - Next content work should focus on original, useful PikaNews editorial explainers, substantive Arrow Out walkthroughs with real board examples, and verified MP jobs pages only when current listings are available.
+
+
+## Arrow Out game-tips content update — 5 December 2026
+The existing Arrow Out guide now leads with the observed search intent, `arrow out game tips`, and adds a concise, actionable method: trace the full exit lane, inspect the entire corridor, clear safe moves, rescan after each launch, and use zoom/hints deliberately. It links readers to the deeper crowded-board strategy guide. This is a content-relevance improvement; ranking or click gains must be measured after Google recrawls the page.
