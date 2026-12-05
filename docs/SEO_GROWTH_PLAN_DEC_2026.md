@@ -48,3 +48,27 @@ Grow qualified non-brand organic traffic for gogocompany.in. Technical SEO check
 - Do not add keyword stuffing, fabricated search volume, fake reviews, paid links, PBNs, mass directory submissions or automated outreach.
 - Keep page title, description, H1, visible content, canonical, robots, structured data and sitemap membership aligned.
 - Do not claim ranking, indexing, AdSense approval or traffic uplift based on code tests alone.
+
+ 
+## Search Console export review — 5 December 2026
+Source: user-provided Search Console ZIP export. The Filters.csv says Last 3 months, but Chart.csv contains only 32 daily rows (2026-11-02 to 2026-12-03); treat the chart as a partial visible range, not a complete three-month time series.
+
+### Observed performance
+- Chart/Country/Device exports: 9 clicks from 706 impressions (about 1.27% CTR); India accounts for 9 clicks and 582 impressions (1.55% CTR).
+- Device split: mobile 7 clicks / 501 impressions (1.40% CTR, average position 8.80); desktop 2 / 201 (1.00% CTR, average position 16.71). Prioritize mobile snippet and landing-page clarity, while improving desktop relevance.
+- Query export rows show gogo company at 64 impressions / 2 clicks / position 4.58; gogo at 133 / 0 / 7.26; go company at 27 / 0 / 8.48; pikanews at 16 / 0 / 6.69. Query rows total only 350 impressions, so they are not a complete query-level accounting of all impressions.
+- Homepage: 291 impressions / 3 clicks / 1.03% CTR / position 7.54.
+- /about.html: 197 impressions / 2 clicks / position 9.74, but the current file is a noindex redirect to /about/. /about/ separately has 36 impressions / 1 click. Treat /about.html impressions as a legacy URL/recrawl signal, not as a reason to restore duplicate content.
+- PikaNews: 30 impressions / 0 clicks / position 9.33. Arrow Out guide: 27 / 0 / position 9.19. Crystal Quest strategy page: 7 / 0 / position 9.57.
+- /sarkari-sarthi/mp-govt-jobs/: 39 impressions / 0 clicks / position 26.82, but the current page is noindex and its synced dataset currently contains zero matching live entries. Do not index or promote an empty jobs collection; republish only when verified live records exist.
+
+### Changes made from this evidence
+- Clarified homepage title and description around the distinct Indian GoGo Company brand and its products.
+- Rewrote PikaNews title/description to explain its topic coverage and publisher attribution.
+- Rewrote Arrow Out guide title/description to target the observed arrow out game tips intent without claiming ranking gains.
+- Added regression assertions for these metadata changes.
+
+### Measurement caveats and next actions
+- Search Console page/query dimensions can differ from chart totals; do not sum dimension rows as if mutually exclusive or complete.
+- These observations do not establish that recent SEO changes caused clicks. Wait for recrawl and compare the same date window after changes are live.
+- Next content work should focus on original, useful PikaNews editorial explainers, substantive Arrow Out walkthroughs with real board examples, and verified MP jobs pages only when current listings are available.
