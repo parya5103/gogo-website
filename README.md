@@ -137,7 +137,7 @@ npm test                # Runs unit tests, ESLint security rules check, and upst
 - Static HTML/CSS/JS served directly on GitHub Pages (`gogocompany.in`), with `assets/js/gogo-account.js` pre-bundled from TypeScript (`src/gogo-account.ts`) so no server runtime is required in production.
 - `assets/js/main.js` injects the shared header and footer on every page
   (single source of truth for nav links: edit `NAV_LINKS` / `FOOTER_COLS`).
-  Pages declare `<html data-root="./">` (root pages) or `data-root="../"`
+  Pages declare `<html data-root="./">` (root pages) or `<html data-root="../">`
   (nested pages) so relative links resolve correctly, and
   `<body data-page="...">` for the active nav state.
 - Three themes via body class: `theme-gogo` (navy/blue), `theme-cq`
@@ -157,12 +157,12 @@ Deployed from branch `main`, folder root. See DEPLOYMENT.md for the
 one-time Pages + GoDaddy DNS setup and the post-deploy verification
 checklist.
 
-
 ## SEO quality and growth
 
 - The homepage title, description and single H1 describe GoGo Company as a browser-games, AI and digital-media hub; product names and search intents belong on their own relevant landing pages.
 - Keep keyword use natural. Do not repeat exact-match phrases, inject generic SEO paragraphs into aggregated feeds, or create thin pages solely to target a query.
 - Keep page titles, descriptions, H1s, visible copy, canonical URLs, robots directives, structured data and sitemap membership aligned.
 - Use `npm run build:site` followed by the SEO/build validation commands in CI after homepage-source changes.
+- The December 2026 evidence-backed Search Console snapshot, GA4 measurement blocker and product growth priorities are recorded in [docs/SEO_GROWTH_PLAN_DEC_2026.md](docs/SEO_GROWTH_PLAN_DEC_2026.md).
 - Off-page growth is editorial and relationship-led: earn relevant mentions through useful original guides, genuine partner/resource pages and product showcases. Do not buy links, use automated submissions, private blog networks or reciprocal-link schemes. See `docs/SEO_OFFPAGE_PLAN.md`.
 - Search Console impressions, clicks, indexing and Core Web Vitals are measured outcomes; code validation alone does not prove Google ranking or traffic growth.
