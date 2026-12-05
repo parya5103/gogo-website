@@ -28,8 +28,12 @@ assert.doesNotMatch(html, /window\.__GOGO_FEEDS__=|Today on GoGo Company|TRENDIN
 const pikanews = await readFile(root + '/pikanews/index.html','utf8');
 assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI & Gaming<\/title>/, 'PikaNews title describes its news topics');
 assert.match(pikanews, /PikaNews links every story to its original publisher/, 'PikaNews snippet explains its publisher attribution');
+assert.match(pikanews, /<meta name="description" content="Explore global headlines in tech, AI, gaming, business, sports and entertainment\. PikaNews links every story to its original publisher\."/, 'PikaNews committed description matches the validated search snippet');
+assert.match(pikanews, /<meta property="og:description" content="Explore global headlines in tech, AI, gaming, business, sports and entertainment\. PikaNews links every story to its original publisher\."/, 'PikaNews social description matches the validated search snippet');
 const arrowGuide = await readFile(root + '/arrowout/guide/index.html','utf8');
 assert.match(arrowGuide, /<title>Arrow Out Game Tips & Guide: Solve Tap-Away Puzzles<\/title>/, 'Arrow Out guide targets game-tips intent');
+assert.match(arrowGuide, /<h1>Arrow Out Game Tips: How to Solve Tap-Away Arrow Puzzles<\/h1>/, 'Arrow Out guide gives visitors a direct game-tips answer');
+assert.match(arrowGuide, /href="\.\.\/strategy\.html"/, 'Arrow Out guide links to the detailed strategy walkthrough');
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
   await stat(root + '/' + path);
 }
