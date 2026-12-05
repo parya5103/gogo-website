@@ -37,7 +37,7 @@ assert.match(arrowGuideTitle, /Arrow Out/i, 'Arrow Out guide title retains the p
 assert.match(arrowGuideTitle, /Puzzle/i, 'Arrow Out guide title retains the puzzle search intent');
 assert.match(arrowGuideH1, /Arrow/i, 'Arrow Out guide H1 describes the arrow puzzle');
 assert.match(arrowGuideH1, /Puzzle/i, 'Arrow Out guide H1 retains the puzzle intent');
-assert.match(arrowGuide, /href="\.\.\/strategy\.html"/, 'Arrow Out guide links to the detailed strategy walkthrough');
+assert.match(arrowGuide, /href="\.\.\/index\.html">Play Arrow Out!/, 'Arrow Out guide play CTA returns to the actual game homepage');
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
   await stat(root + '/' + path);
 }
