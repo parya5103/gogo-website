@@ -29,6 +29,7 @@ const pikanews = await readFile(root + '/pikanews/index.html','utf8');
 assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI & Gaming<\/title>/, 'PikaNews title describes its news topics');
 assert.match(pikanews, /PikaNews links every story to its original publisher/, 'PikaNews snippet explains its publisher attribution');
 assert.match(pikanews, /<meta name="description" content="Explore global headlines in tech, AI, gaming, business, sports and entertainment\. PikaNews links every story to its original publisher\."/, 'PikaNews committed description matches the validated search snippet');
+assert.match(pikanews, /<meta property="og:description" content="Explore global headlines in tech, AI, gaming, business, sports and entertainment\. PikaNews links every story to its original publisher\."/, 'PikaNews social description matches the validated search snippet');
 const arrowGuide = await readFile(root + '/arrowout/guide/index.html','utf8');
 assert.match(arrowGuide, /<title>Arrow Out Game Tips & Guide: Solve Tap-Away Puzzles<\/title>/, 'Arrow Out guide targets game-tips intent');
 assert.match(arrowGuide, /<h1>Arrow Out Game Tips: How to Solve Tap-Away Arrow Puzzles<\/h1>/, 'Arrow Out guide gives visitors a direct game-tips answer');
