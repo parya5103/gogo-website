@@ -19,11 +19,13 @@ function robotsMeta(h,value){
   return output;
 }
 function upsertUniqueTag(html, pattern, tag) {
-  const matches = [...html.matchAll(pattern)];
-  if (!matches.length) return html.replace(/<\/head>/i, "  " + tag + "\n</head>");
-  let output = html.replace(matches[0][0], tag);
-  for (const duplicate of matches.slice(1)) output = output.replace(duplicate[0], "");
-  return output;
+  let found = false;
+  const output = html.replace(pattern, () => {
+    if (found) return "";
+    found = true;
+    return tag;
+  });
+  return found ? output : html.replace(/<\/head>/i, "  " + tag + "\n</head>");
 }
 function meta(h,attr,key,val){
   const r=new RegExp(String.raw`<meta\b(?=[^>]*\b${attr}=["']${rx(key)}["'])[^>]*>`, "gi");
