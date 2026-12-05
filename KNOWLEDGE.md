@@ -2,7 +2,17 @@
 
 Consolidated operational knowledge for gogo-website (gogocompany.in),
 kept in-repo so context survives across sessions and machines. No
-secrets here by design. Last updated: 2026-11-27 (GSC CTR review, SEO changes, PikaNews sync verification and documentation corrections).
+secrets here by design. Last updated: 2026-12-05 (GSC CTR review, SEO changes, PikaNews sync verification and documentation corrections).
+
+## Current verified toolchain and responsive baseline — 2026-12-05
+
+- Node.js 24.12.0+ is required for the current Firebase 13.4.0 dependency set and CI workflows.
+- Vite 8.4.1 uses Rolldown code splitting via `build.rolldownOptions.output.codeSplitting`; esbuild is 0.28.2. Do not reintroduce the Vite 7 Rollup `manualChunks` object.
+- Firebase client SDK is 13.4.0 and Firestore rules tests use `@firebase/rules-unit-testing` 6.0.0. The committed lockfile was regenerated and `npm ci` passed.
+- The React homepage mobile navigation uses a mobile-only backdrop, body scroll lock, Escape close, focus restoration, and a media-query listener that closes/unlocks when the viewport grows above 800px.
+- The mobile-responsive workflow must run `npm run build:site` and `node scripts/test-site-build.mjs` before starting the local static server. Otherwise it can test an old committed homepage bundle instead of the PR's React source.
+- The final Chromium responsive run passed 47 tests across GoGo, PikaNews, Arrow Out, Crystal Quest and Sarkari Sarthi. The viewport matrix includes 320, 360, 390, 430, 768, 1024 and 1280px.
+- PikaNews desktop header fit at 1280px is fixed upstream in `PikaNews/frontend/css/styles.css` (source PR #114) and mirrored to `pikanews/css/styles.css`. Never make a one-off change in the central synced copy.
 
 ## What this repo is
 
