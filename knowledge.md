@@ -14,6 +14,7 @@ This section is authoritative and supersedes older dated PR/status snapshots bel
 - PikaNews source PR #113 added the original reader-facing news-verification guide. The guide is a regular `WebPage` in the ordinary PikaNews sitemap, not a `NewsArticle` and not a Google News sitemap entry. It is not evidence of original reporting.
 
 ### Verified responsive and build baseline
+- The GoGo root build regression for Arrow Out now checks that the synced guide title/H1 retain the product name and puzzle intent instead of pinning exact copy; upstream product sync can legitimately refresh editorial text.
 - Current toolchain: Node.js 24.12.0+, Vite 8.4.1 / Rolldown, esbuild 0.28.2, Firebase 13.4.0 and `@firebase/rules-unit-testing` 6.0.0. Use `npm ci --no-audit --no-fund` to validate the committed lockfile.
 - The React homepage mobile menu now has a mobile-only backdrop, body scroll lock, Escape close, focus restoration, and automatic close/unlock when resizing above 800px.
 - The mobile-responsive workflow builds and prerenders the PR homepage before serving it; it no longer tests stale committed bundles. The final Chromium suite passed **47 tests**, including GoGo navigation, PikaNews 320–1280px overflow, Arrow Out, Crystal Quest and Sarkari Sarthi flows.
