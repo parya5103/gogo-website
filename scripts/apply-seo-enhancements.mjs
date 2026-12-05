@@ -20,18 +20,18 @@ function robotsMeta(h,value){
 }
 function upsertUniqueTag(html, pattern, tag) {
   const matches = [...html.matchAll(pattern)];
-  if (!matches.length) return html.replace(/<\\/head>/i, "  " + tag + "\\n</head>");
+  if (!matches.length) return html.replace(/<\/head>/i, "  " + tag + "\n</head>");
   let output = html.replace(matches[0][0], tag);
   for (const duplicate of matches.slice(1)) output = output.replace(duplicate[0], "");
   return output;
 }
 function meta(h,attr,key,val){
-  const r=new RegExp(String.raw`<meta\\b(?=[^>]*\\b${attr}=["']${rx(key)}["'])[^>]*>`,"gi");
+  const r=new RegExp(String.raw\`<meta\b(?=[^>]*\b\${attr}=["']\${rx(key)}["'])[^>]*>\`,"gi");
   const tag='<meta '+attr+'="'+esc(key)+'" content="'+esc(val)+'">';
   return upsertUniqueTag(h,r,tag);
 }
 function link(h,rel,href,extra=""){
-  const r=new RegExp(String.raw`<link\\b(?=[^>]*\\brel=["']${rel}["'])[^>]*>`,"gi");
+  const r=new RegExp(String.raw\`<link\b(?=[^>]*\brel=["']\${rel}["'])[^>]*>\`,"gi");
   const tag='<link rel="'+rel+'" href="'+esc(href)+'"'+(extra?" "+extra:"")+">";
   return upsertUniqueTag(h,r,tag);
 }
