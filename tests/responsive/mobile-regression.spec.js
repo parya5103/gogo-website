@@ -85,6 +85,15 @@ test.describe('GoGo shared navigation accessibility', () => {
     await backdrop.click({ force: true });
     await expect(toggle).toHaveAttribute('aria-expanded', 'false');
     await expect(page.locator('body')).not.toHaveCSS('overflow', 'hidden');
+    await expect(toggle).toBeFocused();
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    await page.setViewportSize({ width: 1024, height: 768 });
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(backdrop).toBeHidden();
+    await expect(page.locator('body')).not.toHaveCSS('overflow', 'hidden');
+    await page.setViewportSize({ width: 390, height: 844 });
   });
 
   test('mobile navigation links remain reachable by keyboard', async ({ page }) => {
