@@ -17,21 +17,8 @@ function removeJobPostingJsonLd(html){
       const types = Array.isArray(value?.["@type"]) ? value["@type"] : [value?.["@type"]];
       return types.includes("JobPosting");
     };
-    if (Array.isArray(data)) {
-      const filtered = data.filter(value => !isJobPosting(value));
-      return filtered.length === data.length ? script : filtered.length
-        ? '<script type="application/ld+json">' + serializeJsonLd(filtered) + '</script>'
-        : "";
-    }
-    if (isJobPosting(data)) return "";
-    if (Array.isArray(data["@graph"])) {
-      const filtered = data["@graph"].filter(value => !isJobPosting(value));
-      if (filtered.length !== data["@graph"].length) {
-        data["@graph"] = filtered;
-        if (!filtered.length && Object.keys(data).every(key => key === "@context" || key === "@graph")) return "";
-        return '<script type="application/ld+json">' + serializeJsonLd(data) + '</script>';
-      }
-    }
+    if (Array.isArray(data)) return data.some(isJobPosting) ? "" : script;
+    if (isJobPosting(data) || (Array.isArray(data["@graph"]) && data["@graph"].some(isJobPosting))) return "";
     return script;
   });
 }
