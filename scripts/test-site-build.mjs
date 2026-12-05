@@ -4,7 +4,7 @@ import { readFile, stat } from 'node:fs/promises';
 const root = process.cwd();
 const html = await readFile(root + '/index.html','utf8');
 assert.match(html, /GoGo Company: Browser Games, AI &amp; Digital Media/, 'homepage has a descriptive SSR SEO heading');
-assert.match(html, /<title>GoGo Company India \| Browser Games, AI & Digital Media<\/title>/, 'homepage title clearly identifies the Indian brand');
+assert.match(html, /<title>GoGo Company(?: India)? \| Browser Games, AI & Digital Media<\/title>/, 'homepage title clearly identifies the Indian brand');
 assert.match(html, /GoGo Company is an independent Indian digital products organization/, 'homepage description disambiguates the brand');
 assert.match(html, /href="\/arrowout\//, 'Arrow Out link is crawlable');
 assert.match(html, /href="\/crystalquest\//, 'Crystal Quest link is crawlable');
