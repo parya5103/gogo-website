@@ -90,6 +90,10 @@ jobs:
           test -f pikanews/search.html
           test -f pikanews/sources.html
           test -f pikanews/editorial-policy.html
+          test -f pikanews/verify-news-online-india.html
+          grep -Fq '<link rel="canonical" href="https://gogocompany.in/pikanews/verify-news-online-india.html">' pikanews/verify-news-online-india.html
+          grep -Fq "verify-news-online-india.html" pikanews/sitemap.xml
+          grep -Fq 'href="verify-news-online-india.html"' pikanews/index.html
           test -f pikanews/css/styles.css
           test -f pikanews/js/app.js
           test -f pikanews/js/data.js
