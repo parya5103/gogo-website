@@ -35,21 +35,49 @@ function Navbar() {
   const {theme,setTheme} = useTheme();
   const [open,setOpen] = useState(false);
   const menuButtonRef = useRef(null);
-  const close = () => setOpen(false);
-  useEffect(() => { if (!open) return; const onKey = event => { if (event.key === 'Escape') { setOpen(false); menuButtonRef.current?.focus(); } }; document.addEventListener('keydown', onKey); return () => document.removeEventListener('keydown', onKey); }, [open]);
-  return <header className="site-nav">
-    <div className="nav-inner">
-      <a className="brand" href="/" aria-label="GoGo Company home"><span className="brand-mark">G<span>.</span></span><span>GoGo <b>Company</b></span></a>
-      <button ref={menuButtonRef} className="mobile-menu" type="button" aria-expanded={open} aria-controls="primary-nav" onClick={()=>setOpen(!open)} aria-label={open?'Close navigation':'Open navigation'}><span/><span/><span/></button>
-      <nav id="primary-nav" className={open?'nav-links is-open':'nav-links'} aria-label="Primary navigation">
-        <a href="#products" onClick={close}>Products</a><a href="/ai/" onClick={close}>AI Intelligence</a><a href="/about/" onClick={close}>About</a><a href="/contact/" onClick={close}>Contact</a>
-      </nav>
-      <div className="nav-actions">
-        <button className="icon-button" type="button" onClick={()=>setTheme(theme==='dark'?'light':'dark')} aria-label={'Switch to '+(theme==='dark'?'light':'dark')+' theme'}><Icon name={theme==='dark'?'sun':'moon'}/></button>
-        <button className="account-pill" type="button" data-gogo-open-account="true"><Icon name="user" size={17}/> <span>GoGo Account</span></button>
+  const close = () => {
+    setOpen(false);
+    menuButtonRef.current?.focus();
+  };
+  useEffect(() => {
+    if (!open) return;
+    const mobileQuery = window.matchMedia('(max-width: 800px)');
+    if (!mobileQuery.matches) {
+      setOpen(false);
+      return;
+    }
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = event => {
+      if (event.key === 'Escape') close();
+    };
+    const onBreakpointChange = event => {
+      if (!event.matches) setOpen(false);
+    };
+    document.addEventListener('keydown', onKey);
+    mobileQuery.addEventListener('change', onBreakpointChange);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      mobileQuery.removeEventListener('change', onBreakpointChange);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [open]);
+  return <>
+    <header className="site-nav">
+      <div className="nav-inner">
+        <a className="brand" href="/" aria-label="GoGo Company home"><span className="brand-mark">G<span>.</span></span><span>GoGo <b>Company</b></span></a>
+        <button ref={menuButtonRef} className="mobile-menu" type="button" aria-expanded={open} aria-controls="primary-nav" onClick={()=>setOpen(!open)} aria-label={open?'Close navigation':'Open navigation'}><span/><span/><span/></button>
+        <nav id="primary-nav" className={open?'nav-links is-open':'nav-links'} aria-label="Primary navigation">
+          <a href="#products" onClick={close}>Products</a><a href="/ai/" onClick={close}>AI Intelligence</a><a href="/about/" onClick={close}>About</a><a href="/contact/" onClick={close}>Contact</a>
+        </nav>
+        <div className="nav-actions">
+          <button className="icon-button" type="button" onClick={()=>setTheme(theme==='dark'?'light':'dark')} aria-label={'Switch to '+(theme==='dark'?'light':'dark')+' theme'}><Icon name={theme==='dark'?'sun':'moon'}/></button>
+          <button className="account-pill" type="button" data-gogo-open-account="true"><Icon name="user" size={17}/> <span>GoGo Account</span></button>
+        </div>
       </div>
-    </div>
-  </header>;
+    </header>
+    {open ? <button className="nav-backdrop" type="button" aria-label="Close navigation menu" onClick={close}/> : null}
+  </>;
 }
 function ArrowArt(){return <div className="art-board arrows-art" aria-hidden="true"><span>↗</span><span>↘</span><span>↖</span><span>↗</span><span>↙</span><span>↘</span><i/><i/></div>}
 function CareerArt(){return <div className="art-board career-art" aria-hidden="true"><div className="paper"><b>CAREER UPDATE</b><i/><i/><i/><span>✓ VERIFIED SOURCE</span></div><div className="orbit-dot"/></div>}

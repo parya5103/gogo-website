@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const BASE = process.env.BASE_URL || 'https://gogocompany.in';
+// Cover phone widths, the 1280px header fit, focus restoration and desktop resize cleanup.
 const widths = [320, 360, 390, 430, 768, 1024, 1280];
 const routes = [
   { name: 'GoGo home', path: '/', kind: 'gogo' },
@@ -21,6 +22,9 @@ async function noHorizontalOverflow(page) {
   const metrics = await page.evaluate(() => {
     const width = document.documentElement.clientWidth;
     const offenders = [...document.querySelectorAll("body *")].map(el => {
+      // Closed off-canvas drawers are intentionally positioned outside the viewport.
+      // Their contents are not visible and must not count as page overflow.
+      if (el.closest('#mobile-menu:not(.open), #navMenu:not(.active)')) return null;
       const r = el.getBoundingClientRect();
       const s = getComputedStyle(el);
       let clipped = false;
@@ -32,7 +36,7 @@ async function noHorizontalOverflow(page) {
         }
       }
       return { tag: el.tagName.toLowerCase(), id: el.id, className: typeof el.className === "string" ? el.className.slice(0, 100) : "", left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), position: s.position, overflowX: s.overflowX, clipped };
-    }).filter(x => !x.clipped && x.width > 0 && (x.left < -1 || x.right > width + 1)).slice(0, 12);
+    }).filter(x => x && !x.clipped && x.width > 0 && (x.left < -1 || x.right > width + 1)).slice(0, 12);
     const ticker = [".ticker", ".ticker-inner", ".ticker-label", ".ticker-viewport", ".ticker-track"].map(selector => {
       const el = document.querySelector(selector);
       if (!el) return { selector, missing: true };
@@ -61,28 +65,44 @@ test.describe('GoGo shared navigation accessibility', () => {
   test('mobile menu opens with keyboard, exposes state, closes with Escape and returns focus', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await openPage(page, '/');
-    const toggle = page.locator('.nav-toggle');
-    const nav = page.locator('#site-nav');
+    const toggle = page.locator('.mobile-menu');
+    const nav = page.locator('#primary-nav');
+    const backdrop = page.locator('.nav-backdrop');
     await expect(toggle).toBeVisible();
     await toggle.focus();
     await page.keyboard.press('Enter');
     await expect(toggle).toHaveAttribute('aria-expanded', 'true');
-    await expect(nav).toHaveClass(/open/);
+    await expect(nav).toHaveClass(/is-open/);
+    await expect(backdrop).toBeVisible();
     await expect(page.locator('body')).toHaveCSS('overflow', 'hidden');
     await page.keyboard.press('Escape');
     await expect(toggle).toHaveAttribute('aria-expanded', 'false');
-    await expect(nav).not.toHaveClass(/open/);
+    await expect(nav).not.toHaveClass(/is-open/);
+    await expect(backdrop).toBeHidden();
     await expect(page.locator('body')).not.toHaveCSS('overflow', 'hidden');
     await expect(toggle).toBeFocused();
+    await toggle.click();
+    await backdrop.click({ force: true });
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(page.locator('body')).not.toHaveCSS('overflow', 'hidden');
+    await expect(toggle).toBeFocused();
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    await page.setViewportSize({ width: 1024, height: 768 });
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(backdrop).toBeHidden();
+    await expect(page.locator('body')).not.toHaveCSS('overflow', 'hidden');
+    await page.setViewportSize({ width: 390, height: 844 });
   });
 
   test('mobile navigation links remain reachable by keyboard', async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 800 });
     await openPage(page, '/');
-    const toggle = page.locator('.nav-toggle');
+    const toggle = page.locator('.mobile-menu');
     await toggle.focus();
     await page.keyboard.press('Space');
-    const firstLink = page.locator('#site-nav a').first();
+    const firstLink = page.locator('#primary-nav a').first();
     await expect(firstLink).toBeVisible();
     await firstLink.focus();
     await expect(firstLink).toBeFocused();
