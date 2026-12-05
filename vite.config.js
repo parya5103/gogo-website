@@ -13,6 +13,17 @@ export default defineConfig({
     emptyOutDir: true,
     sourcemap: false,
     cssMinify: true,
-    rollupOptions: { output: { manualChunks: { react: ['react', 'react-dom'] } } }
-  }
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            {
+              name: 'react',
+              test: /node_modules[\\/](?:react|react-dom)(?:[\\/]|$)/,
+            },
+          ],
+        },
+      },
+    },
+  },
 });
