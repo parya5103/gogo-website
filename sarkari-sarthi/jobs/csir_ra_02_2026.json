@@ -1,0 +1,80 @@
+{
+  "id": "csir_ra_02_2026",
+  "title": "CSIR Recruitment 2026 – 29 Security, Translation, Driver & MTS Posts",
+  "url": "https://recruitment.csir.res.in/",
+  "source": "recruitment.csir.res.in",
+  "description": "The Council of Scientific & Industrial Research (CSIR) invites online applications for 29 direct-recruitment posts under Advertisement R&A/02/2026: Security Officer (1), Security Assistant/Watch & Ward Assistant (3), Junior Hindi Translator (1), Driver (1) and Multi-Tasking Staff (23). Registration opened on 20 November 2026 at 10:00 AM and applications plus fee payment close on 21 December 2026 at 5:00 PM. The advertisement dated 20 November was amended by a corrigendum dated 21 November: the minimum age is 18 and the upper age is post-specific on the closing date—35 years for Security Officer, 28 for Security Assistant, 30 for Junior Hindi Translator, 27 for Driver and 25 for MTS. Qualifications vary by post: MTS requires Matriculation; Driver requires Matriculation, valid LMV/HMV licence, motor-mechanism knowledge and three years of driving experience; Junior Hindi Translator requires the prescribed Master's degree and translation qualification/experience; the security posts require the specified Ex-Servicemen/JCO or equivalent background and security experience. Pay Matrix Levels 1–7 apply by post. The application fee is ₹500, with exemptions for women, SC/ST, PwBD and Ex-Servicemen candidates. Screening, written examinations and post-specific skill, physical or personality tests are detailed in the official advertisement and corrigendum.",
+  "pdf_link": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+  "important_dates": {
+    "found_date": "20-11-2026",
+    "application_start_date": "20-11-2026",
+    "application_start_time": "10:00 AM IST",
+    "last_date": "21-12-2026",
+    "application_end_time": "5:00 PM IST"
+  },
+  "category": "Central Government",
+  "skills": [
+    "Office Administration",
+    "Security",
+    "Hindi Translation",
+    "Driving"
+  ],
+  "scraped_at": "2026-11-30",
+  "job_title": "CSIR Recruitment 2026 – 29 Posts: Security Officer, Security Assistant, Junior Hindi Translator, Driver & MTS",
+  "valid_through": "21-12-2026",
+  "organization": "Council of Scientific & Industrial Research (CSIR)",
+  "department": "Department of Scientific and Industrial Research, Ministry of Science & Technology, Government of India",
+  "recruitment_board": "CSIR Headquarters – R&A Section",
+  "location": {
+    "addressCountry": "IN"
+  },
+  "state": null,
+  "district": null,
+  "vacancies": 29,
+  "advertisement_no": "R&A/02/2026",
+  "qualification": "Post-specific qualifications: Security Officer—Ex-Servicemen JCO (Subedar or higher) or equivalent paramilitary rank with 10 years of security experience (five years for specified Short Service Commissioned Officers/Assistant Commandants); Security Assistant/Watch & Ward Assistant—Ex-Servicemen JCO or equivalent paramilitary rank with five years of security experience; Junior Hindi Translator—prescribed Master's degree in Hindi/English or the specified subject-language combination, plus a recognized translation diploma/certificate or two years of translation experience; Driver—10th pass, valid LMV and HMV licences, motor-mechanism knowledge and at least three years of driving experience; MTS—Matriculation or equivalent pass.",
+  "minimum_qualification": "Varies by post: 10th pass for MTS; 10th plus valid LMV/HMV licences and three years' driving experience for Driver; prescribed Master's degree and translation qualification/experience for JHT; Ex-Servicemen/JCO or equivalent security background for Security Officer and Security Assistant.",
+  "age_limit": "Minimum 18 years; upper age on 21-12-2026 varies by post: Security Officer 35, Security Assistant 28, Junior Hindi Translator 30, Driver 27 and MTS 25 years. The 21-11-2026 corrigendum clarifies the closing date as the age cut-off; other relaxations follow CSIR/GoI rules.",
+  "age_min": "18",
+  "age_max": null,
+  "age_relaxation": "Post- and category-specific relaxations under CSIR/GoI rules. The notice specifies concessions for ST/OBC-NCL/PwBD/Ex-Servicemen, eligible widows/divorced/separated women for Group-C posts and qualifying CSIR/Government employees; see the official advertisement and corrigendum.",
+  "salary": "Pay Matrix Levels 1–7 (post-wise).",
+  "pay_scale": "Security Officer Level 7: ₹44,900–₹1,42,400; Security Assistant and Junior Hindi Translator Level 6: ₹35,400–₹1,12,400; Driver Level 2: ₹19,900–₹63,200; MTS Level 1: ₹18,000–₹56,900.",
+  "application_fee": "₹500; exempt for Women, SC/ST, PwBD and Ex-Servicemen candidates. Online payment through SBI Collect.",
+  "selection_process": "Post-wise screening, written examinations and the prescribed skill, trade, physical or personality assessment tests. See the official advertisement for each post code.",
+  "employment_type": "OTHER",
+  "official_notification_url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+  "official_application_url": "https://recruitment.csir.res.in/",
+  "official_website": "https://www.csir.res.in/",
+  "description_summary": "CSIR's R&A/02/2026 direct recruitment covers 29 vacancies across five post categories.",
+  "published_date": "20-11-2026",
+  "description_complete": true,
+  "original_source_url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+  "last_verified": "2026-11-30",
+  "status": "active",
+  "verification_status": "official_verified",
+  "links": [
+    "https://recruitment.csir.res.in/",
+    "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+    "https://www.csir.res.in/sites/default/files/2026-11/corrigendum_advt.pdf",
+    "https://www.csir.res.in/"
+  ],
+  "source_refs": [
+    {
+      "source": "recruitment.csir.res.in",
+      "url": "https://recruitment.csir.res.in/"
+    },
+    {
+      "source": "recruitment.csir.res.in",
+      "url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf"
+    },
+    {
+      "source": "csir.res.in",
+      "url": "https://www.csir.res.in/sites/default/files/2026-11/corrigendum_advt.pdf"
+    },
+    {
+      "source": "csir.res.in",
+      "url": "https://www.csir.res.in/"
+    }
+  ]
+}

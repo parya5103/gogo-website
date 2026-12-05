@@ -1,9 +1,176 @@
 {
-  "last_updated": "2026-11-30T11:19:32.088995",
-  "total_jobs": 347,
-  "active_jobs": 300,
+  "last_updated": "2026-11-30T11:52:55.848548",
+  "total_jobs": 351,
+  "active_jobs": 304,
   "expired_jobs": 47,
   "jobs": [
+    {
+      "id": "csir_ra_02_2026",
+      "title": "CSIR Recruitment 2026 – 29 Security, Translation, Driver & MTS Posts",
+      "url": "https://recruitment.csir.res.in/",
+      "source": "recruitment.csir.res.in",
+      "description": "The Council of Scientific & Industrial Research (CSIR) invites online applications for 29 direct-recruitment posts under Advertisement R&A/02/2026: Security Officer (1), Security Assistant/Watch & Ward Assistant (3), Junior Hindi Translator (1), Driver (1) and Multi-Tasking Staff (23). Registration opened on 20 November 2026 at 10:00 AM and applications plus fee payment close on 21 December 2026 at 5:00 PM. The advertisement dated 20 November was amended by a corrigendum dated 21 November: the minimum age is 18 and the upper age is post-specific on the closing date—35 years for Security Officer, 28 for Security Assistant, 30 for Junior Hindi Translator, 27 for Driver and 25 for MTS. Qualifications vary by post: MTS requires Matriculation; Driver requires Matriculation, valid LMV/HMV licence, motor-mechanism knowledge and three years of driving experience; Junior Hindi Translator requires the prescribed Master's degree and translation qualification/experience; the security posts require the specified Ex-Servicemen/JCO or equivalent background and security experience. Pay Matrix Levels 1–7 apply by post. The application fee is ₹500, with exemptions for women, SC/ST, PwBD and Ex-Servicemen candidates. Screening, written examinations and post-specific skill, physical or personality tests are detailed in the official advertisement and corrigendum.",
+      "pdf_link": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+      "important_dates": {
+        "found_date": "20-11-2026",
+        "application_start_date": "20-11-2026",
+        "application_start_time": "10:00 AM IST",
+        "last_date": "21-12-2026",
+        "application_end_time": "5:00 PM IST"
+      },
+      "category": "Central Government",
+      "skills": [
+        "Office Administration",
+        "Security",
+        "Hindi Translation",
+        "Driving"
+      ],
+      "scraped_at": "2026-11-30",
+      "job_title": "CSIR Recruitment 2026 – 29 Posts: Security Officer, Security Assistant, Junior Hindi Translator, Driver & MTS",
+      "valid_through": "21-12-2026",
+      "organization": "Council of Scientific & Industrial Research (CSIR)",
+      "department": "Department of Scientific and Industrial Research, Ministry of Science & Technology, Government of India",
+      "recruitment_board": "CSIR Headquarters – R&A Section",
+      "location": {
+        "addressCountry": "IN"
+      },
+      "state": null,
+      "district": null,
+      "vacancies": 29,
+      "advertisement_no": "R&A/02/2026",
+      "qualification": "Post-specific qualifications: Security Officer—Ex-Servicemen JCO (Subedar or higher) or equivalent paramilitary rank with 10 years of security experience (five years for specified Short Service Commissioned Officers/Assistant Commandants); Security Assistant/Watch & Ward Assistant—Ex-Servicemen JCO or equivalent paramilitary rank with five years of security experience; Junior Hindi Translator—prescribed Master's degree in Hindi/English or the specified subject-language combination, plus a recognized translation diploma/certificate or two years of translation experience; Driver—10th pass, valid LMV and HMV licences, motor-mechanism knowledge and at least three years of driving experience; MTS—Matriculation or equivalent pass.",
+      "minimum_qualification": "Varies by post: 10th pass for MTS; 10th plus valid LMV/HMV licences and three years' driving experience for Driver; prescribed Master's degree and translation qualification/experience for JHT; Ex-Servicemen/JCO or equivalent security background for Security Officer and Security Assistant.",
+      "age_limit": "Minimum 18 years; upper age on 21-12-2026 varies by post: Security Officer 35, Security Assistant 28, Junior Hindi Translator 30, Driver 27 and MTS 25 years. The 21-11-2026 corrigendum clarifies the closing date as the age cut-off; other relaxations follow CSIR/GoI rules.",
+      "age_min": "18",
+      "age_max": null,
+      "age_relaxation": "Post- and category-specific relaxations under CSIR/GoI rules. The notice specifies concessions for ST/OBC-NCL/PwBD/Ex-Servicemen, eligible widows/divorced/separated women for Group-C posts and qualifying CSIR/Government employees; see the official advertisement and corrigendum.",
+      "salary": "Pay Matrix Levels 1–7 (post-wise).",
+      "pay_scale": "Security Officer Level 7: ₹44,900–₹1,42,400; Security Assistant and Junior Hindi Translator Level 6: ₹35,400–₹1,12,400; Driver Level 2: ₹19,900–₹63,200; MTS Level 1: ₹18,000–₹56,900.",
+      "application_fee": "₹500; exempt for Women, SC/ST, PwBD and Ex-Servicemen candidates. Online payment through SBI Collect.",
+      "selection_process": "Post-wise screening, written examinations and the prescribed skill, trade, physical or personality assessment tests. See the official advertisement for each post code.",
+      "employment_type": "OTHER",
+      "official_notification_url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+      "official_application_url": "https://recruitment.csir.res.in/",
+      "official_website": "https://www.csir.res.in/",
+      "description_summary": "CSIR's R&A/02/2026 direct recruitment covers 29 vacancies across five post categories.",
+      "published_date": "20-11-2026",
+      "description_complete": true,
+      "original_source_url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+      "last_verified": "2026-11-30",
+      "status": "active",
+      "verification_status": "official_verified",
+      "links": [
+        "https://recruitment.csir.res.in/",
+        "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+        "https://www.csir.res.in/sites/default/files/2026-11/corrigendum_advt.pdf",
+        "https://www.csir.res.in/"
+      ],
+      "source_refs": [
+        {
+          "source": "recruitment.csir.res.in",
+          "url": "https://recruitment.csir.res.in/"
+        },
+        {
+          "source": "recruitment.csir.res.in",
+          "url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf"
+        },
+        {
+          "source": "csir.res.in",
+          "url": "https://www.csir.res.in/sites/default/files/2026-11/corrigendum_advt.pdf"
+        },
+        {
+          "source": "csir.res.in",
+          "url": "https://www.csir.res.in/"
+        }
+      ]
+    },
+    {
+      "id": "b379a4216642ed20155ffecdfb64f61e",
+      "title": "CSIR-IGIB Technician Recruitment 2026 – 8 RAC & MLT Posts",
+      "url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2",
+      "source": "recruitment.igib.res.in",
+      "description": "CSIR-IGIB invites online applications for 08 Technician (1) [Gr. II (1)] posts under Advertisement No. 05/2026: 01 Refrigeration and Air Conditioning (RAC) post and 07 Medical Lab Technician (MLT) posts. For either trade, candidates need SSC/10th with Science and at least 55% marks plus the relevant ITI or National/State Trade Certificate; alternatively, the notice accepts a two-year full-time apprenticeship in the relevant trade or three years of relevant work experience in a Government ministry, department, organisation, PSU or autonomous body. Pay Level 2 is ₹19,900–₹63,200. The upper age limit is 28 years and the minimum age is 18, calculated on 20 December 2026, with CSIR/GoI relaxations. The application fee is ₹500; SC, ST, PwBD, women and Ex-Servicemen candidates are exempt. Selection includes application screening, a trade test and a competitive written examination (OMR/CBT, 150 questions, 2 hours 30 minutes). Applications are open from 29 November 2026 at 10:00 AM to 20 December 2026 at 5:00 PM. The posts carry All India Service Liability, so selected candidates may be posted anywhere in India.",
+      "pdf_link": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
+      "important_dates": {
+        "found_date": "29-11-2026",
+        "application_start_date": "29-11-2026",
+        "application_start_time": "10:00 AM IST",
+        "last_date": "20-12-2026",
+        "application_end_time": "5:00 PM IST"
+      },
+      "category": "Technical",
+      "skills": [
+        "Refrigeration and Air Conditioning",
+        "Medical Laboratory Technician"
+      ],
+      "scraped_at": "2026-11-30T11:19:36.770883",
+      "links": [
+        "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2",
+        "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2/download",
+        "https://www.igib.res.in/PermanentPositions",
+        "https://recruitment.igib.res.in/",
+        "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf"
+      ],
+      "job_title": "CSIR-IGIB Technician (1) [Gr. II (1)] – 8 Posts (RAC & MLT)",
+      "valid_through": "20-12-2026",
+      "organization": "CSIR–Institute of Genomics & Integrative Biology (CSIR-IGIB)",
+      "department": "Council of Scientific & Industrial Research, Ministry of Science & Technology, Government of India",
+      "recruitment_board": "CSIR-IGIB",
+      "location": {
+        "addressCountry": "IN"
+      },
+      "state": null,
+      "district": null,
+      "vacancies": 8,
+      "advertisement_no": "05/2026",
+      "qualification": "SSC/10th with Science and at least 55% marks, plus a relevant ITI or National/State Trade Certificate in RAC or Medical Lab Technician; OR a two-year full-time apprenticeship in the relevant trade from a recognized institution; OR three years of relevant work experience in a Government ministry, department, organisation, PSU or autonomous body.",
+      "minimum_qualification": "10th/SSC with Science and 55% marks plus the relevant trade certificate, or a two-year relevant apprenticeship, or three years of relevant Government/PSU/autonomous-body experience.",
+      "age_limit": "18–28 years as on 20-12-2026; relaxations as per CSIR/GoI rules.",
+      "age_min": "18",
+      "age_max": "28",
+      "age_relaxation": "SC: 5 years; OBC (Non-Creamy Layer): 3 years; PwBD: 10 years; Ex-Servicemen: 3 years after deduction of military service; other relaxations as per CSIR/GoI rules.",
+      "salary": "Pay Level 2: ₹19,900–₹63,200.",
+      "pay_scale": "Pay Matrix Level 2: ₹19,900–₹63,200.",
+      "application_fee": "₹500 (non-refundable); exempt for SC/ST/PwBD/Women/Ex-Servicemen. Payment through SBI Collect.",
+      "selection_process": "Application screening, relevant trade test, followed by competitive written examination (OMR/CBT; 150 questions; 2 hours 30 minutes).",
+      "employment_type": "FULL_TIME",
+      "official_notification_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
+      "official_application_url": "https://recruitment.igib.res.in/",
+      "official_website": "https://www.igib.res.in/PermanentPositions",
+      "description_summary": "CSIR-IGIB has 8 Technician (1) vacancies: 1 RAC and 7 Medical Lab Technician posts.",
+      "published_date": "29-11-2026",
+      "original_source_url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2",
+      "last_verified": "2026-11-30",
+      "status": "active",
+      "verification_status": "official_verified",
+      "description_complete": true,
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683"
+        },
+        {
+          "source": "recruitment.igib.res.in",
+          "url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2"
+        },
+        {
+          "source": "recruitment.igib.res.in",
+          "url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2/download"
+        },
+        {
+          "source": "igib.res.in",
+          "url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf"
+        },
+        {
+          "source": "igib.res.in",
+          "url": "https://www.igib.res.in/PermanentPositions"
+        },
+        {
+          "source": "recruitment.igib.res.in",
+          "url": "https://recruitment.igib.res.in/"
+        }
+      ]
+    },
     {
       "id": "5ccd399e8537b84c5a77d05981e8dc67",
       "title": "ACTREC Notification 2026 - Walk-in-Interview for Various Assistant Medical Administrator Posts",
@@ -13881,9 +14048,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/grse-notification-2026-apply-online-for-211-apprentice-hr-trainee-posts/45678",
-      "last_verified": "2026-11-30T11:19:36.770917",
+      "last_verified": "2026-11-30T11:52:55.848548",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/grse-notification-2026-apply-online-for-211-apprentice-hr-trainee-posts/45678"
+        }
+      ]
     },
     {
       "id": "d72390f7d4c6b1e1465dbb331ef83fdf",
@@ -13926,9 +14099,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/cutn-notification-2026-apply-online-for-03-project-assistant-posts/45685",
-      "last_verified": "2026-11-30T11:19:36.770856",
+      "last_verified": "2026-11-30T11:52:55.848548",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/cutn-notification-2026-apply-online-for-03-project-assistant-posts/45685"
+        }
+      ]
     },
     {
       "id": "e07c48b0e0188cc5df83045a5a3deb22",
@@ -13972,54 +14151,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/tiss-notification-2026-apply-online-for-executive-assistant-posts/45682",
-      "last_verified": "2026-11-30T11:19:36.770900",
+      "last_verified": "2026-11-30T11:52:55.848548",
       "status": "active",
-      "verification_status": "secondary_source_only"
-    },
-    {
-      "id": "b379a4216642ed20155ffecdfb64f61e",
-      "title": "CSIR IGIB Notification 2026 - Apply Online for 08 Medical Lab Technician and RAC Posts",
-      "url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683",
-      "source": "allgovernmentjobs.in",
-      "description": "CSIR-Institute of Genomics & Integrative Biology (CSIR-IGIB) has released the official notification for the recruitment of 08 Medical Lab Technician and RAC Jobs. Candidates who have passed 10th or ITI can grab this chance and apply for the CSIR IGIB Notification 2026 . Here we have included the age limit, selection process, salary structure, education details, application fee, and how to apply for these posts. Interested and eligible candidates can apply online by the last date of applicatio...",
-      "pdf_link": null,
-      "important_dates": {
-        "found_date": "29-11-2026"
-      },
-      "category": "Medical",
-      "skills": [],
-      "scraped_at": "2026-11-30T11:19:36.770883",
-      "links": [],
-      "job_title": "CSIR IGIB Notification 2026 - Apply Online for 08 Medical Lab Technician and RAC Posts",
-      "valid_through": null,
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683",
-      "last_verified": "2026-11-30T11:19:36.770883",
-      "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/tiss-notification-2026-apply-online-for-executive-assistant-posts/45682"
+        }
+      ]
     },
     {
       "id": "3b8bc55793402330e6bd6afadacf2e07",
@@ -14062,9 +14202,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/sctimst-recruitment-2026-walk-in-interview-for-various-project-technical-support-iii-posts/45681",
-      "last_verified": "2026-11-30T11:19:36.774265",
+      "last_verified": "2026-11-30T11:52:55.848548",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/sctimst-recruitment-2026-walk-in-interview-for-various-project-technical-support-iii-posts/45681"
+        }
+      ]
     },
     {
       "id": "6b510f415bbca068653d6fc9306b5740",
@@ -14107,9 +14253,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/nit-goa-recruitment-2026-apply-online-for-various-faculty-posts/45679",
-      "last_verified": "2026-11-30T11:19:36.774306",
+      "last_verified": "2026-11-30T11:52:55.848548",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/nit-goa-recruitment-2026-apply-online-for-various-faculty-posts/45679"
+        }
+      ]
     },
     {
       "id": "5d55732029be55e5db7c4969371c30e6",
@@ -14152,9 +14304,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/igims-recruitment-2026-walk-in-interview-for-07-senior-resident-posts/45680",
-      "last_verified": "2026-11-30T11:19:36.774289",
+      "last_verified": "2026-11-30T11:52:55.848548",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/igims-recruitment-2026-walk-in-interview-for-07-senior-resident-posts/45680"
+        }
+      ]
     },
     {
       "id": "18cba557970dc0b1316d17499bd58980",
@@ -14243,7 +14401,149 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/csir-ncl-recruitment-2026-apply-online-for-various-project-associate-i-posts/45677",
-      "last_verified": "2026-11-30T11:19:36.774325",
+      "last_verified": "2026-11-30T11:52:55.848548",
+      "status": "active",
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/csir-ncl-recruitment-2026-apply-online-for-various-project-associate-i-posts/45677"
+        }
+      ]
+    },
+    {
+      "id": "b379a4216642ed20155ffecdfb64f61e",
+      "title": "CSIR IGIB Notification 2026 - Apply Online for 08 Medical Lab Technician and RAC Posts",
+      "url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683",
+      "source": "allgovernmentjobs.in",
+      "description": "CSIR-Institute of Genomics & Integrative Biology (CSIR-IGIB) has released the official notification for the recruitment of 08 Medical Lab Technician and RAC Jobs. Candidates who have passed 10th or ITI can grab this chance and apply for the CSIR IGIB Notification 2026 . Here we have included the age limit, selection process, salary structure, education details, application fee, and how to apply for these posts. Interested and eligible candidates can apply online by the last date of applicatio...",
+      "pdf_link": null,
+      "important_dates": {
+        "found_date": "29-11-2026"
+      },
+      "category": "Medical",
+      "skills": [],
+      "scraped_at": "2026-11-30T11:53:01.221060",
+      "links": [],
+      "job_title": "CSIR IGIB Notification 2026 - Apply Online for 08 Medical Lab Technician and RAC Posts",
+      "valid_through": null,
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683",
+      "last_verified": "2026-11-30T11:53:01.221060",
+      "status": "active",
+      "verification_status": "secondary_source_only"
+    },
+    {
+      "id": "6383eb935fc530e3ba174f10e2465223",
+      "title": "MSEBHCL Notification 2026 - Apply Offline for 03 Executive Director Posts",
+      "url": "https://allgovernmentjobs.in/msebhcl-notification-2026-apply-offline-for-03-executive-director-posts/45684",
+      "source": "allgovernmentjobs.in",
+      "description": "The Maharashtra State Electricity Board Holding Company (MSEBHCL) has officially released the notification to fill the vacancies of 03 Executive Director Jobs. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech in Electrical, Electronics, and Mechanical Engineering can apply for the MSEBHCL Notification 2026 . The interested applicants can apply in offline mode. Here we hav...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "21-12-2026",
+        "found_date": "30-11-2026"
+      },
+      "category": "General",
+      "skills": [],
+      "scraped_at": "2026-11-30T11:53:01.221047",
+      "links": [],
+      "job_title": "MSEBHCL Notification 2026 - Apply Offline for 03 Executive Director Posts",
+      "valid_through": "21-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/msebhcl-notification-2026-apply-offline-for-03-executive-director-posts/45684",
+      "last_verified": "2026-11-30T11:53:01.221047",
+      "status": "active",
+      "verification_status": "secondary_source_only"
+    },
+    {
+      "id": "4c620bc6d74fde65ef81df8231ece251",
+      "title": "AIIMS Delhi Notification 2026 - Apply for Project Research Scientist I Posts",
+      "url": "https://allgovernmentjobs.in/aiims-delhi-notification-2026-apply-for-project-research-scientist-i-posts/45686",
+      "source": "allgovernmentjobs.in",
+      "description": "All India Institute of Medical Sciences, Delhi (AIIMS Delhi) has officially released the notification for 2026. Allotted various vacancies for Project Research Scientist I Jobs. Candidates who have qualified in MBBS, BDS, or B.V.Sc can grab this chance and apply for the AIIMS Delhi Notification 2026 . Here we provide more details about the age limit, selection process, salary structure, education details, application fee, and how to apply for these posts. If you are looking for more, here is ...",
+      "pdf_link": null,
+      "important_dates": {
+        "found_date": "12-12-2026"
+      },
+      "category": "Medical",
+      "skills": [],
+      "scraped_at": "2026-11-30T11:53:01.221009",
+      "links": [],
+      "job_title": "AIIMS Delhi Notification 2026 - Apply for Project Research Scientist I Posts",
+      "valid_through": null,
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/aiims-delhi-notification-2026-apply-for-project-research-scientist-i-posts/45686",
+      "last_verified": "2026-11-30T11:53:01.221009",
       "status": "active",
       "verification_status": "secondary_source_only"
     },
