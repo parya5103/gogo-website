@@ -80,3 +80,9 @@ The existing Arrow Out guide now leads with the observed search intent, `arrow o
 
 ## PikaNews committed metadata consistency — 5 December 2026
 The metadata generator now uses a 135-character PikaNews description, within the SEO regression limit of 70–160 characters. The committed `pikanews/index.html` and Twitter description are aligned to the same text, and the build regression test checks the committed snippet so generated and deployed HTML cannot silently drift.
+
+
+## PikaNews original news-literacy guide — 5 December 2026
+Added `/pikanews/verify-news-online-india.html` in the PikaNews source repo as a substantive evergreen reader guide. It explains how to open original reports, trace government/job/exam announcements to primary documents, compare independent coverage, inspect images/video context, verify dates and numbers, and pause before forwarding. It clearly discloses PikaNews's automated aggregation model and does not claim independent fact-checking.
+
+The guide links to PIB Fact Check only for claims within the Union Government's remit and explains that this is not a universal fact-checking service. It also links to Google Fact Check Explorer with the caveat that no result does not prove a claim. The page is in the normal XML sitemap, not the Google News sitemap, and is linked from the homepage reader guidance. Source PR #113 merged; source CI's final run passed 194 tests plus homepage SEO, CodeQL, Trivy and Gitleaks. GoGo's PikaNews sync workflow was updated to verify the new page, canonical, homepage link and sitemap entry; verify the scheduled/immediate sync and deployed page before treating it as live. No traffic/indexing uplift is claimed until Search Console recrawl data supports it.
