@@ -98,12 +98,11 @@ const incompletePage = await readFile(new URL("../sarkari-sarthi/job/" + incompl
 assert.match(incompletePage, /<meta name="robots" content="noindex,follow">/, "thin, unverified Employment News excerpts must remain directly accessible but noindex");
 assert.doesNotMatch(sitemap, new RegExp("sarkari-sarthi/job/" + incompleteId + "/"), "thin, unverified detail pages must be excluded from the product sitemap");
 
-// This Employment News record was subsequently enriched with official
-// notification/application links, complete facts, a verified deadline and
-// a substantial description. The old hard-coded noindex assertion became
-// stale: it now satisfies the central and source indexation gates.
-const verifiedId = "en_214e74070f15cf22b137f10a8019fbe1";
-const verifiedPage = await readFile(new URL("../sarkari-sarthi/job/" + verifiedId + "/index.html", import.meta.url), "utf8");
-assert.match(verifiedPage, /<meta name="robots" content="index,follow,max-image-preview:large">/, "fully verified, complete and current job detail should be indexable");
-assert.match(verifiedPage, /"@type": "JobPosting"/, "eligible verified job detail should carry JobPosting structured data");
-assert.match(sitemap, new RegExp("sarkari-sarthi/job/" + verifiedId + "/"), "eligible verified job detail must be included in the product sitemap");
+// The IHMCT Kovalam record was fully verified, but its published deadline was
+// 30 November 2026. Once that date passes, the detail remains accessible but
+// must lose JobPosting markup and be excluded from the indexable sitemap.
+const expiredId = "en_214e74070f15cf22b137f10a8019fbe1";
+const expiredPage = await readFile(new URL("../sarkari-sarthi/job/" + expiredId + "/index.html", import.meta.url), "utf8");
+assert.match(expiredPage, /<meta name="robots" content="noindex,follow">/, "verified but expired job details must remain accessible but noindex");
+assert.doesNotMatch(expiredPage, /"@type": "JobPosting"/, "expired job details must not advertise active JobPosting structured data");
+assert.doesNotMatch(sitemap, new RegExp("sarkari-sarthi/job/" + expiredId + "/"), "expired job details must be excluded from the product sitemap");

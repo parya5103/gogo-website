@@ -118,3 +118,22 @@ assert.ok(publishedGamesHub.includes('href="/arrowout/guide/"'), "game hub must 
 assert.ok(publishedGamesHub.includes('href="/crystalquest/guide/"'), "game hub must link to the canonical Crystal Quest guide");
 assert.ok(!publishedGamesHub.includes('/arrowout/about.html'), "legacy Arrow Out guide URL must not be linked");
 assert.ok(!publishedGamesHub.includes('/crystalquest/guide.html'), "legacy Crystal Quest guide URL must not be linked");
+
+const homepageSource = await readFile(new URL("../frontend/src/App.jsx", import.meta.url), "utf8");
+const homepageHtml = await readFile(new URL("../index.html", import.meta.url), "utf8");
+assert.match(homepageSource, /guideLinks:\[\{href:'\/arrowout\/guide\//,
+  "homepage product data must expose the canonical Arrow Out guide link");
+assert.match(homepageSource, /guideLinks:\[\{href:'\/crystalquest\/guide\//,
+  "homepage product data must expose the canonical Crystal Quest guide link");
+assert.match(homepageSource, /item\.guideLinks\?\.length/,
+  "homepage product cards must render their guide links");
+assert.ok(homepageHtml.includes('href="/arrowout/guide/"'),
+  "prerendered homepage must link directly to the canonical Arrow Out guide");
+assert.ok(homepageHtml.includes('href="/arrowout/strategy.html"'),
+  "prerendered homepage must link directly to the canonical Arrow Out strategy page");
+assert.ok(homepageHtml.includes('href="/crystalquest/guide/"'),
+  "prerendered homepage must link directly to the canonical Crystal Quest guide");
+assert.ok(homepageHtml.includes('href="/crystalquest/strategy.html"'),
+  "prerendered homepage must link directly to the canonical Crystal Quest strategy page");
+assert.ok(homepageHtml.includes('href="/free-online-games/"'),
+  "homepage footer must link to the indexable free online games hub");

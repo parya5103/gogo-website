@@ -10,6 +10,11 @@ assert.match(html, /href="\/sarkari-sarthi\//, 'Sarkari Sarthi link is crawlable
 assert.match(html, /href="\/pikanews\//, 'PikaNews link is crawlable');
 assert.match(html, /href="\/gta6\//, 'GTA 6 guide link is crawlable from the prerendered homepage');
 assert.match(html, /href="\/ai\//, 'GoGo AI Intelligence is crawlable from the prerendered homepage');
+assert.match(html, /href="\/free-online-games\//, 'Free online games hub is linked from the prerendered homepage');
+assert.match(html, /href="\/arrowout\/guide\//, 'Arrow Out how-to guide is linked from the prerendered homepage');
+assert.match(html, /href="\/arrowout\/strategy\.html/, 'Arrow Out strategy guide is linked from the prerendered homepage');
+assert.match(html, /href="\/crystalquest\/guide\//, 'Crystal Quest how-to guide is linked from the prerendered homepage');
+assert.match(html, /href="\/crystalquest\/strategy\.html/, 'Crystal Quest strategy guide is linked from the prerendered homepage');
 assert.ok(html.includes('https://whatsapp.com/channel/0029VbE1ulAAjPXQZiUbbu1Z'), 'Sarkari Sarthi WhatsApp channel is shown on its product card');
 assert.ok(html.includes('https://t.me/SarkariSarthi'), 'Sarkari Sarthi Telegram join link is shown on its product card');
 assert.ok(html.includes('https://whatsapp.com/channel/0029Vb5zVwjICVfnQ95zT10F'), 'PikaNews WhatsApp channel is shown on its product card');
@@ -21,4 +26,4 @@ assert.doesNotMatch(html, /window\.__GOGO_FEEDS__=|Today on GoGo Company|TRENDIN
 for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sarthi/index.html','pikanews/index.html','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js']) {
   await stat(root + '/' + path);
 }
-console.log('PASS: prerendered homepage and protected deployment assets verified.');
+console.log('PASS: prerendered homepage, game-guide discovery links and protected deployment assets verified.');

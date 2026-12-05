@@ -7,6 +7,9 @@ const ROOT=process.cwd(), DOMAIN="https://gogocompany.in", SOCIAL=DOMAIN+"/asset
 const rx=s=>s, esc=s=>String(s).replaceAll("&","&amp;").replaceAll('"',"&quot;");
 async function read(p){try{return await readFile(resolve(ROOT,p),"utf8")}catch{return null}}
 async function write(p,s){const f=resolve(ROOT,p);await mkdir(f.slice(0,f.lastIndexOf("/")),{recursive:true});await writeFile(f,s.endsWith("\n")?s:s+"\n","utf8")}
+function removeJobPostingJsonLd(html){
+  return html.replace(/<script\s+type=["']application\/ld\+json["'][^>]*>(?:(?!<\/script>)[\s\S])*?"@type"\s*:\s*"JobPosting"(?:(?!<\/script>)[\s\S])*?<\/script>/gi, "");
+}
 function robotsMeta(h,value){
   const tags=[...h.matchAll(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi)];
   const tag='<meta name="robots" content="'+esc(value)+'">';
@@ -36,6 +39,7 @@ for (const entry of jobPages.filter(item => item.isDirectory())) {
   if (!page) continue;
   const indexable = isIndexableJob(jobRecords.get(id));
   page = robotsMeta(page, indexable ? "index,follow,max-image-preview:large" : "noindex,follow");
+  if (!indexable) page = removeJobPostingJsonLd(page);
   await write(pagePath, page);
 }
 let jobSitemap = await read("sarkari-sarthi/sitemap.xml");
