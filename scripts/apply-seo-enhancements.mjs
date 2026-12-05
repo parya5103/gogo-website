@@ -7,6 +7,34 @@ const ROOT=process.cwd(), DOMAIN="https://gogocompany.in", SOCIAL=DOMAIN+"/asset
 const rx=s=>s, esc=s=>String(s).replaceAll("&","&amp;").replaceAll('"',"&quot;");
 async function read(p){try{return await readFile(resolve(ROOT,p),"utf8")}catch{return null}}
 async function write(p,s){const f=resolve(ROOT,p);await mkdir(f.slice(0,f.lastIndexOf("/")),{recursive:true});await writeFile(f,s.endsWith("\n")?s:s+"\n","utf8")}
+function removeJobPostingJsonLd(html){
+  return html.replace(/<script\\s+type=["']application\\/ld\\+json["'][^>]*>[\\s\\S]*?<\\/script>/gi, script => {
+    const body = script.match(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/i)?.[1];
+    if (!body) return script;
+    let data;
+    try { data = JSON.parse(body); } catch { return script; }
+    const isJobPosting = value => {
+      const types = Array.isArray(value?.["@type"]) ? value["@type"] : [value?.["@type"]];
+      return types.includes("JobPosting");
+    };
+    if (Array.isArray(data)) {
+      const filtered = data.filter(value => !isJobPosting(value));
+      return filtered.length === data.length ? script : filtered.length
+        ? '<script type="application/ld+json">' + serializeJsonLd(filtered) + '</script>'
+        : "";
+    }
+    if (isJobPosting(data)) return "";
+    if (Array.isArray(data["@graph"])) {
+      const filtered = data["@graph"].filter(value => !isJobPosting(value));
+      if (filtered.length !== data["@graph"].length) {
+        data["@graph"] = filtered;
+        if (!filtered.length && Object.keys(data).every(key => key === "@context" || key === "@graph")) return "";
+        return '<script type="application/ld+json">' + serializeJsonLd(data) + '</script>';
+      }
+    }
+    return script;
+  });
+}
 function robotsMeta(h,value){
   const tags=[...h.matchAll(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi)];
   const tag='<meta name="robots" content="'+esc(value)+'">';
@@ -36,6 +64,7 @@ for (const entry of jobPages.filter(item => item.isDirectory())) {
   if (!page) continue;
   const indexable = isIndexableJob(jobRecords.get(id));
   page = robotsMeta(page, indexable ? "index,follow,max-image-preview:large" : "noindex,follow");
+  if (!indexable) page = removeJobPostingJsonLd(page);
   await write(pagePath, page);
 }
 let jobSitemap = await read("sarkari-sarthi/sitemap.xml");
