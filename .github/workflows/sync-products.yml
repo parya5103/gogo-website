@@ -197,16 +197,33 @@ jobs:
           print(f"MP jobs title sync verified ({len(source_title)} characters): {source_title}")
           PY
 
-          # Preserve indexability, canonical and JobPosting data for the verified IHMCT detail page.
+          # Verify source metadata while allowing the central site to demote a job
+          # that has expired since the upstream Sarkari Sarthi publish.
           python - <<'PY'
+          from datetime import datetime
           from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import json
           import re
 
-          source_path = Path("src-sarkari/job/en_214e74070f15cf22b137f10a8019fbe1/index.html")
-          central_path = Path("sarkari-sarthi/job/en_214e74070f15cf22b137f10a8019fbe1/index.html")
+          job_id = "en_214e74070f15cf22b137f10a8019fbe1"
+          source_path = Path("src-sarkari/job") / job_id / "index.html"
+          central_path = Path("sarkari-sarthi/job") / job_id / "index.html"
+          manifest_path = Path("sarkari-sarthi/jobs/job_manifest.json")
           sitemap = Path("sarkari-sarthi/sitemap.xml").read_text(encoding="utf-8")
           source = source_path.read_text(encoding="utf-8")
           central = central_path.read_text(encoding="utf-8")
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          job = next((item for item in manifest.get("jobs", []) if str(item.get("id")) == job_id), None)
+          if not job:
+              raise SystemExit("IHMCT job record is missing from the central manifest")
+          expiry = job.get("valid_through") or job.get("important_dates", {}).get("last_date")
+          try:
+              expiry_date = datetime.strptime(expiry, "%d-%m-%Y").date()
+          except (TypeError, ValueError):
+              raise SystemExit(f"IHMCT verified expiry date is missing or invalid: {expiry!r}")
+          today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+          expired = expiry_date < today
 
           def metadata(document):
               robots = re.search(r'<meta name="robots" content="([^"]+)"', document, re.I)
@@ -226,18 +243,34 @@ jobs:
 
           source_core = core_robots(source_robots or "")
           central_core = core_robots(central_robots or "")
-          if None in source_core or source_core != central_core:
-              raise SystemExit(f"IHMCT robots core directives mismatch: source={source_robots!r}, central={central_robots!r}")
+          if None in source_core or None in central_core:
+              raise SystemExit(f"IHMCT robots metadata is missing: source={source_robots!r}, central={central_robots!r}")
           if not source_canonical or source_canonical != central_canonical:
               raise SystemExit(f"IHMCT canonical mismatch: source={source_canonical!r}, central={central_canonical!r}")
-          if source_core[0] == "index":
-              if source_canonical not in sitemap:
-                  raise SystemExit("Indexable IHMCT page is missing from the central sitemap")
-              if not source_jobposting or not central_jobposting:
-                  raise SystemExit("Indexable IHMCT page must retain JobPosting JSON-LD")
-          elif source_core[0] == "noindex" and source_canonical in sitemap:
-              raise SystemExit("Noindex IHMCT page must not appear in the central sitemap")
-          print(f"IHMCT source-to-central SEO sync verified: source={source_robots}, central={central_robots}, {source_canonical}")
+
+          in_sitemap = source_canonical in sitemap
+          if expired:
+              if central_core != ("noindex", "follow"):
+                  raise SystemExit(f"Expired IHMCT page must be noindex,follow centrally: {central_robots!r}")
+              if in_sitemap:
+                  raise SystemExit("Expired IHMCT page must be excluded from the central sitemap")
+              if central_jobposting:
+                  raise SystemExit("Expired IHMCT page must not retain JobPosting JSON-LD")
+              print(f"IHMCT expiry policy verified: upstream={source_robots}, central={central_robots}, expired={expiry_date}, sitemap=excluded, JobPosting=removed")
+          else:
+              if source_core != central_core:
+                  raise SystemExit(f"IHMCT robots core directives mismatch: source={source_robots!r}, central={central_robots!r}")
+              if source_core[0] == "index":
+                  if not in_sitemap:
+                      raise SystemExit("Current indexable IHMCT page is missing from the central sitemap")
+                  if not source_jobposting or not central_jobposting:
+                      raise SystemExit("Current indexable IHMCT page must retain JobPosting JSON-LD")
+              elif source_core[0] == "noindex":
+                  if in_sitemap:
+                      raise SystemExit("Noindex IHMCT page must not appear in the central sitemap")
+                  if central_jobposting:
+                      raise SystemExit("Noindex IHMCT page must not retain JobPosting JSON-LD")
+              print(f"IHMCT source-to-central SEO sync verified: source={source_robots}, central={central_robots}, {source_canonical}")
           PY
 
           # Sarkari source is now the Sarkari-Sarthi repo's own published
