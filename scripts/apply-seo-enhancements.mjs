@@ -18,8 +18,25 @@ function robotsMeta(h,value){
   for(const duplicate of tags.slice(1))output=output.replace(duplicate[0],"");
   return output;
 }
-function meta(h,attr,key,val){const r=new RegExp("<meta\b(?=[^>]*\b"+attr+"=[\"']"+rx(key)+"[\"'])[^>]*>","i"),t='<meta '+attr+'="'+esc(key)+'" content="'+esc(val)+'">';return r.test(h)?h.replace(r,t):h.replace(/<\/head>/i,"  "+t+"\n</head>")}
-function link(h,rel,href,extra=""){const r=new RegExp("<link\b(?=[^>]*\brel=[\"']"+rx(rel)+"[\"'])[^>]*>","i"),t='<link rel="'+rel+'" href="'+esc(href)+'"'+(extra?" "+extra:"")+">";return r.test(h)?h.replace(r,t):h.replace(/<\/head>/i,"  "+t+"\n</head>")}
+function upsertUniqueTag(html, pattern, tag) {
+  let found = false;
+  const output = html.replace(pattern, () => {
+    if (found) return "";
+    found = true;
+    return tag;
+  });
+  return found ? output : html.replace(/<\/head>/i, "  " + tag + "\n</head>");
+}
+function meta(h,attr,key,val){
+  const r=new RegExp(String.raw`<meta\b(?=[^>]*\b${attr}=["']${rx(key)}["'])[^>]*>`, "gi");
+  const tag='<meta '+attr+'="'+esc(key)+'" content="'+esc(val)+'">';
+  return upsertUniqueTag(h,r,tag);
+}
+function link(h,rel,href,extra=""){
+  const r=new RegExp(String.raw`<link\b(?=[^>]*\brel=["']${rel}["'])[^>]*>`, "gi");
+  const tag='<link rel="'+rel+'" href="'+esc(href)+'"'+(extra?" "+extra:"")+">";
+  return upsertUniqueTag(h,r,tag);
+}
 function title(h,v){const t="<title>"+v+"</title>";return /<title\b[^>]*>[\s\S]*?<\/title>/i.test(h)?h.replace(/<title\b[^>]*>[\s\S]*?<\/title>/i,t):h.replace(/<\/head>/i,"  "+t+"\n</head>")}
 function serializeJsonLd(obj,space=0) {
   return JSON.stringify(obj,null,space).replace(/[<>&]/g,ch=>({"<":"\\u003c",">":"\\u003e","&":"\\u0026"})[ch]);
