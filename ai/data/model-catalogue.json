@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:23:51.909668+00:00",
+  "generatedAt": "2026-12-05T12:02:26.896933+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -416,6 +416,20 @@
       "output": 7.5
     },
     {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "context": 1048576,
+      "input": 0.0,
+      "output": 0.0
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "context": 1048576,
+      "input": 0.06,
+      "output": 0.36
+    },
+    {
       "id": "z-ai/glm-5.4",
       "name": "Z.ai: GLM 5.4",
       "context": 1048576,
@@ -463,13 +477,6 @@
       "context": 1048576,
       "input": 1.0,
       "output": 2.7
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-      "context": 1048576,
-      "input": 0.25,
-      "output": 0.5
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -545,8 +552,8 @@
       "id": "tencent/hy4",
       "name": "Tencent: Hy4",
       "context": 1048576,
-      "input": 0.417,
-      "output": 1.2505
+      "input": 0.834,
+      "output": 2.501
     },
     {
       "id": "z-ai/glm-5.3-flashx-legal",
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 0.435,
       "output": 0.87
-    },
-    {
-      "id": "z-ai/glm-5.3-flashx",
-      "name": "Z.ai: GLM 5.3 FlashX",
-      "context": 1048576,
-      "input": 0.37,
-      "output": 1.25
     }
   ]
 }
