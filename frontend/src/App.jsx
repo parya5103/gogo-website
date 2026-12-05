@@ -35,20 +35,30 @@ function Navbar() {
   const {theme,setTheme} = useTheme();
   const [open,setOpen] = useState(false);
   const menuButtonRef = useRef(null);
-  const close = () => setOpen(false);
+  const close = () => {
+    setOpen(false);
+    menuButtonRef.current?.focus();
+  };
   useEffect(() => {
     if (!open) return;
+    const mobileQuery = window.matchMedia('(max-width: 800px)');
+    if (!mobileQuery.matches) {
+      setOpen(false);
+      return;
+    }
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const onKey = event => {
-      if (event.key === 'Escape') {
-        setOpen(false);
-        menuButtonRef.current?.focus();
-      }
+      if (event.key === 'Escape') close();
+    };
+    const onBreakpointChange = event => {
+      if (!event.matches) setOpen(false);
     };
     document.addEventListener('keydown', onKey);
+    mobileQuery.addEventListener('change', onBreakpointChange);
     return () => {
       document.removeEventListener('keydown', onKey);
+      mobileQuery.removeEventListener('change', onBreakpointChange);
       document.body.style.overflow = previousOverflow;
     };
   }, [open]);
