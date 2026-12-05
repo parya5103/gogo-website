@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const BASE = process.env.BASE_URL || 'https://gogocompany.in';
-// Keep the 1280px laptop breakpoint in the same viewport matrix as phone widths.
+// Cover phone widths, the 1280px header fit, focus restoration and desktop resize cleanup.
 const widths = [320, 360, 390, 430, 768, 1024, 1280];
 const routes = [
   { name: 'GoGo home', path: '/', kind: 'gogo' },
