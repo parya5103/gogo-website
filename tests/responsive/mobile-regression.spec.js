@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const BASE = process.env.BASE_URL || 'https://gogocompany.in';
-// Cover both narrow phones and the 1280px desktop-header fit boundary.
+// Keep the 1280px laptop breakpoint in the same viewport matrix as phone widths.
 const widths = [320, 360, 390, 430, 768, 1024, 1280];
 const routes = [
   { name: 'GoGo home', path: '/', kind: 'gogo' },
