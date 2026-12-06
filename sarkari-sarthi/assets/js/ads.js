@@ -62,6 +62,9 @@
        geolocation. After cmpReady is true, EEA/UK/CH consent is enforced
        by Google's certified CMP, not by this script. */
     if (!CONFIG.cmpReady) return false;
+    /* Ads are allowed only on the live listings page or a complete,
+       current job page that the post-sync policy marked official-verified. */
+    if (!document.body || document.body.getAttribute("data-ads-eligible") !== "true") return false;
     return true;
   }
 
