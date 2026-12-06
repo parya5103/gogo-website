@@ -171,6 +171,7 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(verified.includes('adsbygoogle.js?client='), 'verified job must retain the AdSense loader');
 
   const listingHtml = read('sarkari-sarthi/index.html');
+  assert(!listingHtml.includes('adsbygoogle.js?client='), 'Sarkari listing must not ship a static AdSense loader');
   assert(listingHtml.includes('data-static-fallback="true"'), 'Sarkari listing must include static verified-job fallback cards');
   assert(listingHtml.includes('class="trust-official"'), 'static listing cards must be official-verified');
   assert(!listingHtml.includes('Loading latest jobs...'), 'Sarkari listing must not ship an empty loading-only grid');
