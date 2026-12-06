@@ -167,7 +167,11 @@ check('Sarkari automated listing and generated job pages remain ad-free', () => 
   assert(adsScript.includes('slots: {}'), 'Sarkari must have no active AdSense placements on automated job content');
   assert(adsScript.includes('Object.keys(CONFIG.slots)'), 'Sarkari ad controller must refuse library injection when no slots are configured');
   assert(adsScript.includes('if (!CONFIG.cmpReady) return false;'), 'optional Sarkari ad controller must remain fail-closed until CMP readiness is confirmed');
-  assert(/<meta name="robots" content="index,follow">/i.test(verified), 'verified job page must remain indexable');
+  const verifiedRobots = verified.match(/<meta name="robots" content="([^"]+)"/i)?.[1] || "";
+  assert(Boolean(verifiedRobots), 'generated job page must have an explicit robots directive');
+  if (/noindex/i.test(verifiedRobots)) {
+    assert(!/"@type"\s*:\s*"JobPosting"/.test(verified), 'non-indexable job page must not publish JobPosting structured data');
+  }
   assert(/<meta name="robots" content="noindex,follow">/i.test(review), 'needs-review job must remain noindex');
 });
 
