@@ -101,6 +101,13 @@
       var slotId = CONFIG.slots[box.getAttribute("data-ad-slot")];
       var ins = box.querySelector("ins.adsbygoogle");
       if (!slotId || !ins) continue;
+      /* AdSense marks a processed <ins> with data-adsbygoogle-status.
+         If filters hide and later re-show the slot, reveal the existing
+         unit without issuing a duplicate push request. */
+      if (ins.getAttribute("data-adsbygoogle-status")) {
+        box.removeAttribute("hidden");
+        continue;
+      }
       ins.setAttribute("data-ad-client", CONFIG.publisherId);
       ins.setAttribute("data-ad-slot", slotId);
       var extra = CONFIG.slotAttrs[box.getAttribute("data-ad-slot")];
