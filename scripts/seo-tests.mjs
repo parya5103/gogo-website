@@ -170,6 +170,22 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(!review.includes('adsbygoogle.js?client='), 'needs-review job must not load AdSense or Auto ads');
 });
 
+check('PikaNews AdSense is restricted to original editorial article pages', () => {
+  const adsScript = read('pikanews/js/ads.js');
+  assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'PikaNews ad script must enforce the eligibility marker');
+
+  const aggregated = read('pikanews/news/50-years-later-one-of-the-greatest-film-franchises-of-all-ti-bf5a1c28/index.html');
+  assert(/<meta name="robots" content="noindex, follow">/i.test(aggregated), 'syndicated story must remain noindex');
+  assert(/<body\b[^>]*data-ads-eligible="false"/i.test(aggregated), 'syndicated story must be ad-ineligible');
+  assert(!aggregated.includes('adsbygoogle.js?client='), 'syndicated story must not load AdSense');
+  assert(!aggregated.includes('data-ad-slot='), 'syndicated story must not contain an ad slot');
+  assert(!aggregated.includes('js/ads.js'), 'syndicated story must not load the ad script');
+
+  const dynamicArticle = read('pikanews/article.html');
+  assert(!dynamicArticle.includes('<script src="js/ads.js"></script>'), 'dynamic article view must not load ads statically');
+  assert(dynamicArticle.includes('if (indexableEditorial)'), 'dynamic article view must gate ads on original editorial eligibility');
+});
+
 check('homepage Organization and WebSite schema share one publisher entity', () => {
   const html = getHtml('index.html');
   const scripts = html.split('<script type="application/ld+json">').slice(1).map((part) => part.split('</script>')[0]);
