@@ -39,6 +39,27 @@ function removeAdsScripts(html) {
   }
   return output + html.slice(cursor);
 }
+function removeAdsenseLoader(html) {
+  const lower = html.toLowerCase();
+  let scan = 0, cursor = 0, output = "";
+  while (true) {
+    const start = lower.indexOf("<script", scan);
+    if (start < 0) break;
+    const openEnd = lower.indexOf(">", start);
+    if (openEnd < 0) break;
+    const closeStart = lower.indexOf("</script>", openEnd + 1);
+    if (closeStart < 0) break;
+    const after = closeStart + 9;
+    const opening = html.slice(start, openEnd + 1);
+    const src = (opening.match(/\bsrc=["']([^"']+)["']/i)?.[1] || "").toLowerCase();
+    if (src.includes("adsbygoogle.js")) {
+      output += html.slice(cursor, start);
+      cursor = after;
+    }
+    scan = after;
+  }
+  return output + html.slice(cursor);
+}
 function removeAdSlots(html) {
   for (const tag of ["aside", "div"]) {
     const lower = html.toLowerCase();
@@ -110,7 +131,7 @@ function serializeJsonLd(obj,space=0) {
 function jsonld(h,obj,test){const all=[...h.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi)],found=test?all.find(x=>test(x[0])):null,t='  <script type="application/ld+json">\n'+serializeJsonLd(obj,2)+'\n  </script>';return found?h.replace(found[0],t):h.replace(/<\/head>/i,t+"\n</head>")}
 function social(h,t,d,u,img=SOCIAL){for(const [a,k,v] of [["property","og:title",t],["property","og:description",d],["property","og:url",u],["property","og:type","website"],["property","og:site_name","GoGo Company"],["property","og:image",img],["name","twitter:card","summary_large_image"],["name","twitter:title",t],["name","twitter:description",d],["name","twitter:image",img]])h=meta(h,a,k,v);return h}
 async function game(path,c){let h=await read(path);if(!h)return;h=title(h,c.title);h=meta(h,"name","description",c.description);h=meta(h,"name","robots","index, follow, max-image-preview:large");h=link(h,"canonical",c.url);h=social(h,c.title,c.description,c.url);const s={"@context":"https://schema.org","@type":["VideoGame","SoftwareApplication"],"@id":c.url+"#game","name":c.name,"url":c.url,"description":c.description,"applicationCategory":"GameApplication","operatingSystem":"Any (Web Browser, Android, iOS, Windows, macOS)","genre":c.genre,"gamePlatform":["Web Browser","Android","iOS","Windows","macOS"],"playMode":"https://schema.org/SinglePlayer","numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":1},"additionalProperty":{"@type":"PropertyValue","name":"Number of Levels","value":c.levels},"isAccessibleForFree":true,"publisher":{"@id":ORG},"offers":{"@type":"Offer","url":c.url,"price":"0","priceCurrency":"INR","availability":"https://schema.org/InStock"}};if(c.features)s.featureList=c.features;h=jsonld(h,s,x=>/VideoGame|SoftwareApplication/.test(x));await write(path,h)}
-async function sarkari(){const injector=await read("scripts/sarkari-schema-injector.js");if(injector)await write("sarkari-sarthi/assets/js/sarkari-schema-injector.js",injector);let p="sarkari-sarthi/index.html",h=await read(p);if(!h)return;const d="Find latest govt jobs, sarkari naukri, admit cards and exam results in India. Verify each notice with the official recruiting authority.";h=title(h,"Sarkari Sarthi — Government Jobs & Sarkari Naukri | GoGo");h=meta(h,"name","description",d);h=meta(h,"name","robots","index, follow, max-image-preview:large");h=link(h,"canonical",DOMAIN+"/sarkari-sarthi/");h=social(h,"Sarkari Sarthi — Government Jobs, Admit Cards & Results",d,DOMAIN+"/sarkari-sarthi/");h=setAdsEligibility(h,true);let m={};try{m=JSON.parse(await read("sarkari-sarthi/jobs/job_manifest.json")||"{}")}catch{}
+async function sarkari(){const injector=await read("scripts/sarkari-schema-injector.js");if(injector)await write("sarkari-sarthi/assets/js/sarkari-schema-injector.js",injector);let p="sarkari-sarthi/index.html",h=await read(p);if(!h)return;const d="Find latest govt jobs, sarkari naukri, admit cards and exam results in India. Verify each notice with the official recruiting authority.";h=title(h,"Sarkari Sarthi — Government Jobs & Sarkari Naukri | GoGo");h=meta(h,"name","description",d);h=meta(h,"name","robots","index, follow, max-image-preview:large");h=link(h,"canonical",DOMAIN+"/sarkari-sarthi/");h=social(h,"Sarkari Sarthi — Government Jobs, Admit Cards & Results",d,DOMAIN+"/sarkari-sarthi/");h=removeAdsenseLoader(h);h=setAdsEligibility(h,true);let m={};try{m=JSON.parse(await read("sarkari-sarthi/jobs/job_manifest.json")||"{}")}catch{}
 const jobRecords = new Map((Array.isArray(m.jobs) ? m.jobs : []).map(job => [String(job.id), job]));
 const jobDirectory = resolve(ROOT, "sarkari-sarthi/job");
 let jobPages = [];
@@ -122,6 +143,7 @@ for (const entry of jobPages.filter(item => item.isDirectory())) {
   if (!page) continue;
   const indexable = isIndexableJob(jobRecords.get(id));
   page = robotsMeta(page, indexable ? "index,follow,max-image-preview:large" : "noindex,follow");
+  page = removeAdsenseLoader(page);
   page = setAdsEligibility(page, indexable);
   if (!indexable) page = removeJobPostingJsonLd(page);
   await write(pagePath, page);
