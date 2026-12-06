@@ -19,13 +19,10 @@ This document describes the current ad integration across gogocompany.in, how se
 | GoGo homepage | `home-mid` | 7200569170 | Mid-content, between feature cards and CTA band |
 | GoGo about | `about-bottom` | 7200569170 | After the article content |
 | Sarkari listing | `sarkari-mid` | 7200569170 | Between category grid and job listings |
-| Sarkari job detail | `sarkari-detail-bottom` | 4574405834 | After the job article, before related jobs |
-| PikaNews homepage | `home-mid` | 7200569170 | Mid-content, before Latest News |
-| PikaNews homepage | `home-side` | 7200569170 | Desktop sidebar |
-| PikaNews category/latest/trending | `category-mid` | 7200569170 | After the news grid, before Load More |
-| PikaNews articles | `article-bottom` | 7200569170 | After article content, before the source/footer block |
+| Sarkari job detail | `sarkari-detail-bottom` | 4574405834 | Only active, complete, official-verified jobs that pass `isIndexableJob`; after the job article |
+| PikaNews | — | — | No ads on the homepage feed, topic/category feeds, search, or third-party syndicated story pages. An ad slot is permitted only on original editorial articles that pass the editorial review and indexability checks. |
 
-Pages with no ad code (by policy): search, sources, editorial-policy, about, contact, privacy, terms, admin pages, account/unsubscribe, 404, error/empty states, and any page whose news content failed to load.
+Pages with no ad requests or placements (by policy): PikaNews search, sources, editorial-policy, about, contact, privacy, terms, homepage feed, automatically populated topic/category feeds, third-party syndicated story pages, admin pages, account/unsubscribe, 404, error/empty states, and any page whose news content failed to load.
 
 Ads never appear inside navigation, beside Apply buttons, on top of content, or mixed into news/job cards. Every manual placement is labeled "Advertisement" and only becomes visible when a real unit fills it. No popups, popunders, click interception or forced redirects are implemented anywhere, and none may be added.
 
@@ -40,6 +37,8 @@ Each site has one ad config file (kept as three deliberate copies because the pr
 Rules:
 
 - `publisherId` must be non-empty.
+- A page must carry `data-ads-eligible="true"` before the product-specific ad script can request ads. The GoGo post-sync policy sets this only on the Sarkari Sarthi listing page and active, complete, official-verified job details. PikaNews sets it only on original editorial articles that pass editorial review and indexability checks.
+- Third-party RSS excerpts, syndicated news pages, automatically populated PikaNews topic feeds, and Sarkari job details that are expired, incomplete or marked `needs_review` must not load the AdSense library or contain an ad slot.
 - `cmpReady` must be `true`. While it is `false` (current state), no ad request is made for any visitor anywhere (fail closed).
 - Browser language and timezone are never used as consent or geolocation signals (they are not reliable). Consent requirements are handled by Google's certified CMP after the owner enables it, not by site code.
 - Setting a placement's slot ID to `""` in `CONFIG.slots` disables that single placement without touching page HTML.
