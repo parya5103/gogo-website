@@ -170,6 +170,15 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(!review.includes('adsbygoogle.js?client='), 'needs-review job must not load AdSense or Auto ads');
 });
 
+check('GoGo AdSense is restricted to explicitly approved publisher pages', () => {
+  const home = read('index.html');
+  const about = read('about/index.html');
+  const adsScript = read('assets/js/ads.js');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(home), 'GoGo homepage must be explicitly eligible');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(about), 'GoGo About page must be explicitly eligible');
+  assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'GoGo ad script must enforce the eligibility marker');
+});
+
 check('PikaNews AdSense is restricted to original editorial article pages', () => {
   const adsScript = read('pikanews/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'PikaNews ad script must enforce the eligibility marker');
