@@ -157,11 +157,15 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
   const listing = read('sarkari-sarthi/index.html');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
+  assert(listing.includes('assets/js/ads.js'), 'Sarkari listing page must load the guarded AdSense controller');
+  assert(!listing.includes('adsbygoogle.js?client='), 'Sarkari listing page must not embed a static AdSense loader');
 
   const verified = read('sarkari-sarthi/job/csir_ra_02_2026/index.html');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(verified), 'official-verified active job must be ad-eligible');
   assert(verified.includes('data-ad-slot="sarkari-detail-bottom"'), 'verified job must retain its in-article slot');
-  assert(verified.includes('adsbygoogle.js?client='), 'verified job must retain the AdSense loader');
+  assert(verified.includes('assets/js/ads.js'), 'verified job must load the guarded AdSense controller');
+  assert(!verified.includes('adsbygoogle.js?client='), 'verified job must not embed a static AdSense loader that bypasses CMP');
+  assert(adsScript.includes('if (!CONFIG.cmpReady) return false;'), 'Sarkari AdSense must remain fail-closed until CMP readiness is confirmed');
 
   const review = read('sarkari-sarthi/job/5ccd399e8537b84c5a77d05981e8dc67/index.html');
   assert(/<meta name="robots" content="noindex,follow">/i.test(review), 'needs-review job must remain noindex');
