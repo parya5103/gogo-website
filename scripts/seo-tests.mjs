@@ -191,7 +191,13 @@ check('GoGo AdSense is restricted to explicitly approved publisher pages', () =>
 });
 
 check('PikaNews feed pages contain no empty ad placeholders', () => {
-  for (const relative of ['pikanews/index.html', 'pikanews/latest.html', 'pikanews/trending.html']) {
+  const feedPages = [
+    'pikanews/index.html', 'pikanews/latest.html', 'pikanews/trending.html',
+    'pikanews/world.html', 'pikanews/science.html', 'pikanews/technology.html',
+    'pikanews/gaming.html', 'pikanews/business.html', 'pikanews/sports.html',
+    'pikanews/entertainment.html', 'pikanews/bollywood.html', 'pikanews/hollywood.html'
+  ];
+  for (const relative of feedPages) {
     const html = read(relative);
     assert(!html.includes('data-ad-slot='), relative + ' must not contain an ad slot');
     assert(!html.includes('Advertisement'), relative + ' must not show an empty Advertisement label');
