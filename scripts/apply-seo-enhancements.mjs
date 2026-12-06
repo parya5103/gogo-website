@@ -18,19 +18,69 @@ function robotsMeta(h,value){
   for(const duplicate of tags.slice(1))output=output.replace(duplicate[0],"");
   return output;
 }
+function removeAdsScripts(html) {
+  const lower = html.toLowerCase();
+  let scan = 0, cursor = 0, output = "";
+  while (true) {
+    const start = lower.indexOf("<script", scan);
+    if (start < 0) break;
+    const openEnd = lower.indexOf(">", start);
+    if (openEnd < 0) break;
+    const closeStart = lower.indexOf("</script>", openEnd + 1);
+    if (closeStart < 0) break;
+    const after = closeStart + 9;
+    const opening = html.slice(start, openEnd + 1);
+    const src = (opening.match(/\bsrc=["']([^"']+)["']/i)?.[1] || "").toLowerCase();
+    if (src.includes("adsbygoogle.js") || /\/js\/ads\.js(?:[?#]|$)/.test(src)) {
+      output += html.slice(cursor, start);
+      cursor = after;
+    }
+    scan = after;
+  }
+  return output + html.slice(cursor);
+}
+function removeAdSlots(html) {
+  for (const tag of ["aside", "div"]) {
+    const lower = html.toLowerCase();
+    let scan = 0, cursor = 0, output = "";
+    while (true) {
+      const start = lower.indexOf("<" + tag, scan);
+      if (start < 0) break;
+      const openEnd = lower.indexOf(">", start);
+      if (openEnd < 0) break;
+      const opening = html.slice(start, openEnd + 1);
+      const classes = opening.match(/\bclass=["']([^"']*)["']/i)?.[1] || "";
+      const isAdSlot = classes.toLowerCase().split(/\s+/).includes("ad-slot");
+      const closeTag = "</" + tag + ">";
+      const closeStart = isAdSlot ? lower.indexOf(closeTag, openEnd + 1) : -1;
+      if (isAdSlot && closeStart >= 0) {
+        output += html.slice(cursor, start);
+        cursor = closeStart + closeTag.length;
+        scan = cursor;
+      } else {
+        scan = openEnd + 1;
+      }
+    }
+    html = output + html.slice(cursor);
+  }
+  return html;
+}
 function setAdsEligibility(html, eligible) {
-  const value = eligible ? "true" : "false";
-  const body = html.match(/<body\b[^>]*>/i);
-  if (body) {
-    const tag = /\sdata-ads-eligible=["'][^"']*["']/i.test(body[0])
-      ? body[0].replace(/\sdata-ads-eligible=["'][^"']*["']/i, ' data-ads-eligible="' + value + '"')
-      : body[0].replace(/>$/, ' data-ads-eligible="' + value + '">');
-    html = html.replace(body[0], tag);
+  const bodyStart = html.toLowerCase().indexOf("<body");
+  if (bodyStart >= 0) {
+    const bodyEnd = html.indexOf(">", bodyStart);
+    if (bodyEnd >= 0) {
+      let opening = html.slice(bodyStart, bodyEnd + 1);
+      const attr = /\sdata-ads-eligible=(?:"[^"]*"|'[^']*')/i;
+      opening = attr.test(opening)
+        ? opening.replace(attr, ' data-ads-eligible="' + (eligible ? "true" : "false") + '"')
+        : opening.replace(/>$/, ' data-ads-eligible="' + (eligible ? "true" : "false") + '">');
+      html = html.slice(0, bodyStart) + opening + html.slice(bodyEnd + 1);
+    }
   }
   if (!eligible) {
-    html = html.replace(/<script\b(?=[^>]*src=["'][^"']*adsbygoogle\.js[^"']*["'])[^>]*>\s*<\/script>/gi, "");
-    html = html.replace(/<script\b(?=[^>]*src=["'][^"']*js\/ads\.js["'])[^>]*>\s*<\/script>/gi, "");
-    html = html.replace(/<(?:aside|div)\b(?=[^>]*class=["'][^"']*\bad-slot\b[^"']*["'])[^>]*>[\s\S]*?<\/(?:aside|div)>/gi, "");
+    html = removeAdsScripts(html);
+    html = removeAdSlots(html);
   }
   return html;
 }
