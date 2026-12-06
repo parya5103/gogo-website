@@ -155,7 +155,7 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
 check('Sarkari AdSense is limited to the listing page and official-verified active jobs', () => {
   const adsScript = read('sarkari-sarthi/assets/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
-  assert(adsScript.includes('grid.querySelector(".job-card")'), 'Sarkari listing ads must require real job cards');
+  assert(adsScript.includes('grid.querySelector(".job-card .trust-official")'), 'Sarkari listing ads must require official-verified job cards');
   assert(adsScript.includes('new MutationObserver'), 'Sarkari listing ad gate must wait for asynchronous job cards');
 
   const listing = read('sarkari-sarthi/index.html');
@@ -165,6 +165,13 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(verified), 'official-verified active job must be ad-eligible');
   assert(verified.includes('data-ad-slot="sarkari-detail-bottom"'), 'verified job must retain its in-article slot');
   assert(verified.includes('adsbygoogle.js?client='), 'verified job must retain the AdSense loader');
+
+  const listingHtml = read('sarkari-sarthi/index.html');
+  assert(listingHtml.includes('data-static-fallback="true"'), 'Sarkari listing must include static verified-job fallback cards');
+  assert(listingHtml.includes('class="trust-official"'), 'static listing cards must be official-verified');
+  assert(!listingHtml.includes('Loading latest jobs...'), 'Sarkari listing must not ship an empty loading-only grid');
+  const frontend = read('sarkari-sarthi/script.js');
+  assert(frontend.includes('static-fallback-warning'), 'frontend must preserve the verified snapshot if live data fails');
 
   const review = read('sarkari-sarthi/job/5ccd399e8537b84c5a77d05981e8dc67/index.html');
   assert(/<meta name="robots" content="noindex,follow">/i.test(review), 'needs-review job must remain noindex');
