@@ -156,6 +156,8 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   const adsScript = read('sarkari-sarthi/assets/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
   assert(adsScript.includes('grid.querySelector(".job-card .trust-official")'), 'Sarkari listing ads must require official-verified job cards');
+  assert(adsScript.includes('data-adsbygoogle-status'), 'Sarkari ad script must not push duplicate requests when a slot is re-shown');
+
   assert(adsScript.includes('new MutationObserver'), 'Sarkari listing ad gate must wait for asynchronous job cards');
 
   const listing = read('sarkari-sarthi/index.html');
