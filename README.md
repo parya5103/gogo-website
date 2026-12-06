@@ -71,14 +71,15 @@ No ad requests are made until the required certified consent setup is verified
 and the site is approved for serving.
 
 - `assets/js/ads.js` - central, shared integration. Config at the top:
-  `publisherId` (empty = fully off), `cmpReady` (EEA/UK/CH gate) and
-  per-slot IDs. Guarded against duplicate script injection.
+  `publisherId` (empty = fully off), `cmpReady` (consent/CMP gate) and
+  per-slot IDs. The AdSense library is injected only after this gate passes;
+  no page carries a static loader that could bypass it.
 - `assets/css/ads.css` - ad unit styles; every ad is labelled
   "Advertisement" and visually separated from content.
 - Website ad slots exist on informational pages (homepage mid-content,
-  about-page bottom), while the games manage their own optional AdSense /
-  AdMob placements via their own `js/ads.js` modules. Ads are never styled
-  as job listings.
+  about-page bottom). Contact and legal pages do not load the AdSense library.
+  The games manage their own optional AdSense / AdMob placements via their
+  own `js/ads.js` modules. Ads are never styled as job listings.
 - PikaNews ships its own `frontend/js/ads.js` following the same rules:
   one loader per page, the same verified GoGo publisher ID, the existing
   responsive display unit, honest "Advertisement" labels and the same
