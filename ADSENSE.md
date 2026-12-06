@@ -10,7 +10,7 @@ This document describes the current ad integration across gogocompany.in, how se
 - Existing ad units (only these two exist; never invent IDs):
   - `7200569170` - responsive display unit (reused across placements)
   - `4574405834` - in-article fluid unit (Sarkari job detail pages)
-- AdSense loader appears only on eligible publisher-content pages: GoGo's approved content pages, the Sarkari listing and complete official-verified job details, and reviewed original PikaNews editorial articles. Aggregated and ineligible pages do not load the AdSense library.
+- GoGo homepage and About retain one static AdSense loader tag for site verification. Sarkari and PikaNews use guarded dynamic injection: the library is loaded only after the page-level eligibility gate passes and required publisher content is present. Aggregated and ineligible pages do not load the AdSense library.
 
 ### Placement map
 
@@ -18,7 +18,7 @@ This document describes the current ad integration across gogocompany.in, how se
 | --- | --- | --- | --- |
 | GoGo homepage | `home-mid` | 7200569170 | Mid-content, between feature cards and CTA band |
 | GoGo about | `about-bottom` | 7200569170 | After the article content |
-| Sarkari listing | `sarkari-mid` | 7200569170 | Between category grid and job listings; activates only while at least one official-verified job card is visible |
+| Sarkari listing | `sarkari-mid` | 7200569170 | Between category grid and job listings; loader and slot activate only while at least one official-verified job card is visible |
 | Sarkari job detail | `sarkari-detail-bottom` | 4574405834 | Only active, complete, official-verified jobs that pass `isIndexableJob`; after the job article |
 | PikaNews | — | — | No ads on the homepage feed, topic/category feeds, search, or third-party syndicated story pages. An ad slot is permitted only on original editorial articles that pass the editorial review and indexability checks. |
 
