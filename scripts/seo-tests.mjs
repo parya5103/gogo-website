@@ -155,6 +155,9 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
 check('Sarkari AdSense is limited to the listing page and official-verified active jobs', () => {
   const adsScript = read('sarkari-sarthi/assets/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
+  assert(adsScript.includes('grid.querySelector(".job-card")'), 'Sarkari listing ads must require real job cards');
+  assert(adsScript.includes('new MutationObserver'), 'Sarkari listing ad gate must wait for asynchronous job cards');
+
   const listing = read('sarkari-sarthi/index.html');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
 
@@ -185,6 +188,24 @@ check('GoGo AdSense is restricted to explicitly approved publisher pages', () =>
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(home), 'GoGo homepage must be explicitly eligible');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(about), 'GoGo About page must be explicitly eligible');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'GoGo ad script must enforce the eligibility marker');
+});
+
+check('PikaNews feed pages contain no empty ad placeholders', () => {
+  const feedPages = [
+    'pikanews/index.html', 'pikanews/latest.html', 'pikanews/trending.html',
+    'pikanews/world.html', 'pikanews/science.html', 'pikanews/technology.html',
+    'pikanews/gaming.html', 'pikanews/business.html', 'pikanews/sports.html',
+    'pikanews/entertainment.html', 'pikanews/bollywood.html', 'pikanews/hollywood.html'
+  ];
+  for (const relative of feedPages) {
+    const html = read(relative);
+    assert(!html.includes('data-ad-slot='), relative + ' must not contain an ad slot');
+    assert(!html.includes('Advertisement'), relative + ' must not show an empty Advertisement label');
+  }
+  const adsScript = read('pikanews/js/ads.js');
+  assert(!adsScript.includes('"home-mid"'), 'PikaNews home-mid slot must remain removed');
+  assert(!adsScript.includes('"home-side"'), 'PikaNews home-side slot must remain removed');
+  assert(!adsScript.includes('"category-mid"'), 'PikaNews category-mid slot must remain removed');
 });
 
 check('PikaNews AdSense is restricted to original editorial article pages', () => {
