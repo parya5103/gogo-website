@@ -18,7 +18,7 @@ This document describes the current ad integration across gogocompany.in, how se
 | --- | --- | --- | --- |
 | GoGo homepage | `home-mid` | 7200569170 | Mid-content, between feature cards and CTA band |
 | GoGo about | `about-bottom` | 7200569170 | After the article content |
-| Sarkari listing | `sarkari-mid` | 7200569170 | Between category grid and job listings |
+| Sarkari listing | `sarkari-mid` | 7200569170 | Between category grid and job listings; activates only while at least one official-verified job card is visible |
 | Sarkari job detail | `sarkari-detail-bottom` | 4574405834 | Only active, complete, official-verified jobs that pass `isIndexableJob`; after the job article |
 | PikaNews | — | — | No ads on the homepage feed, topic/category feeds, search, or third-party syndicated story pages. An ad slot is permitted only on original editorial articles that pass the editorial review and indexability checks. |
 
@@ -37,7 +37,7 @@ Each site has one ad config file (kept as three deliberate copies because the pr
 Rules:
 
 - `publisherId` must be non-empty.
-- A page must carry `data-ads-eligible="true"` before the product-specific ad script can request ads. The GoGo post-sync policy sets this only on the Sarkari Sarthi listing page and active, complete, official-verified job details. PikaNews sets it only on original editorial articles that pass editorial review and indexability checks.
+- A page must carry `data-ads-eligible="true"` before the product-specific ad script can request ads. The GoGo post-sync policy sets this only on the Sarkari Sarthi listing page and active, complete, official-verified job details. The listing script additionally requires a visible `.trust-official` job card and hides the slot when filters leave no official-verified results. PikaNews sets eligibility only on original editorial articles that pass editorial review and indexability checks.
 - Third-party RSS excerpts, syndicated news pages, automatically populated PikaNews topic feeds, and Sarkari job details that are expired, incomplete or marked `needs_review` must not load the AdSense library or contain an ad slot.
 - `cmpReady` must be `true`. While it is `false` (current state), no ad request is made for any visitor anywhere (fail closed).
 - Browser language and timezone are never used as consent or geolocation signals (they are not reliable). Consent requirements are handled by Google's certified CMP after the owner enables it, not by site code.
