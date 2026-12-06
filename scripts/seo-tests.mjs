@@ -128,6 +128,30 @@ for (const [page, expectedCanonical, isIndexable] of ownedPages) {
   }
 }
 
+check('SEO post-sync metadata upsert removes duplicate tags on product landing pages', () => {
+  for (const page of ['arrowout/index.html', 'crystalquest/index.html', 'sarkari-sarthi/index.html']) {
+    const html = read(page);
+    for (const [label, pattern] of [
+      ['description', /<meta\b(?=[^>]*\bname=["']description["'])/gi],
+      ['robots', /<meta\b(?=[^>]*\bname=["']robots["'])/gi],
+      ['canonical', /<link\b(?=[^>]*\brel=["']canonical["'])/gi],
+      ['og:title', /<meta\b(?=[^>]*\bproperty=["']og:title["'])/gi],
+      ['og:description', /<meta\b(?=[^>]*\bproperty=["']og:description["'])/gi],
+      ['og:url', /<meta\b(?=[^>]*\bproperty=["']og:url["'])/gi],
+      ['og:type', /<meta\b(?=[^>]*\bproperty=["']og:type["'])/gi],
+      ['og:site_name', /<meta\b(?=[^>]*\bproperty=["']og:site_name["'])/gi],
+      ['og:image', /<meta\b(?=[^>]*\bproperty=["']og:image["'])/gi],
+      ['twitter:title', /<meta\b(?=[^>]*\bname=["']twitter:title["'])/gi],
+      ['twitter:description', /<meta\b(?=[^>]*\bname=["']twitter:description["'])/gi],
+      ['twitter:image', /<meta\b(?=[^>]*\bname=["']twitter:image["'])/gi],
+      ['twitter:card', /<meta\b(?=[^>]*\bname=["']twitter:card["'])/gi],
+    ]) {
+      const count = [...html.matchAll(pattern)].length;
+      assert(count === 1, page + ' must contain exactly one ' + label + ' tag (found ' + count + ')');
+    }
+  }
+});
+
 check('homepage Organization and WebSite schema share one publisher entity', () => {
   const html = getHtml('index.html');
   const scripts = html.split('<script type="application/ld+json">').slice(1).map((part) => part.split('</script>')[0]);
