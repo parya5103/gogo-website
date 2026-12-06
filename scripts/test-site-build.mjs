@@ -24,6 +24,15 @@ assert.match(html, /GTA 6 Guide/, 'GTA 6 has a visible homepage product card');
 assert.match(html, /application\/ld\+json/, 'JSON-LD is in initial HTML');
 assert.match(html, /Brand disambiguation/i, 'brand disambiguation is in initial HTML');
 assert.match(html, /Frequently asked[\s\S]*?questions/i, 'FAQ is in initial HTML');
+
+assert.match(html, /Useful details before/, 'homepage includes original practical guidance beyond product directory cards');
+assert.match(html, /Solve the puzzle, not just the level/, 'homepage includes actionable Arrow Out guidance');
+assert.match(html, /Verify a recruitment notice before applying/, 'homepage includes recruitment verification guidance');
+assert.match(html, /Read news with its source in view/, 'homepage explains PikaNews aggregation and reader verification');
+assert.match(html, /Check AI information at the provider/, 'homepage explains how to use provider-sourced AI metadata');
+assert.match(html, /verify-news-online-india\.html/, 'homepage links to the PikaNews original reader guide');
+assert.match(html, /verification-guide\.html/, 'homepage links to the Sarkari Sarthi verification guide');
+
 assert.doesNotMatch(html, /window\.__GOGO_FEEDS__=|Today on GoGo Company|TRENDING SEARCHES IN INDIA|trends-strip|gogo-trending/i, 'homepage must not embed feeds or volatile search-trend keywords');
 const pikanews = await readFile(root + '/pikanews/index.html','utf8');
 assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI & Gaming<\/title>/, 'PikaNews title describes its news topics');
