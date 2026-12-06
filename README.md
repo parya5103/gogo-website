@@ -80,6 +80,7 @@ and the site is approved for serving.
   about-page bottom). Contact and legal pages do not load the AdSense library.
   The games manage their own optional AdSense / AdMob placements via their
   own `js/ads.js` modules. Ads are never styled as job listings.
+- Sarkari Sarthi's automated listing and generated job-detail pages are ad-free: no AdSense slot, loader, or controller is included. Do not re-enable ads on those data-driven templates; consider monetization only on separately authored original editorial pages after manual review.
 - PikaNews ships its own `frontend/js/ads.js` following the same rules:
   one loader per page, the same verified GoGo publisher ID, the existing
   responsive display unit, honest "Advertisement" labels and the same
