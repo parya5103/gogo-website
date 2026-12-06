@@ -152,6 +152,22 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
   }
 });
 
+check('Sarkari AdSense is limited to the listing page and official-verified active jobs', () => {
+  const listing = read('sarkari-sarthi/index.html');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
+
+  const verified = read('sarkari-sarthi/job/csir_ra_02_2026/index.html');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(verified), 'official-verified active job must be ad-eligible');
+  assert(verified.includes('data-ad-slot="sarkari-detail-bottom"'), 'verified job must retain its in-article slot');
+  assert(verified.includes('adsbygoogle.js?client='), 'verified job must retain the AdSense loader');
+
+  const review = read('sarkari-sarthi/job/5ccd399e8537b84c5a77d05981e8dc67/index.html');
+  assert(/<meta name="robots" content="noindex,follow">/i.test(review), 'needs-review job must remain noindex');
+  assert(/<body\b[^>]*data-ads-eligible="false"/i.test(review), 'needs-review job must be explicitly ad-ineligible');
+  assert(!review.includes('data-ad-slot="sarkari-detail-bottom"'), 'needs-review job must not contain an ad slot');
+  assert(!review.includes('adsbygoogle.js?client='), 'needs-review job must not load AdSense or Auto ads');
+});
+
 check('homepage Organization and WebSite schema share one publisher entity', () => {
   const html = getHtml('index.html');
   const scripts = html.split('<script type="application/ld+json">').slice(1).map((part) => part.split('</script>')[0]);
