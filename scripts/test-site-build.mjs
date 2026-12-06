@@ -34,6 +34,14 @@ assert.match(html, /verify-news-online-india\.html/, 'homepage links to the Pika
 assert.match(html, /verification-guide\.html/, 'homepage links to the Sarkari Sarthi verification guide');
 
 assert.doesNotMatch(html, /window\.__GOGO_FEEDS__=|Today on GoGo Company|TRENDING SEARCHES IN INDIA|trends-strip|gogo-trending/i, 'homepage must not embed feeds or volatile search-trend keywords');
+
+for (const path of ['about/index.html','contact/index.html','disclaimer/index.html','terms-and-conditions/index.html','privacy-policy/index.html']) {
+  const page = await readFile(root + '/' + path, 'utf8');
+  assert.doesNotMatch(page, /adsbygoogle\\.js\\?client=/, path + ' must not load AdSense directly and bypass the consent gate');
+}
+const aboutPage = await readFile(root + '/about/index.html', 'utf8');
+assert.match(aboutPage, /assets\\/js\\/ads\\.js/, 'about page uses the guarded central ad loader for its reserved slot');
+
 const pikanews = await readFile(root + '/pikanews/index.html','utf8');
 assert.match(pikanews, /<title>PikaNews: Global News Headlines, Tech, AI & Gaming<\/title>/, 'PikaNews title describes its news topics');
 assert.match(pikanews, /PikaNews links every story to its original publisher/, 'PikaNews snippet explains its publisher attribution');
