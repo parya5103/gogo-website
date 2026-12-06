@@ -138,6 +138,12 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
       ['og:title', /<meta\b(?=[^>]*\bproperty=["']og:title["'])/gi],
       ['og:description', /<meta\b(?=[^>]*\bproperty=["']og:description["'])/gi],
       ['og:url', /<meta\b(?=[^>]*\bproperty=["']og:url["'])/gi],
+      ['og:type', /<meta\b(?=[^>]*\bproperty=["']og:type["'])/gi],
+      ['og:site_name', /<meta\b(?=[^>]*\bproperty=["']og:site_name["'])/gi],
+      ['og:image', /<meta\b(?=[^>]*\bproperty=["']og:image["'])/gi],
+      ['twitter:title', /<meta\b(?=[^>]*\bname=["']twitter:title["'])/gi],
+      ['twitter:description', /<meta\b(?=[^>]*\bname=["']twitter:description["'])/gi],
+      ['twitter:image', /<meta\b(?=[^>]*\bname=["']twitter:image["'])/gi],
       ['twitter:card', /<meta\b(?=[^>]*\bname=["']twitter:card["'])/gi],
     ]) {
       const count = [...html.matchAll(pattern)].length;
