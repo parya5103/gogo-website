@@ -123,10 +123,11 @@
 
   function load() {
     if (!adsAllowed()) return;
-    if (!hasListingJobCards()) {
-      watchListingContent();
-      return;
-    }
+    /* Always observe the listing grid, including when the static verified
+       fallback already contains cards at first paint. Filters can later
+       remove the last official card and must hide the slot immediately. */
+    if (document.querySelector("#jobsGrid")) watchListingContent();
+    if (!hasListingJobCards()) return;
     if (document.getElementById("sarkari-adsense-lib")) {
       activateSlots();
       return;
