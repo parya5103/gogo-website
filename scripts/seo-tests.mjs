@@ -155,6 +155,9 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
 check('Sarkari AdSense is limited to the listing page and official-verified active jobs', () => {
   const adsScript = read('sarkari-sarthi/assets/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
+  assert(adsScript.includes('grid.querySelector(".job-card")'), 'Sarkari listing ads must require real job cards');
+  assert(adsScript.includes('new MutationObserver'), 'Sarkari listing ad gate must wait for asynchronous job cards');
+
   const listing = read('sarkari-sarthi/index.html');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
 
