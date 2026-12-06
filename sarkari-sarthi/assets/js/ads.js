@@ -8,9 +8,10 @@
    1. DONE: publisherId set to the owner-verified ID
       ca-pub-2895136878543415.
    2. DONE: the exact AdSense loader tag is included directly in the
-      <head> of the portal page and every job detail page. This script
-      detects that tag and never injects a second copy. Pages that carry
-      the loader tag are also ready for Auto ads (Anchor / Vignette /
+      <head> of the portal page and only complete, current, official-verified
+      job detail pages. Ineligible detail pages omit the loader, ad slot and
+      ad script entirely. This script detects the loader and never duplicates it.
+      Eligible pages are also ready for Auto ads (Anchor / Vignette /
       In-page / Multiplex) once those formats are enabled by the owner
       in the AdSense dashboard - Auto ads need no extra page code.
    3. DONE: /ads.txt exists at the gogocompany.in site root with the
