@@ -6,12 +6,10 @@
    STATUS (2026-11-06):
    1. DONE: publisherId set to the owner-verified ID
       ca-pub-2895136878543415.
-   2. DONE: the exact AdSense loader tag is included directly in the
-      <head> of the informational pages. This script detects that tag
-      and never injects a second copy. Pages that carry the loader tag
-      are also ready for Auto ads (Anchor / Vignette / In-page /
-      Multiplex) once those formats are enabled by the owner in the
-      AdSense dashboard - Auto ads need no extra page code.
+   2. SAFETY: no page includes a static AdSense loader tag. This script
+      injects the loader only after adsAllowed() confirms publisher
+      configuration, cmpReady and page eligibility. This prevents the
+      loader (including Auto ads) from bypassing the consent gate.
    3. DONE: /ads.txt exists at the site root with the real publisher ID.
    4. DONE (2026-11-03): CONFIG.slots filled with the owner-created
       AdSense responsive display unit 7200569170 (reused across all
