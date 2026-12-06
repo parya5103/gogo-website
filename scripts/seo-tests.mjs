@@ -170,6 +170,14 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(!review.includes('adsbygoogle.js?client='), 'needs-review job must not load AdSense or Auto ads');
 });
 
+check('browser games do not ship empty website ad placeholders', () => {
+  const arrow = read('arrowout/index.html');
+  const crystal = read('crystalquest/index.html');
+  for (const [name, html] of [['Arrow Out', arrow], ['Crystal Quest', crystal]]) {
+    assert(!/adsbygoogle|class=["']ad-slot|id=["']ad-slot|Ad space/i.test(html), name + ' must not contain empty AdSense placeholders');
+  }
+});
+
 check('GoGo AdSense is restricted to explicitly approved publisher pages', () => {
   const home = read('index.html');
   const about = read('about/index.html');
