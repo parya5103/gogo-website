@@ -451,11 +451,22 @@ function renderJobs() {
     const endIndex = startIndex + jobsPerPage;
     const jobsToShow = filteredJobs.slice(0, endIndex);
 
-    if (currentPage === 1) {
+    const hasStaticFallback = !!jobsGrid.querySelector('[data-static-fallback="true"]');
+    if (currentPage === 1 && !(jobsToShow.length === 0 && jobsLoadFailed && hasStaticFallback)) {
         jobsGrid.innerHTML = '';
     }
 
     if (jobsToShow.length === 0) {
+        if (jobsLoadFailed && hasStaticFallback) {
+            if (!jobsGrid.querySelector('.static-fallback-warning')) {
+                const warning = document.createElement('div');
+                warning.className = 'no-jobs static-fallback-warning';
+                warning.innerHTML = '<p>Live job data could not be refreshed. The verified snapshot remains visible; confirm dates and application instructions in the official notification.</p>';
+                jobsGrid.insertBefore(warning, jobsGrid.firstChild);
+            }
+            loadMoreBtn.style.display = 'none';
+            return;
+        }
         if (jobsLoadFailed) {
             jobsGrid.innerHTML = `
             <div class="no-jobs">

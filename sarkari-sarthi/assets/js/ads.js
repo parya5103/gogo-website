@@ -1,8 +1,8 @@
 /* GoGo Company - central AdSense integration (Sarkari Sarthi copy).
    Loaded by the Sarkari Sarthi portal page (https://gogocompany.in/sarkari-sarthi/).
-   Listing page: one unit between the category grid and the job
-   listings - never beside job cards, Apply buttons, or within the
-   listings grid. Job detail pages: one unit after the article. Games (/arrowout/, /crystalquest/) never load ads.
+   Listing pages are informational indexes and never request ads.
+   Job detail pages may show one unit after the article only when the
+   record is complete, current and verified against the official authority.
 
    STATUS (2026-11-06):
    1. DONE: publisherId set to the owner-verified ID
@@ -16,10 +16,9 @@
       in the AdSense dashboard - Auto ads need no extra page code.
    3. DONE: /ads.txt exists at the gogocompany.in site root with the
       real publisher ID (managed in the gogo-website repository).
-   4. DONE (2026-11-03): CONFIG.slots filled with the owner-created
-      AdSense units: responsive display 7200569170 on the listing
-      page (sarkari-mid), in-article fluid 4574405834 on job detail
-      pages (sarkari-detail-bottom).
+   4. DONE: the only configured unit is the in-article fluid unit
+      4574405834 on complete, current, official-verified job detail pages.
+      The general listings page has no ad loader, slot or ad request.
    5. CONSENT (updated 2026-11-06): browser language and timezone are NOT
       reliable consent or geolocation signals, so this script no longer
       guesses the visitor's region from them. Ads stay OFF for ALL
@@ -42,7 +41,6 @@
     /* Placement-key -> AdSense unit id map. Set a placement's id to ""
        to disable that single placement without touching page HTML. */
     slots: {
-      "sarkari-mid": "7200569170",           /* listing page: between the category grid and job listings */
       "sarkari-detail-bottom": "4574405834" /* job detail pages: in-article fluid unit, after the article */
     },
     /* Per-slot extra <ins> attributes. The in-article fluid unit
@@ -63,19 +61,50 @@
        geolocation. After cmpReady is true, EEA/UK/CH consent is enforced
        by Google's certified CMP, not by this script. */
     if (!CONFIG.cmpReady) return false;
-    /* Ads are allowed only on the live listings page or a complete,
-       current job page that the post-sync policy marked official-verified. */
+    /* Only complete, current, official-verified job detail pages may request ads.
+       The general listings page is explicitly ineligible. */
     if (!document.body || document.body.getAttribute("data-ads-eligible") !== "true") return false;
     return true;
   }
 
+  var listingObserver = null;
+
+  function hasListingJobCards() {
+    var grid = document.querySelector("#jobsGrid");
+    /* Listing pages are never monetized. Detail pages have no jobs grid;
+       their eligibility is established by the static official-verification policy. */
+    return !grid;
+  }
+
+  function watchListingContent() {
+    var grid = document.querySelector("#jobsGrid");
+    if (!grid || listingObserver || typeof MutationObserver === "undefined") return;
+    listingObserver = new MutationObserver(function () {
+      if (hasListingJobCards()) {
+        load();
+      } else {
+        var slots = document.querySelectorAll(".ad-slot");
+        for (var i = 0; i < slots.length; i++) slots[i].setAttribute("hidden", "hidden");
+      }
+    });
+    listingObserver.observe(grid, { childList: true, subtree: true });
+  }
+
   function activateSlots() {
+    if (!hasListingJobCards()) return;
     var slots = document.querySelectorAll(".ad-slot[hidden]");
     for (var i = 0; i < slots.length; i++) {
       var box = slots[i];
       var slotId = CONFIG.slots[box.getAttribute("data-ad-slot")];
       var ins = box.querySelector("ins.adsbygoogle");
       if (!slotId || !ins) continue;
+      /* AdSense marks a processed <ins> with data-adsbygoogle-status.
+         If filters hide and later re-show the slot, reveal the existing
+         unit without issuing a duplicate push request. */
+      if (ins.getAttribute("data-adsbygoogle-status")) {
+        box.removeAttribute("hidden");
+        continue;
+      }
       ins.setAttribute("data-ad-client", CONFIG.publisherId);
       ins.setAttribute("data-ad-slot", slotId);
       var extra = CONFIG.slotAttrs[box.getAttribute("data-ad-slot")];
@@ -91,7 +120,15 @@
 
   function load() {
     if (!adsAllowed()) return;
-    if (document.getElementById("sarkari-adsense-lib")) return; /* no duplicate scripts */
+    /* Always observe the listing grid, including when the static verified
+       fallback already contains cards at first paint. Filters can later
+       remove the last official card and must hide the slot immediately. */
+    if (document.querySelector("#jobsGrid")) watchListingContent();
+    if (!hasListingJobCards()) return;
+    if (document.getElementById("sarkari-adsense-lib")) {
+      activateSlots();
+      return;
+    } /* no duplicate scripts */
     if (document.querySelector('script[src*="adsbygoogle.js?client="]')) {
       /* Static AdSense loader already present in the page head - never inject twice. */
       activateSlots();
