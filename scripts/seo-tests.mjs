@@ -152,26 +152,27 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
   }
 });
 
-check('Sarkari AdSense is limited to the listing page and official-verified active jobs', () => {
+check('Sarkari automated listing and generated job pages remain ad-free', () => {
   const adsScript = read('sarkari-sarthi/assets/js/ads.js');
-  assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
   const listing = read('sarkari-sarthi/index.html');
-  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
-  assert(listing.includes('assets/js/ads.js'), 'Sarkari listing page must load the guarded AdSense controller');
-  assert(!listing.includes('adsbygoogle.js?client='), 'Sarkari listing page must not embed a static AdSense loader');
-
   const verified = read('sarkari-sarthi/job/csir_ra_02_2026/index.html');
-  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(verified), 'official-verified active job must be ad-eligible');
-  assert(verified.includes('data-ad-slot="sarkari-detail-bottom"'), 'verified job must retain its in-article slot');
-  assert(verified.includes('assets/js/ads.js'), 'verified job must load the guarded AdSense controller');
-  assert(!verified.includes('adsbygoogle.js?client='), 'verified job must not embed a static AdSense loader that bypasses CMP');
-  assert(adsScript.includes('if (!CONFIG.cmpReady) return false;'), 'Sarkari AdSense must remain fail-closed until CMP readiness is confirmed');
-
   const review = read('sarkari-sarthi/job/5ccd399e8537b84c5a77d05981e8dc67/index.html');
+
+  for (const [name, html] of [['listing', listing], ['verified job', verified], ['needs-review job', review]]) {
+    assert(!html.includes('data-ads-eligible='), name + ' must not carry an AdSense eligibility marker');
+    assert(!html.includes('data-ad-slot='), name + ' must not contain an ad slot');
+    assert(!html.includes('adsbygoogle'), name + ' must not contain AdSense code');
+    assert(!html.includes('assets/js/ads.js'), name + ' must not load the AdSense controller');
+  }
+  assert(adsScript.includes('slots: {}'), 'Sarkari must have no active AdSense placements on automated job content');
+  assert(adsScript.includes('Object.keys(CONFIG.slots)'), 'Sarkari ad controller must refuse library injection when no slots are configured');
+  assert(adsScript.includes('if (!CONFIG.cmpReady) return false;'), 'optional Sarkari ad controller must remain fail-closed until CMP readiness is confirmed');
+  const verifiedRobots = verified.match(/<meta name="robots" content="([^"]+)"/i)?.[1] || "";
+  assert(Boolean(verifiedRobots), 'generated job page must have an explicit robots directive');
+  if (/noindex/i.test(verifiedRobots)) {
+    assert(!/"@type"\s*:\s*"JobPosting"/.test(verified), 'non-indexable job page must not publish JobPosting structured data');
+  }
   assert(/<meta name="robots" content="noindex,follow">/i.test(review), 'needs-review job must remain noindex');
-  assert(/<body\b[^>]*data-ads-eligible="false"/i.test(review), 'needs-review job must be explicitly ad-ineligible');
-  assert(!review.includes('data-ad-slot="sarkari-detail-bottom"'), 'needs-review job must not contain an ad slot');
-  assert(!review.includes('adsbygoogle.js?client='), 'needs-review job must not load AdSense or Auto ads');
 });
 
 check('browser games do not ship empty website ad placeholders', () => {
