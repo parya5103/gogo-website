@@ -152,6 +152,57 @@ check('SEO post-sync metadata upsert removes duplicate tags on product landing p
   }
 });
 
+check('Sarkari AdSense is limited to the listing page and official-verified active jobs', () => {
+  const adsScript = read('sarkari-sarthi/assets/js/ads.js');
+  assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
+  const listing = read('sarkari-sarthi/index.html');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
+
+  const verified = read('sarkari-sarthi/job/csir_ra_02_2026/index.html');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(verified), 'official-verified active job must be ad-eligible');
+  assert(verified.includes('data-ad-slot="sarkari-detail-bottom"'), 'verified job must retain its in-article slot');
+  assert(verified.includes('adsbygoogle.js?client='), 'verified job must retain the AdSense loader');
+
+  const review = read('sarkari-sarthi/job/5ccd399e8537b84c5a77d05981e8dc67/index.html');
+  assert(/<meta name="robots" content="noindex,follow">/i.test(review), 'needs-review job must remain noindex');
+  assert(/<body\b[^>]*data-ads-eligible="false"/i.test(review), 'needs-review job must be explicitly ad-ineligible');
+  assert(!review.includes('data-ad-slot="sarkari-detail-bottom"'), 'needs-review job must not contain an ad slot');
+  assert(!review.includes('adsbygoogle.js?client='), 'needs-review job must not load AdSense or Auto ads');
+});
+
+check('browser games do not ship empty website ad placeholders', () => {
+  const arrow = read('arrowout/index.html');
+  const crystal = read('crystalquest/index.html');
+  for (const [name, html] of [['Arrow Out', arrow], ['Crystal Quest', crystal]]) {
+    assert(!/adsbygoogle|class=["']ad-slot|id=["']ad-slot|Ad space/i.test(html), name + ' must not contain empty AdSense placeholders');
+  }
+});
+
+check('GoGo AdSense is restricted to explicitly approved publisher pages', () => {
+  const home = read('index.html');
+  const about = read('about/index.html');
+  const adsScript = read('assets/js/ads.js');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(home), 'GoGo homepage must be explicitly eligible');
+  assert(/<body\b[^>]*data-ads-eligible="true"/i.test(about), 'GoGo About page must be explicitly eligible');
+  assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'GoGo ad script must enforce the eligibility marker');
+});
+
+check('PikaNews AdSense is restricted to original editorial article pages', () => {
+  const adsScript = read('pikanews/js/ads.js');
+  assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'PikaNews ad script must enforce the eligibility marker');
+
+  const aggregated = read('pikanews/news/50-years-later-one-of-the-greatest-film-franchises-of-all-ti-bf5a1c28/index.html');
+  assert(/<meta name="robots" content="noindex, follow">/i.test(aggregated), 'syndicated story must remain noindex');
+  assert(/<body\b[^>]*data-ads-eligible="false"/i.test(aggregated), 'syndicated story must be ad-ineligible');
+  assert(!aggregated.includes('adsbygoogle.js?client='), 'syndicated story must not load AdSense');
+  assert(!aggregated.includes('data-ad-slot='), 'syndicated story must not contain an ad slot');
+  assert(!aggregated.includes('js/ads.js'), 'syndicated story must not load the ad script');
+
+  const dynamicArticle = read('pikanews/article.html');
+  assert(!dynamicArticle.includes('<script src="js/ads.js"></script>'), 'dynamic article view must not load ads statically');
+  assert(dynamicArticle.includes('if (indexableEditorial)'), 'dynamic article view must gate ads on original editorial eligibility');
+});
+
 check('homepage Organization and WebSite schema share one publisher entity', () => {
   const html = getHtml('index.html');
   const scripts = html.split('<script type="application/ld+json">').slice(1).map((part) => part.split('</script>')[0]);

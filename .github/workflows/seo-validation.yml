@@ -76,6 +76,7 @@ jobs:
           node --check scripts/test-jobposting-schema.mjs
           node --check scripts/sarkari-schema-injector.js
           node --check sarkari-sarthi/assets/js/sarkari-schema-injector.js
+          node --check sarkari-sarthi/assets/js/ads.js
       - name: Apply post-sync SEO enhancements
         run: node scripts/apply-seo-enhancements.mjs
       - name: Test JobPosting schema generator
