@@ -157,6 +157,8 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
   const listing = read('sarkari-sarthi/index.html');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(listing), 'Sarkari listing page must be explicitly ad-eligible');
+  assert(listing.includes('assets/js/ads.js'), 'Sarkari listing page must load the guarded AdSense controller');
+  assert(!listing.includes('adsbygoogle.js?client='), 'Sarkari listing page must not embed a static AdSense loader');
 
   const verified = read('sarkari-sarthi/job/csir_ra_02_2026/index.html');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(verified), 'official-verified active job must be ad-eligible');
