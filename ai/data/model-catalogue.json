@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:02:26.896933+00:00",
+  "generatedAt": "2026-12-06T11:59:44.114823+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -479,6 +479,13 @@
       "output": 2.7
     },
     {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "context": 1048576,
+      "input": 0.25,
+      "output": 0.5
+    },
+    {
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "context": 1048576,
@@ -581,7 +588,7 @@
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "context": 1048576,
       "input": 0.253,
-      "output": 8.8
+      "output": 8.1
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 0.14,
       "output": 0.28
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-pro",
-      "name": "Xiaomi: MiMo-V2.6-Pro",
-      "context": 1048576,
-      "input": 0.435,
-      "output": 0.87
     }
   ]
 }
