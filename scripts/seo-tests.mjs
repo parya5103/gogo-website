@@ -156,6 +156,8 @@ check('Sarkari AdSense is limited to the listing page and official-verified acti
   const adsScript = read('sarkari-sarthi/assets/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'Sarkari ad script must enforce the eligibility marker');
   assert(adsScript.includes('grid.querySelector(".job-card .trust-official")'), 'Sarkari listing ads must require official-verified job cards');
+  assert(adsScript.includes('document.createElement("script")'), 'Sarkari AdSense loader must be dynamically injected after the content gate');
+
   assert(adsScript.includes('data-adsbygoogle-status'), 'Sarkari ad script must not push duplicate requests when a slot is re-shown');
   assert(adsScript.includes('if (document.querySelector("#jobsGrid")) watchListingContent();'), 'Sarkari ad script must observe filters even when static cards exist at first paint');
 
@@ -212,7 +214,7 @@ check('PikaNews feed pages contain no empty ad placeholders', () => {
   for (const relative of feedPages) {
     const html = read(relative);
     assert(!html.includes('data-ad-slot='), relative + ' must not contain an ad slot');
-    assert(!html.includes('Advertisement'), relative + ' must not show an empty Advertisement label');
+    assert(!/<(?:div|aside|ins)\\b[^>]*(?:class=["'][^"']*\\bad-slot\\b|data-ad-slot=|adsbygoogle)/i.test(html), relative + ' must not contain an ad placeholder');
   }
   const adsScript = read('pikanews/js/ads.js');
   assert(!adsScript.includes('"home-mid"'), 'PikaNews home-mid slot must remain removed');
