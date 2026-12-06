@@ -51,6 +51,7 @@
        geolocation. After cmpReady is true, EEA/UK/CH consent is enforced
        by Google's certified CMP, not by this script. */
     if (!CONFIG.cmpReady) return false;
+    if (!document.body || document.body.getAttribute("data-ads-eligible") !== "true") return false;
     return true;
   }
 
