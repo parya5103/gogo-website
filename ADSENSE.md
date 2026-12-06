@@ -10,7 +10,7 @@ This document describes the current ad integration across gogocompany.in, how se
 - Existing ad units (only these two exist; never invent IDs):
   - `7200569170` - responsive display unit (reused across placements)
   - `4574405834` - in-article fluid unit (Sarkari job detail pages)
-- AdSense loader appears exactly once per eligible page (static `<head>` tag on GoGo/Sarkari pages; single guarded dynamic injection on PikaNews).
+- AdSense loader appears only on eligible publisher-content pages: GoGo's approved content pages, the Sarkari listing and complete official-verified job details, and reviewed original PikaNews editorial articles. Aggregated and ineligible pages do not load the AdSense library.
 
 ### Placement map
 
@@ -49,7 +49,7 @@ Approval first - do not resubmit or remove the site:
 
 1. Check site status for gogocompany.in under Sites. Current status reported by owner: "Getting ready". Ads serve only after Google approves the site; until then manual placements stay empty (this is normal, not a bug).
 2. Privacy & messaging: enable Google's built-in consent messaging for EEA/UK (this is a Google-certified CMP; it requires no extra site code). Verify the consent message preview.
-3. Only after step 2 is live and verified: set `cmpReady: true` in the three ads.js files listed above (one line each), and merge. EEA/UK/CH visitors then see ads only after consent via the certified CMP; other regions serve normally.
+3. Only after step 2 is live and verified, update `cmpReady: true` in the three product ad configs and merge. Keep the per-page `data-ads-eligible` gate intact. EEA/UK/CH visitors then see ads only after consent via the certified CMP; other regions serve normally.
 4. Ads -> By site -> Auto ads: enable and configure Auto ads for gogocompany.in:
    - In-page ads (responsive placements within content)
    - Anchor ads (mobile top/bottom, dismissible)
@@ -57,7 +57,7 @@ Approval first - do not resubmit or remove the site:
    - Multiplex ads (content-recommendation style units)
    Use the mobile and desktop previews in the dashboard; save/apply. Changes can take hours to a few days to take effect. Auto ads need no extra page code on pages that already carry the loader tag (all GoGo/Sarkari eligible pages do; PikaNews loads the loader after `cmpReady` is true).
    - If Auto ads density feels too high, reduce formats or placements in the dashboard (never hack spacing or clicks in code).
-5. Verify serving: open a few pages (homepage, a Sarkari job detail page, a PikaNews article) and confirm real ads appear with the "Advertisement" label where applicable, no layout overlap, and no unexpected popups. Vignette/anchor behavior is controlled by Google's format settings.
+5. Verify serving only on eligible pages: open the GoGo homepage, Sarkari listing, one active official-verified Sarkari job, and one reviewed original PikaNews editorial article. Confirm ads appear with the "Advertisement" label where applicable. Also verify that syndicated PikaNews stories and needs-review/expired Sarkari jobs contain no AdSense loader or ad slot. Check for no layout overlap or unexpected popups. Vignette/anchor behavior is controlled by Google's format settings.
 
 ## 4. Reporting (real metrics only)
 
