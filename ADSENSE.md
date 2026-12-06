@@ -2,7 +2,7 @@
 
 This document describes the current ad integration across gogocompany.in, how serving is gated, which actions require the owner's AdSense dashboard, and how to read real performance reports. It covers GoGo Company (main site), Sarkari Sarthi and PikaNews. Games (/arrowout/, /crystalquest/) intentionally carry no website ad units of this kind.
 
-## 1. Verified configuration (as of 2026-11-06)
+## 1. Verified configuration (reviewed 2026-12-06)
 
 - Publisher ID (all three sites): `ca-pub-2895136878543415`
 - Root `ads.txt` (gogo-website repo, served at https://gogocompany.in/ads.txt):
@@ -45,18 +45,12 @@ Rules:
 
 ## 3. Owner dashboard actions (require AdSense account access)
 
-Approval first - do not resubmit or remove the site:
+Current owner-reported status: **Rejected — Low value content** (2026-12-06). Do not resubmit until the content and ad-eligibility changes are deployed and verified. Do not change consent or serving flags just to force ads to appear.
 
-1. Check site status for gogocompany.in under Sites. Current status reported by owner: "Getting ready". Ads serve only after Google approves the site; until then manual placements stay empty (this is normal, not a bug).
+1. In AdSense → Sites, confirm the rejection is still "Low value content". After the fixes are live, review the entire site and only then submit a new review when the owner explicitly decides to do so. Ads serve only after Google approves the site; empty placements before approval are expected.
 2. Privacy & messaging: enable Google's built-in consent messaging for EEA/UK (this is a Google-certified CMP; it requires no extra site code). Verify the consent message preview.
-3. Only after step 2 is live and verified, update `cmpReady: true` in the three product ad configs and merge. Keep the per-page `data-ads-eligible` gate intact. EEA/UK/CH visitors then see ads only after consent via the certified CMP; other regions serve normally.
-4. Ads -> By site -> Auto ads: enable and configure Auto ads for gogocompany.in:
-   - In-page ads (responsive placements within content)
-   - Anchor ads (mobile top/bottom, dismissible)
-   - Vignette ads (full-screen interstitial between page loads; use Google's frequency controls)
-   - Multiplex ads (content-recommendation style units)
-   Use the mobile and desktop previews in the dashboard; save/apply. Changes can take hours to a few days to take effect. Auto ads need no extra page code on pages that already carry the loader tag (all GoGo/Sarkari eligible pages do; PikaNews loads the loader after `cmpReady` is true).
-   - If Auto ads density feels too high, reduce formats or placements in the dashboard (never hack spacing or clicks in code).
+3. Keep `cmpReady: false` while the site is rejected or while the certified CMP is not live and verified. Only after approval and a verified consent configuration should the owner consider changing the flag in all three product ad configs. Keep the per-page `data-ads-eligible` gate intact.
+4. After approval, start with conservative in-page formats only. Do not enable anchors, vignettes or other intrusive formats during the first review period. Use the dashboard previews and verify that ads never appear on excluded pages.
 5. Verify serving only on eligible pages: open the GoGo homepage, Sarkari listing, one active official-verified Sarkari job, and one reviewed original PikaNews editorial article. Confirm ads appear with the "Advertisement" label where applicable. Also verify that syndicated PikaNews stories and needs-review/expired Sarkari jobs contain no AdSense loader or ad slot. Check for no layout overlap or unexpected popups. Vignette/anchor behavior is controlled by Google's format settings.
 
 ## 4. Reporting (real metrics only)
