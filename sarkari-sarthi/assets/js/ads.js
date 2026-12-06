@@ -76,7 +76,7 @@
     var grid = document.querySelector("#jobsGrid");
     /* Detail pages have no jobs grid; their eligibility is established by
        the static official-verification policy before publication. */
-    return !grid || !!grid.querySelector(".job-card");
+    return !grid || !!grid.querySelector(".job-card .trust-official");
   }
 
   function watchListingContent() {
