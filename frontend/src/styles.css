@@ -51,3 +51,17 @@
 .practical-guide-card nav a:hover,.practical-guides-note a:hover{text-decoration:underline}
 .practical-guides-note{max-width:900px;margin:22px 0 0;color:var(--gogo-muted);font-size:12px;line-height:1.75}
 @media(max-width:700px){.practical-guides-grid{grid-template-columns:1fr}.practical-guides{padding-top:58px}.practical-guide-card{padding:20px}}
+
+
+/* Original-value guidance section: placed before reserved ad inventory. */
+.practical-guides{padding-top:76px;padding-bottom:24px}
+.practical-guides-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.practical-guide-card{min-width:0;padding:24px;border:1px solid var(--gogo-line);border-radius:20px;background:var(--gogo-surface)}
+.practical-guide-number{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--gogo-canvas);color:var(--gogo-brand);font-size:11px;font-weight:900}
+.practical-guide-card h3{margin:14px 0 8px;font-size:19px;letter-spacing:-.4px}
+.practical-guide-card p{margin:0;color:var(--gogo-muted);font-size:13px;line-height:1.75}
+.practical-guide-card nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}
+.practical-guide-card nav a,.practical-guides-note a{display:inline-flex;align-items:center;gap:6px;color:var(--gogo-brand);font-size:12px;font-weight:800;text-decoration:none}
+.practical-guide-card nav a:hover,.practical-guides-note a:hover{text-decoration:underline}
+.practical-guides-note{max-width:900px;margin:22px 0 0;color:var(--gogo-muted);font-size:12px;line-height:1.75}
+@media(max-width:700px){.practical-guides-grid{grid-template-columns:1fr}.practical-guides{padding-top:58px}.practical-guide-card{padding:20px}}
