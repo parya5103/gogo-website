@@ -190,6 +190,18 @@ check('GoGo AdSense is restricted to explicitly approved publisher pages', () =>
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'GoGo ad script must enforce the eligibility marker');
 });
 
+check('PikaNews feed pages contain no empty ad placeholders', () => {
+  for (const relative of ['pikanews/index.html', 'pikanews/latest.html', 'pikanews/trending.html']) {
+    const html = read(relative);
+    assert(!html.includes('data-ad-slot='), relative + ' must not contain an ad slot');
+    assert(!html.includes('Advertisement'), relative + ' must not show an empty Advertisement label');
+  }
+  const adsScript = read('pikanews/js/ads.js');
+  assert(!adsScript.includes('"home-mid"'), 'PikaNews home-mid slot must remain removed');
+  assert(!adsScript.includes('"home-side"'), 'PikaNews home-side slot must remain removed');
+  assert(!adsScript.includes('"category-mid"'), 'PikaNews category-mid slot must remain removed');
+});
+
 check('PikaNews AdSense is restricted to original editorial article pages', () => {
   const adsScript = read('pikanews/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'PikaNews ad script must enforce the eligibility marker');
