@@ -1,56 +1,22 @@
-/* GoGo Company - central AdSense integration (Sarkari Sarthi copy).
-   Loaded by the Sarkari Sarthi portal page (https://gogocompany.in/sarkari-sarthi/).
-   Listing page: one unit between the category grid and the job
-   listings - never beside job cards, Apply buttons, or within the
-   listings grid. Job detail pages: one unit after the article. Games (/arrowout/, /crystalquest/) never load ads.
+/* Optional AdSense integration for a future manually reviewed editorial page.
+   Automated Sarkari Sarthi job listings and generated job-detail pages must
+   remain ad-free. Those templates do not load this module, contain ad slots,
+   or set data-ads-eligible. Do not re-enable ads on generated job data pages.
 
-   STATUS (2026-11-06):
-   1. DONE: publisherId set to the owner-verified ID
-      ca-pub-2895136878543415.
-   2. SAFETY: no portal or generated detail page includes a static AdSense
-      loader tag. This script injects the library only after adsAllowed()
-      confirms publisher configuration, cmpReady and page eligibility.
-      The loader (including Auto ads) therefore cannot bypass the consent gate.
-      Ineligible detail pages still omit the ad slot and this script entirely.
-   3. DONE: /ads.txt exists at the gogocompany.in site root with the
-      real publisher ID (managed in the gogo-website repository).
-   4. DONE (2026-11-03): CONFIG.slots filled with the owner-created
-      AdSense units: responsive display 7200569170 on the listing
-      page (sarkari-mid), in-article fluid 4574405834 on job detail
-      pages (sarkari-detail-bottom).
-   5. CONSENT (updated 2026-11-06): browser language and timezone are NOT
-      reliable consent or geolocation signals, so this script no longer
-      guesses the visitor's region from them. Ads stay OFF for ALL
-      visitors while cmpReady is false (fail closed). The owner flips
-      cmpReady to true only after a Google-certified CMP is enabled and
-      verified in the AdSense account (recommended: the built-in consent
-      messaging under AdSense -> Privacy & messaging, or Funding
-      Choices). Once that is live, Google's certified CMP handles
-      EEA / UK / Switzerland consent using its own reliable signals, and
-      ad serving follows that consent state.
-   6. A configured publisher id does NOT mean the site is approved for
-      serving; approval status must be confirmed in the AdSense dashboard
-      by the owner. Manual placements simply do not fill before approval. */
+   CONSENT: this optional module remains fail-closed. A Google-certified CMP
+   must be configured and verified before any original editorial page can
+   request ads. Google's CMP handles EEA / UK / Switzerland consent.
+*/
 (function () {
   "use strict";
 
   var CONFIG = {
     publisherId: "ca-pub-2895136878543415",   /* owner-verified AdSense publisher ID (2026-11-03) */
     cmpReady: false,    /* true only after a Google-certified CMP handles consent */
-    /* Placement-key -> AdSense unit id map. Set a placement's id to ""
-       to disable that single placement without touching page HTML. */
-    slots: {
-      "sarkari-mid": "7200569170",           /* listing page: between the category grid and job listings */
-      "sarkari-detail-bottom": "4574405834" /* job detail pages: in-article fluid unit, after the article */
-    },
-    /* Per-slot extra <ins> attributes. The in-article fluid unit
-       needs data-ad-format and data-ad-layout-key besides the ID. */
-    slotAttrs: {
-      "sarkari-detail-bottom": {
-        "data-ad-format": "fluid",
-        "data-ad-layout-key": "-cs-h+4k-la+cg"
-      }
-    }
+    /* No active placements. Add a slot only for an explicitly reviewed
+       original editorial page; never for automated listings or job details. */
+    slots: {},
+    slotAttrs: {}
   };
 
   function adsAllowed() {
@@ -61,9 +27,10 @@
        geolocation. After cmpReady is true, EEA/UK/CH consent is enforced
        by Google's certified CMP, not by this script. */
     if (!CONFIG.cmpReady) return false;
-    /* Only pages explicitly approved by the post-sync verification policy
-       may request ads. The listing page and complete official-verified job
-       pages receive this marker; incomplete/expired pages do not. */
+    /* No configured placements means no AdSense library request at all. */
+    if (!Object.keys(CONFIG.slots).some(function (key) { return !!CONFIG.slots[key]; })) return false;
+    /* data-ads-eligible is reserved for a future manually reviewed
+       original editorial page. Automated job templates never receive it. */
     if (!document.body || document.body.getAttribute("data-ads-eligible") !== "true") return false;
     return true;
   }
