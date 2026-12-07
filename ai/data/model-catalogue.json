@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:59:44.114823+00:00",
+  "generatedAt": "2026-12-07T13:35:13.876601+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -482,8 +482,8 @@
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "context": 1048576,
-      "input": 0.25,
-      "output": 0.5
+      "input": 0.5,
+      "output": 1.0
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
