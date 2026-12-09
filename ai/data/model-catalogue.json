@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:31:11.980479+00:00",
+  "generatedAt": "2026-12-09T16:52:01.802645+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -416,8 +416,8 @@
       "output": 7.5
     },
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
       "context": 1048576,
       "input": 0.0,
       "output": 0.0
@@ -426,8 +426,8 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "context": 1048576,
-      "input": 0.06,
-      "output": 0.36
+      "input": 0.024,
+      "output": 0.144
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
@@ -503,8 +503,8 @@
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "context": 1048576,
-      "input": 0.02475,
-      "output": 0.099
+      "input": 0.06,
+      "output": 0.24
     },
     {
       "id": "google/gemini-4-neon",
@@ -615,15 +615,15 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "context": 1048576,
-      "input": 0.15,
-      "output": 0.6
+      "input": 0.075,
+      "output": 0.3
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.02,
-      "output": 0.2
+      "input": 0.0019,
+      "output": 0.33
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
