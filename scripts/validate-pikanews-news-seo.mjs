@@ -33,4 +33,18 @@ for (const block of blocks) {
   assert.ok(/index, follow/i.test(robots) && !/noindex/i.test(robots), "News sitemap URLs must be indexable");
   assert.ok(article.speakable && article.speakable["@type"] === "SpeakableSpecification", "NewsArticle must expose speakable selectors");
 }
+
+// The regular PikaNews sitemap must contain only indexable, useful destination pages.
+// Automated category feeds are discovery surfaces, not standalone editorial pages.
+const publicSitemap = await readFile(join(root, "pikanews/sitemap.xml"), "utf8");
+const publicLocs = [...publicSitemap.matchAll(/<loc>([^<]+)<\\/loc>/gi)].map(match => match[1]);
+const automatedFeedPages = ["bollywood", "business", "entertainment", "gaming", "hollywood", "latest", "science", "sports", "technology", "trending", "world"];
+for (const page of automatedFeedPages) {
+  const html = await readFile(join(root, "pikanews", page + ".html"), "utf8");
+  const robots = html.match(/<meta name="robots" content="([^"]+)"/i)?.[1] || "";
+  assert.match(robots, /noindex\\s*,\\s*follow/i, page + " automated feed must be noindex,follow");
+  assert.ok(!publicLocs.includes("https://gogocompany.in/pikanews/" + page + ".html"),
+    page + " automated feed must not appear in the PikaNews sitemap");
+}
+
 console.log("PikaNews SEO validation passed: fresh news sitemap, canonical pages, NewsArticle and speakable metadata.");
