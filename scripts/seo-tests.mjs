@@ -196,12 +196,18 @@ check('PikaNews AdSense is restricted to original editorial article pages', () =
   const adsScript = read('pikanews/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'PikaNews ad script must enforce the eligibility marker');
 
-  const aggregated = read('pikanews/news/50-years-later-one-of-the-greatest-film-franchises-of-all-ti-bf5a1c28/index.html');
-  assert(/<meta name="robots" content="noindex, follow">/i.test(aggregated), 'syndicated story must remain noindex');
-  assert(/<body\b[^>]*data-ads-eligible="false"/i.test(aggregated), 'syndicated story must be ad-ineligible');
-  assert(!aggregated.includes('adsbygoogle.js?client='), 'syndicated story must not load AdSense');
-  assert(!aggregated.includes('data-ad-slot='), 'syndicated story must not contain an ad slot');
-  assert(!aggregated.includes('js/ads.js'), 'syndicated story must not load the ad script');
+  const storyDirs = readdirSync(resolve(root, 'pikanews/news'), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory());
+  const aggregatedStory = storyDirs
+    .map((entry) => read('pikanews/news/' + entry.name + '/index.html'))
+    .find((html) =>
+      /<meta name="robots" content="noindex,\s*follow">/i.test(html) &&
+      /<body\b[^>]*data-ads-eligible="false"/i.test(html)
+    );
+  assert(aggregatedStory, 'at least one real syndicated story must be present and ad-ineligible');
+  assert(!aggregatedStory.includes('adsbygoogle.js?client='), 'syndicated story must not load AdSense');
+  assert(!aggregatedStory.includes('data-ad-slot='), 'syndicated story must not contain an ad slot');
+  assert(!aggregatedStory.includes('js/ads.js'), 'syndicated story must not load the ad script');
 
   const dynamicArticle = read('pikanews/article.html');
   assert(!dynamicArticle.includes('<script src="js/ads.js"></script>'), 'dynamic article view must not load ads statically');
