@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:52:01.802645+00:00",
+  "generatedAt": "2026-12-10T18:21:28.319798+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -528,6 +528,13 @@
       "output": 0.281
     },
     {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "context": 1048576,
+      "input": 0.3,
+      "output": 0.9
+    },
+    {
       "id": "google/gemini-4-hydrogen",
       "name": "Google: Gemini 4 Hydrogen",
       "context": 1048576,
@@ -591,13 +598,6 @@
       "output": 0.5
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context": 1048576,
-      "input": 0.0,
-      "output": 0.0
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "context": 1048576,
@@ -622,8 +622,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.0019,
-      "output": 0.33
+      "input": 0.045,
+      "output": 0.25
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
