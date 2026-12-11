@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:21:28.319798+00:00",
+  "generatedAt": "2026-12-11T19:41:39.048558+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -50,6 +50,20 @@
       "context": 1310720,
       "input": 0.1,
       "output": 0.3
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "context": 1050000,
+      "input": 8.0,
+      "output": 40.0
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "context": 1050000,
+      "input": 4.0,
+      "output": 20.0
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -528,13 +542,6 @@
       "output": 0.281
     },
     {
-      "id": "inclusionai/ling-3.2-flash",
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "context": 1048576,
-      "input": 0.3,
-      "output": 0.9
-    },
-    {
       "id": "google/gemini-4-hydrogen",
       "name": "Google: Gemini 4 Hydrogen",
       "context": 1048576,
@@ -580,8 +587,8 @@
       "id": "tencent/hy4",
       "name": "Tencent: Hy4",
       "context": 1048576,
-      "input": 0.834,
-      "output": 2.501
+      "input": 0.417,
+      "output": 1.2505
     },
     {
       "id": "z-ai/glm-5.3-flashx-legal",
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 0.3,
       "output": 0.9
-    },
-    {
-      "id": "fireworks/ember-1",
-      "name": "Fireworks: Ember-1",
-      "context": 1048576,
-      "input": 3.0,
-      "output": 15.0
     }
   ]
 }
