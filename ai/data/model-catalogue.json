@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:41:39.048558+00:00",
+  "generatedAt": "2026-12-12T18:21:12.833602+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -363,8 +363,8 @@
       "id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
       "context": 1050000,
-      "input": 5.5,
-      "output": 33.0
+      "input": 5.0,
+      "output": 30.0
     },
     {
       "id": "openai/gpt-5.6-sol:batch",
@@ -468,8 +468,8 @@
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "context": 1048576,
-      "input": 0.765,
-      "output": 2.385
+      "input": 0.6375,
+      "output": 1.9875
     },
     {
       "id": "~google/gemini-hydrogen-latest",
@@ -573,8 +573,8 @@
       "id": "thinkingmachines/inkling-2-small",
       "name": "Thinking Machines: Inkling 2 Small",
       "context": 1048576,
-      "input": 0.15,
-      "output": 0.5
+      "input": 0.3,
+      "output": 1.0
     },
     {
       "id": "meta/muse-ember",
@@ -629,8 +629,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.045,
-      "output": 0.25
+      "input": 0.15,
+      "output": 0.6
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
