@@ -10,7 +10,7 @@ This document describes the current ad integration across gogocompany.in, how se
 - Existing ad units (only these two exist; never invent IDs):
   - `7200569170` - responsive display unit (reused across placements)
   - `4574405834` - in-article fluid unit (Sarkari job detail pages)
-- AdSense loader appears only on eligible publisher-content pages: GoGo's approved content pages, the Sarkari listing and complete official-verified job details, and reviewed original PikaNews editorial articles. Aggregated and ineligible pages do not load the AdSense library.
+- AdSense loader appears only on eligible publisher-content pages: GoGo's approved original content pages, complete current Sarkari job details verified against the recruiting authority, and reviewed original PikaNews editorial articles. The Sarkari listings index, aggregated PikaNews feeds and syndicated story pages do not load the AdSense library.
 
 ### Placement map
 
@@ -22,7 +22,7 @@ This document describes the current ad integration across gogocompany.in, how se
 | Sarkari job detail | `sarkari-detail-bottom` | 4574405834 | Only active, complete, official-verified jobs that pass `isIndexableJob`; after the job article |
 | PikaNews | — | — | No ads on the homepage feed, topic/category feeds, search, or third-party syndicated story pages. An ad slot is permitted only on original editorial articles that pass the editorial review and indexability checks. |
 
-Pages with no ad requests or placements (by policy): PikaNews search, sources, editorial-policy, about, contact, privacy, terms, homepage feed, automatically populated topic/category feeds, third-party syndicated story pages, admin pages, account/unsubscribe, 404, error/empty states, and any page whose news content failed to load.
+Pages with no ad requests or placements (by policy): Sarkari Sarthi general listings/index page and all incomplete, expired or non-officially-verified job details; PikaNews search, sources, editorial-policy, about, contact, privacy, terms, homepage feed, automatically populated topic/category feeds, third-party syndicated story pages; admin pages, account/unsubscribe, 404, error/empty states, and any page whose news content failed to load.
 
 Ads never appear inside navigation, beside Apply buttons, on top of content, or mixed into news/job cards. Every manual placement is labeled "Advertisement" and only becomes visible when a real unit fills it. No popups, popunders, click interception or forced redirects are implemented anywhere, and none may be added.
 
@@ -37,7 +37,7 @@ Each site has one ad config file (kept as three deliberate copies because the pr
 Rules:
 
 - `publisherId` must be non-empty.
-- A page must carry `data-ads-eligible="true"` before the product-specific ad script can request ads. The GoGo post-sync policy sets this only on the Sarkari Sarthi listing page and active, complete, official-verified job details. PikaNews sets it only on original editorial articles that pass editorial review and indexability checks.
+- A page must carry `data-ads-eligible="true"` before the product-specific ad script can request ads. The GoGo post-sync policy sets this only on active, complete, official-verified Sarkari job details. The general Sarkari listings page is explicitly ineligible. PikaNews sets it only on original editorial articles that pass editorial review and indexability checks.
 - Third-party RSS excerpts, syndicated news pages, automatically populated PikaNews topic feeds, and Sarkari job details that are expired, incomplete or marked `needs_review` must not load the AdSense library or contain an ad slot.
 - `cmpReady` must be `true`. While it is `false` (current state), no ad request is made for any visitor anywhere (fail closed).
 - Browser language and timezone are never used as consent or geolocation signals (they are not reliable). Consent requirements are handled by Google's certified CMP after the owner enables it, not by site code.
@@ -51,7 +51,7 @@ Current owner-reported status: **Rejected — Low value content** (2026-12-06). 
 2. Privacy & messaging: enable Google's built-in consent messaging for EEA/UK (this is a Google-certified CMP; it requires no extra site code). Verify the consent message preview.
 3. Keep `cmpReady: false` while the site is rejected or while the certified CMP is not live and verified. Only after approval and a verified consent configuration should the owner consider changing the flag in all three product ad configs. Keep the per-page `data-ads-eligible` gate intact.
 4. After approval, start with conservative in-page formats only. Do not enable anchors, vignettes or other intrusive formats during the first review period. Use the dashboard previews and verify that ads never appear on excluded pages.
-5. Verify serving only on eligible pages: open the GoGo homepage, Sarkari listing, one active official-verified Sarkari job, and one reviewed original PikaNews editorial article. Confirm ads appear with the "Advertisement" label where applicable. Also verify that syndicated PikaNews stories and needs-review/expired Sarkari jobs contain no AdSense loader or ad slot. Check for no layout overlap or unexpected popups. Vignette/anchor behavior is controlled by Google's format settings.
+5. Verify serving only on eligible pages: open the GoGo homepage, the Sarkari listing, one active official-verified Sarkari job, and one reviewed original PikaNews editorial article. Confirm the Sarkari listing has no AdSense loader or ad slot; only eligible original publisher content and qualified verified job details may request ads. Also verify that syndicated PikaNews stories and needs-review/expired Sarkari jobs contain no AdSense loader or ad slot. Check for no layout overlap or unexpected popups. Vignette/anchor behavior is controlled by Google's format settings.
 
 ## 4. Reporting (real metrics only)
 
