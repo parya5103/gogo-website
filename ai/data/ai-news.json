@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-12-12T18:21:12.748367+00:00",
+  "generatedAt": "2026-12-13T17:52:21.600737+00:00",
   "successfulFeeds": 15,
   "articles": [
+    {
+      "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "source": "MarkTechPost",
+      "category": "AI industry reporting",
+      "publishedAt": "2026-12-13T16:54:20+00:00",
+      "description": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost ."
+    },
+    {
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "source": "MarkTechPost",
+      "category": "AI industry reporting",
+      "publishedAt": "2026-12-13T02:41:28+00:00",
+      "description": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost ."
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "category": "Technology reporting",
+      "publishedAt": "2026-12-12T14:13:34-05:00",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
+    },
     {
       "title": "How US and Chinese LLMs Build on Each Other",
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
@@ -747,14 +771,6 @@
       "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]"
     },
     {
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI",
-      "category": "Technology reporting",
-      "publishedAt": "2026-12-06T14:11:59-05:00",
-      "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
-    },
-    {
       "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
       "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
       "source": "MarkTechPost",
@@ -1425,22 +1441,6 @@
       "category": "Research",
       "publishedAt": "2026-10-29T19:19:16+00:00",
       "description": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. The post Microsoft Research Focus – Edition #97 appeared first on Microsoft Research ."
-    },
-    {
-      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "url": "https://huggingface.co/blog/announcing-project-protostar",
-      "source": "Hugging Face",
-      "category": "Open source",
-      "publishedAt": "2026-10-29T00:00:00+00:00",
-      "description": ""
-    },
-    {
-      "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
-      "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-      "source": "Ahead of AI",
-      "category": "Technical analysis",
-      "publishedAt": "2026-10-24T11:14:32+00:00",
-      "description": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch."
     }
   ],
   "sourceStatus": [
@@ -1467,7 +1467,7 @@
     {
       "source": "arXiv AI",
       "ok": true,
-      "items": 185
+      "items": 0
     },
     {
       "source": "arXiv ML",
