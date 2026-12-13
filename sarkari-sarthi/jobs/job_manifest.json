@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T12:26:16.008191",
+  "last_updated": "2026-12-13T10:11:45.343811",
   "total_jobs": 400,
-  "active_jobs": 307,
-  "expired_jobs": 93,
+  "active_jobs": 305,
+  "expired_jobs": 95,
   "jobs": [
     {
       "id": "csir_ra_02_2026",
@@ -6125,7 +6125,7 @@
       "original_source_url": "https://allgovernmentjobs.in/maids-notification-2026-apply-for-various-consultant-posts/45203",
       "last_verified": "2026-11-12T04:01:24.568292",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "MAIDS Notification 2026 - Apply for Various Consultant Posts",
       "valid_through": null
     },
@@ -6170,7 +6170,7 @@
       "original_source_url": "https://allgovernmentjobs.in/iit-bhu-notification-2026-apply-online-for-various-project-officer-posts/45198",
       "last_verified": "2026-11-12T04:01:24.568382",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "IIT BHU Notification 2026 - Apply Online for Various Project Officer Posts",
       "valid_through": null
     },
@@ -6215,7 +6215,7 @@
       "original_source_url": "https://allgovernmentjobs.in/aiims-jodhpur-notification-2026-apply-for-various-project-nurse-iii-posts/45204",
       "last_verified": "2026-11-12T04:01:24.568255",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "AIIMS Jodhpur Notification 2026 - Apply for Various Project Nurse III Posts",
       "valid_through": null
     },
@@ -6260,7 +6260,7 @@
       "original_source_url": "https://allgovernmentjobs.in/nimhans-notification-2026-walk-in-interview-for-various-project-research-scientist-ii-posts/45199",
       "last_verified": "2026-11-12T04:01:24.568351",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "NIMHANS Notification 2026 - Walk-in-Interview for Various Project Research Scientist II Posts",
       "valid_through": null
     },
@@ -6307,7 +6307,7 @@
       "original_source_url": "https://allgovernmentjobs.in/jipmer-notification-2026-walk-in-interview-for-various-project-technician-iii-nurse-posts/45202",
       "last_verified": "2026-11-12T04:01:24.568323",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "JIPMER Notification 2026 - Walk-in-Interview for Various Project Technician III/ Nurse Posts",
       "valid_through": null
     },
@@ -6352,7 +6352,7 @@
       "original_source_url": "https://allgovernmentjobs.in/nit-warangal-notification-2026-apply-for-junior-research-fellow-posts/45196",
       "last_verified": "2026-11-12T04:01:24.568436",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "NIT Warangal Notification 2026 - Apply for Junior Research Fellow Posts",
       "valid_through": null
     },
@@ -6397,7 +6397,7 @@
       "original_source_url": "https://allgovernmentjobs.in/j-k-bank-notification-2026-apply-online-for-323-probationary-officer-posts/45197",
       "last_verified": "2026-11-12T04:01:24.568410",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "J&K Bank Notification 2026 - Apply Online for 323 Probationary Officer Posts",
       "valid_through": null
     },
@@ -6442,7 +6442,7 @@
       "original_source_url": "https://allgovernmentjobs.in/aniims-recruitment-2026-apply-online-for-medical-officer-posts/45201",
       "last_verified": "2026-11-12T04:01:24.573214",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "ANIIMS Recruitment 2026 - Apply Online for Medical Officer Posts",
       "valid_through": null
     },
@@ -6487,7 +6487,7 @@
       "original_source_url": "https://allgovernmentjobs.in/aiims-patna-recruitment-2026-apply-online-for-various-project-technical-support-iii-posts/45200",
       "last_verified": "2026-11-12T04:01:24.573249",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "AIIMS Patna Recruitment 2026 - Apply Online for Various Project Technical Support III Posts",
       "valid_through": null
     },
@@ -6532,7 +6532,7 @@
       "original_source_url": "https://allgovernmentjobs.in/csir-ncl-notification-2026-apply-online-for-various-junior-research-fellowship-posts/45195",
       "last_verified": "2026-11-12T04:01:24.568462",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "CSIR NCL Notification 2026 - Apply Online for Various Junior Research Fellowship Posts",
       "valid_through": null
     },
@@ -8798,54 +8798,6 @@
       "verification_status": "secondary_source_only",
       "job_title": "ANGRAU Notification 2026 - Walk-in-Interview for 02 Teaching Associate Posts",
       "valid_through": null
-    },
-    {
-      "id": "fe4cabca5547f3998e2ef993b4533299",
-      "title": "MRVC Notification 2026 - Apply for 03 Additional General Manager/ Joint General Manager/ Deputy General Manager Posts",
-      "url": "https://allgovernmentjobs.in/mrvc-notification-2026-apply-for-03-additional-general-manager-joint-general-manager-deputy-general-manager-posts/45398",
-      "source": "allgovernmentjobs.in",
-      "description": "The Mumbai Railway Vikas Corporation (MRVC) has officially released the notification to fill the vacancies for 03 Additional General Manager/ Joint General Manager/ Deputy General Manager posts. Interested and eligible candidates can use this opportunity to apply for this post before the last date of application. Candidates who have completed their B.E/ B.Tech, M.E/ M.Tech in Civil Engineering can apply for the MRVC Notification 2026. Interested applicants can apply in offline mode. Here we h...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "12-12-2026",
-        "found_date": "13-11-2026"
-      },
-      "category": "General",
-      "skills": [
-        "Hindi"
-      ],
-      "scraped_at": "2026-11-20T04:18:54.506502",
-      "links": [],
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/mrvc-notification-2026-apply-for-03-additional-general-manager-joint-general-manager-deputy-general-manager-posts/45398",
-      "last_verified": "2026-11-20T04:18:54.506502",
-      "status": "active",
-      "verification_status": "secondary_source_only",
-      "job_title": "MRVC Notification 2026 - Apply for 03 Additional General Manager/ Joint General Manager/ Deputy General Manager Posts",
-      "valid_through": "12-12-2026"
     },
     {
       "id": "5d8f925b076dd7e5158e594018b75d25",
@@ -12893,58 +12845,6 @@
       ]
     },
     {
-      "id": "17afd5a513c25ee79e63c4fc014a9806",
-      "title": "NCBS Recruitment 2026 - Apply Online for Draftsman Posts",
-      "url": "https://allgovernmentjobs.in/ncbs-recruitment-2026-apply-online-for-draftsman-posts/45822",
-      "source": "allgovernmentjobs.in",
-      "description": "The National Centre for Biological Sciences (NCBS) has officially released the notification to fill the vacancies for 01 Draftsman post. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their Diploma or B.E./B. Tech in Mechanical, Electrical, or Civil Engineering can apply for the NCBS Recruitment 2026. Interested applicants can apply online. Here we have mentioned the education details, ag...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "12-12-2026",
-        "found_date": "07-12-2026"
-      },
-      "category": "General",
-      "skills": [],
-      "scraped_at": "2026-12-08T08:29:43.381025",
-      "links": [],
-      "job_title": "NCBS Recruitment 2026 - Apply Online for Draftsman Posts",
-      "valid_through": "12-12-2026",
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/ncbs-recruitment-2026-apply-online-for-draftsman-posts/45822",
-      "last_verified": "2026-12-09T07:51:10.503076",
-      "status": "active",
-      "verification_status": "secondary_source_only",
-      "source_refs": [
-        {
-          "source": "allgovernmentjobs.in",
-          "url": "https://allgovernmentjobs.in/ncbs-recruitment-2026-apply-online-for-draftsman-posts/45822"
-        }
-      ]
-    },
-    {
       "id": "651d9f35709b6d641572c7808c1b7705",
       "title": "CSMCARI Notification 2026 - Walk-in interview for 02 Junior Research Fellow Posts",
       "url": "https://allgovernmentjobs.in/csmcari-notification-2026-walk-in-interview-for-02-junior-research-fellow-posts/45820",
@@ -14192,9 +14092,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912",
-      "last_verified": "2026-12-12T12:26:21.578994",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912"
+        }
+      ]
     },
     {
       "id": "ae801cdf1fc8b5c0ab5acbf0db44b120",
@@ -14237,9 +14143,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/nims-notification-2026-walk-in-interview-for-various-senior-resident-posts/45910",
-      "last_verified": "2026-12-12T12:26:21.579031",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/nims-notification-2026-walk-in-interview-for-various-senior-resident-posts/45910"
+        }
+      ]
     },
     {
       "id": "fa61f9b92516cfaa2ab71dc1c3bcd36a",
@@ -14283,9 +14195,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907",
-      "last_verified": "2026-12-12T12:26:21.579111",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907"
+        }
+      ]
     },
     {
       "id": "aad382b563501bdf0b0106e6bcb45917",
@@ -14329,9 +14247,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/rnsb-notification-2026-apply-online-for-office-assistant-posts/45909",
-      "last_verified": "2026-12-12T12:26:21.579058",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/rnsb-notification-2026-apply-online-for-office-assistant-posts/45909"
+        }
+      ]
     },
     {
       "id": "bd1aea1251eaff9abf56a067f3c541e5",
@@ -14374,9 +14298,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/jpch-delhi-notification-2026-walk-in-interview-for-07-senior-resident-posts/45908",
-      "last_verified": "2026-12-12T12:26:21.579084",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/jpch-delhi-notification-2026-walk-in-interview-for-07-senior-resident-posts/45908"
+        }
+      ]
     },
     {
       "id": "56ea30afbc086fe3f54701944b72d648",
@@ -14420,9 +14350,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/gauhati-university-notification-2026-apply-for-various-research-associate-posts/45905",
-      "last_verified": "2026-12-12T12:26:21.579154",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/gauhati-university-notification-2026-apply-for-various-research-associate-posts/45905"
+        }
+      ]
     },
     {
       "id": "a5a62082adffe98721adce552f21d134",
@@ -14465,9 +14401,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/actrec-recruitment-2026-walk-in-interview-for-various-medical-officer-posts/45911",
-      "last_verified": "2026-12-12T12:26:21.583203",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/actrec-recruitment-2026-walk-in-interview-for-various-medical-officer-posts/45911"
+        }
+      ]
     },
     {
       "id": "0e934dba5e569c8277a11bc6b632940c",
@@ -14510,9 +14452,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/angrau-notification-2026-walk-in-interview-for-various-teaching-associate-posts/45904",
-      "last_verified": "2026-12-12T12:26:21.579182",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/angrau-notification-2026-walk-in-interview-for-various-teaching-associate-posts/45904"
+        }
+      ]
     },
     {
       "id": "568c0fe559fabd724a44bb192588accd",
@@ -14556,9 +14504,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/iiitdm-jabalpur-jobs-2026-apply-online-for-project-assistant-posts/45913",
-      "last_verified": "2026-12-12T12:26:21.587392",
+      "last_verified": "2026-12-13T10:11:45.343811",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/iiitdm-jabalpur-jobs-2026-apply-online-for-project-assistant-posts/45913"
+        }
+      ]
     },
     {
       "id": "054769b23cd444dee7bc5e9a8d285520",
@@ -14605,6 +14559,58 @@
       "last_verified": "2026-12-09T07:51:15.648695",
       "status": "expired",
       "verification_status": "expired"
+    },
+    {
+      "id": "17afd5a513c25ee79e63c4fc014a9806",
+      "title": "NCBS Recruitment 2026 - Apply Online for Draftsman Posts",
+      "url": "https://allgovernmentjobs.in/ncbs-recruitment-2026-apply-online-for-draftsman-posts/45822",
+      "source": "allgovernmentjobs.in",
+      "description": "The National Centre for Biological Sciences (NCBS) has officially released the notification to fill the vacancies for 01 Draftsman post. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their Diploma or B.E./B. Tech in Mechanical, Electrical, or Civil Engineering can apply for the NCBS Recruitment 2026. Interested applicants can apply online. Here we have mentioned the education details, ag...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "12-12-2026",
+        "found_date": "07-12-2026"
+      },
+      "category": "General",
+      "skills": [],
+      "scraped_at": "2026-12-08T08:29:43.381025",
+      "links": [],
+      "job_title": "NCBS Recruitment 2026 - Apply Online for Draftsman Posts",
+      "valid_through": "12-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/ncbs-recruitment-2026-apply-online-for-draftsman-posts/45822",
+      "last_verified": "2026-12-09T07:51:10.503076",
+      "status": "expired",
+      "verification_status": "expired",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/ncbs-recruitment-2026-apply-online-for-draftsman-posts/45822"
+        }
+      ]
     },
     {
       "id": "6da110822f7cb179bfb4c9d496ef8ab9",
@@ -16474,6 +16480,54 @@
       "verification_status": "expired",
       "job_title": "IIT Guwahati Recruitment 2026 - Apply Online for Various Junior Research Fellow Posts",
       "valid_through": "23-11-2026"
+    },
+    {
+      "id": "fe4cabca5547f3998e2ef993b4533299",
+      "title": "MRVC Notification 2026 - Apply for 03 Additional General Manager/ Joint General Manager/ Deputy General Manager Posts",
+      "url": "https://allgovernmentjobs.in/mrvc-notification-2026-apply-for-03-additional-general-manager-joint-general-manager-deputy-general-manager-posts/45398",
+      "source": "allgovernmentjobs.in",
+      "description": "The Mumbai Railway Vikas Corporation (MRVC) has officially released the notification to fill the vacancies for 03 Additional General Manager/ Joint General Manager/ Deputy General Manager posts. Interested and eligible candidates can use this opportunity to apply for this post before the last date of application. Candidates who have completed their B.E/ B.Tech, M.E/ M.Tech in Civil Engineering can apply for the MRVC Notification 2026. Interested applicants can apply in offline mode. Here we h...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "12-12-2026",
+        "found_date": "13-11-2026"
+      },
+      "category": "General",
+      "skills": [
+        "Hindi"
+      ],
+      "scraped_at": "2026-11-20T04:18:54.506502",
+      "links": [],
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/mrvc-notification-2026-apply-for-03-additional-general-manager-joint-general-manager-deputy-general-manager-posts/45398",
+      "last_verified": "2026-11-20T04:18:54.506502",
+      "status": "expired",
+      "verification_status": "expired",
+      "job_title": "MRVC Notification 2026 - Apply for 03 Additional General Manager/ Joint General Manager/ Deputy General Manager Posts",
+      "valid_through": "12-12-2026"
     },
     {
       "id": "68fea569ac63dcb8e11c26a8957038b8",
