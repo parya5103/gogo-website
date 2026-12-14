@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:52:21.670711+00:00",
+  "generatedAt": "2026-12-14T19:25:32.057030+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -363,8 +363,8 @@
       "id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
       "context": 1050000,
-      "input": 5.5,
-      "output": 33.0
+      "input": 5.0,
+      "output": 30.0
     },
     {
       "id": "openai/gpt-5.6-sol:batch",
@@ -428,6 +428,13 @@
       "context": 1050000,
       "input": 1.25,
       "output": 7.5
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "context": 1048576,
+      "input": 0.15,
+      "output": 0.6
     },
     {
       "id": "meta/muse-ember-1.1:free",
@@ -496,7 +503,7 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "context": 1048576,
-      "input": 0.253,
+      "input": 0.21,
       "output": 8.1
     },
     {
@@ -517,8 +524,8 @@
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "context": 1048576,
-      "input": 0.06,
-      "output": 0.24
+      "input": 0.075,
+      "output": 0.3
     },
     {
       "id": "google/gemini-4-neon",
@@ -608,7 +615,7 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "context": 1048576,
-      "input": 0.253,
+      "input": 0.21,
       "output": 8.1
     },
     {
@@ -629,8 +636,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.15,
-      "output": 0.6
+      "input": 0.026,
+      "output": 0.26
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -650,7 +657,7 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "context": 1048576,
-      "input": 0.3,
+      "input": 0.25,
       "output": 1.0
     },
     {
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 0.7,
       "output": 2.1
-    },
-    {
-      "id": "inclusionai/ling-3.1-flash",
-      "name": "inclusionAI: Ling 3.1 Flash",
-      "context": 1048576,
-      "input": 0.3,
-      "output": 0.9
     }
   ]
 }
