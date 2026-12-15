@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:25:32.057030+00:00",
+  "generatedAt": "2026-12-15T23:14:53.529109+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -437,6 +437,13 @@
       "output": 0.6
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context": 1048576,
+      "input": 0.05,
+      "output": 0.2
+    },
+    {
       "id": "meta/muse-ember-1.1:free",
       "name": "Meta: Muse Ember 1.1 (free)",
       "context": 1048576,
@@ -636,8 +643,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.026,
-      "output": 0.26
+      "input": 0.036,
+      "output": 0.5
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -657,7 +664,7 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "context": 1048576,
-      "input": 0.25,
+      "input": 0.3,
       "output": 1.0
     },
     {
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 4.0,
       "output": 20.0
-    },
-    {
-      "id": "mistralai/mistral-large-4-0",
-      "name": "Mistral: Mistral Large 4",
-      "context": 1048576,
-      "input": 0.7,
-      "output": 2.1
     }
   ]
 }
