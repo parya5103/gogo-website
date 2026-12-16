@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:14:53.529109+00:00",
+  "generatedAt": "2026-12-16T14:28:45.364774+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -430,6 +430,13 @@
       "output": 7.5
     },
     {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "context": 1048576,
+      "input": 0.0,
+      "output": 0.0
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
@@ -444,11 +451,11 @@
       "output": 0.2
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
       "context": 1048576,
-      "input": 0.0,
-      "output": 0.0
+      "input": 0.07,
+      "output": 0.35
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -587,8 +594,8 @@
       "id": "thinkingmachines/inkling-2-small",
       "name": "Thinking Machines: Inkling 2 Small",
       "context": 1048576,
-      "input": 0.3,
-      "output": 1.0
+      "input": 0.15,
+      "output": 0.5
     },
     {
       "id": "meta/muse-ember",
@@ -636,15 +643,15 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "context": 1048576,
-      "input": 0.075,
-      "output": 0.3
+      "input": 0.15,
+      "output": 0.6
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.036,
-      "output": 0.5
+      "input": 0.045,
+      "output": 0.25
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -694,13 +701,6 @@
       "context": 1048576,
       "input": 2.0,
       "output": 10.0
-    },
-    {
-      "id": "meta/muse-wonder",
-      "name": "Meta: Muse Wonder",
-      "context": 1048576,
-      "input": 4.0,
-      "output": 20.0
     }
   ]
 }
