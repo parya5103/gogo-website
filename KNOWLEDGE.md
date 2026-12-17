@@ -7,6 +7,7 @@ secrets here by design. Last updated: 2026-12-17 (28-day GSC baseline, Sarkari d
 ## Current SEO and data snapshot — 2026-12-17
 
 - Direct Search Console window 2026-11-17 to 2026-12-14: 1,748 impressions, 13 clicks, 0.74% CTR. Brand queries dominate; Arrow Out is the strongest product page by CTR (2 clicks / 32 impressions), while PikaNews has 0 clicks from 72 impressions.
+- The latest 14 days in that window (1–14 Dec) had 1,281 impressions and 10 clicks (0.78% CTR), versus 378 impressions and 3 clicks (0.79% CTR) in 17–30 Nov. Visibility increased, but CTR was flat.
 - Sarkari Sarthi source and central copies now contain 436 unique records (327 active, 109 expired); 2 are official_verified with complete descriptions and official notification/application URLs. Do not treat all active records as verified vacancies.
 - Source PR #276 merged; source fetch-and-deploy run 50077082687 and GoGo central sync run 50078499774 succeeded. The CSIR-IGIB page is indexable with JobPosting JSON-LD and in the sitemap; Google URL Inspection still says the new URL is unknown to Google pending recrawl.
 - Full current SEO evidence, exact page/query data, open indexing items and next priorities are maintained in lowercase `knowledge.md` and `docs/SEO_GROWTH_PLAN_DEC_2026.md`.
