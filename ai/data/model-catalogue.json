@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:28:45.364774+00:00",
+  "generatedAt": "2026-12-17T09:56:22.384036+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -440,15 +440,15 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
-      "input": 0.15,
-      "output": 0.6
+      "input": 0.034,
+      "output": 0.46
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context": 1048576,
       "input": 0.05,
-      "output": 0.2
+      "output": 0.15
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -461,8 +461,8 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "context": 1048576,
-      "input": 0.024,
-      "output": 0.144
+      "input": 0.02,
+      "output": 0.15
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
@@ -517,7 +517,7 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "context": 1048576,
-      "input": 0.21,
+      "input": 0.207,
       "output": 8.1
     },
     {
@@ -629,7 +629,7 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "context": 1048576,
-      "input": 0.21,
+      "input": 0.207,
       "output": 8.1
     },
     {
@@ -671,8 +671,8 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "context": 1048576,
-      "input": 0.3,
-      "output": 1.0
+      "input": 0.125,
+      "output": 0.4
     },
     {
       "id": "meta/muse-spark-open",
