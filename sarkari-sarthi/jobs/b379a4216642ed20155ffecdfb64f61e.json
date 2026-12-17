@@ -1,45 +1,87 @@
 {
   "id": "b379a4216642ed20155ffecdfb64f61e",
-  "title": "CSIR IGIB Notification 2026 - Apply Online for 08 Medical Lab Technician and RAC Posts",
-  "url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683",
-  "source": "allgovernmentjobs.in",
-  "description": "CSIR-Institute of Genomics & Integrative Biology (CSIR-IGIB) has released the official notification for the recruitment of 08 Medical Lab Technician and RAC Jobs. Candidates who have passed 10th or ITI can grab this chance and apply for the CSIR IGIB Notification 2026 . Here we have included the age limit, selection process, salary structure, education details, application fee, and how to apply for these posts. Interested and eligible candidates can apply online by the last date of applicatio...",
-  "pdf_link": null,
+  "title": "CSIR-IGIB Technician Recruitment 2026 – 8 RAC & MLT Posts",
+  "url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2",
+  "source": "recruitment.igib.res.in",
+  "description": "CSIR-IGIB invites online applications for 08 Technician (1) [Gr. II (1)] posts under Advertisement No. 05/2026: 01 Refrigeration and Air Conditioning (RAC) post and 07 Medical Lab Technician (MLT) posts. For either trade, candidates need SSC/10th with Science and at least 55% marks plus the relevant ITI or National/State Trade Certificate; alternatively, the notice accepts a two-year full-time apprenticeship in the relevant trade or three years of relevant work experience in a Government ministry, department, organisation, PSU or autonomous body. Pay Level 2 is ₹19,900–₹63,200. The upper age limit is 28 years and the minimum age is 18, calculated on 20 December 2026, with CSIR/GoI relaxations. The application fee is ₹500; SC, ST, PwBD, women and Ex-Servicemen candidates are exempt. Selection includes application screening, a trade test and a competitive written examination (OMR/CBT, 150 questions, 2 hours 30 minutes). Applications are open from 29 November 2026 at 10:00 AM to 20 December 2026 at 5:00 PM. The posts carry All India Service Liability, so selected candidates may be posted anywhere in India.",
+  "pdf_link": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
   "important_dates": {
-    "found_date": "29-11-2026"
+    "found_date": "29-11-2026",
+    "application_start_date": "29-11-2026",
+    "application_start_time": "10:00 AM IST",
+    "last_date": "20-12-2026",
+    "application_end_time": "5:00 PM IST"
   },
-  "category": "Medical",
-  "skills": [],
-  "scraped_at": "2026-11-30T11:53:01.221060",
-  "links": [],
-  "job_title": "CSIR IGIB Notification 2026 - Apply Online for 08 Medical Lab Technician and RAC Posts",
-  "valid_through": null,
-  "organization": null,
-  "department": null,
-  "recruitment_board": null,
-  "location": null,
+  "category": "Technical",
+  "skills": [
+    "Refrigeration and Air Conditioning",
+    "Medical Laboratory Technician"
+  ],
+  "scraped_at": "2026-11-30T11:19:36.770883",
+  "links": [
+    "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2",
+    "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2/download",
+    "https://www.igib.res.in/PermanentPositions",
+    "https://recruitment.igib.res.in/",
+    "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf"
+  ],
+  "job_title": "CSIR-IGIB Technician (1) [Gr. II (1)] – 8 Posts (RAC & MLT)",
+  "valid_through": "20-12-2026",
+  "organization": "CSIR–Institute of Genomics & Integrative Biology (CSIR-IGIB)",
+  "department": "Council of Scientific & Industrial Research, Ministry of Science & Technology, Government of India",
+  "recruitment_board": "CSIR-IGIB",
+  "location": {
+    "addressCountry": "IN"
+  },
   "state": null,
   "district": null,
-  "vacancies": null,
-  "advertisement_no": null,
-  "qualification": null,
-  "minimum_qualification": null,
-  "age_limit": null,
-  "age_min": null,
-  "age_max": null,
-  "age_relaxation": null,
-  "salary": null,
-  "pay_scale": null,
-  "application_fee": null,
-  "selection_process": null,
-  "employment_type": null,
-  "official_notification_url": null,
-  "official_application_url": null,
-  "official_website": null,
-  "description_summary": null,
-  "published_date": null,
-  "original_source_url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683",
-  "last_verified": "2026-11-30T11:53:01.221060",
+  "vacancies": 8,
+  "advertisement_no": "05/2026",
+  "qualification": "SSC/10th with Science and at least 55% marks, plus a relevant ITI or National/State Trade Certificate in RAC or Medical Lab Technician; OR a two-year full-time apprenticeship in the relevant trade from a recognized institution; OR three years of relevant work experience in a Government ministry, department, organisation, PSU or autonomous body.",
+  "minimum_qualification": "10th/SSC with Science and 55% marks plus the relevant trade certificate, or a two-year relevant apprenticeship, or three years of relevant Government/PSU/autonomous-body experience.",
+  "age_limit": "18–28 years as on 20-12-2026; relaxations as per CSIR/GoI rules.",
+  "age_min": "18",
+  "age_max": "28",
+  "age_relaxation": "SC: 5 years; OBC (Non-Creamy Layer): 3 years; PwBD: 10 years; Ex-Servicemen: 3 years after deduction of military service; other relaxations as per CSIR/GoI rules.",
+  "salary": "Pay Level 2: ₹19,900–₹63,200.",
+  "pay_scale": "Pay Matrix Level 2: ₹19,900–₹63,200.",
+  "application_fee": "₹500 (non-refundable); exempt for SC/ST/PwBD/Women/Ex-Servicemen. Payment through SBI Collect.",
+  "selection_process": "Application screening, relevant trade test, followed by competitive written examination (OMR/CBT; 150 questions; 2 hours 30 minutes).",
+  "employment_type": "FULL_TIME",
+  "official_notification_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
+  "official_application_url": "https://recruitment.igib.res.in/",
+  "official_website": "https://www.igib.res.in/PermanentPositions",
+  "description_summary": "CSIR-IGIB has 8 Technician (1) vacancies: 1 RAC and 7 Medical Lab Technician posts.",
+  "published_date": "29-11-2026",
+  "original_source_url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2",
+  "last_verified": "2026-11-30",
   "status": "active",
-  "verification_status": "secondary_source_only"
+  "verification_status": "official_verified",
+  "description_complete": true,
+  "source_refs": [
+    {
+      "source": "allgovernmentjobs.in",
+      "url": "https://allgovernmentjobs.in/csir-igib-notification-2026-apply-online-for-08-medical-lab-technician-and-rac-posts/45683"
+    },
+    {
+      "source": "recruitment.igib.res.in",
+      "url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2"
+    },
+    {
+      "source": "recruitment.igib.res.in",
+      "url": "https://recruitment.igib.res.in/announcements/6b0b3488cd2c02400f0fcce2/download"
+    },
+    {
+      "source": "igib.res.in",
+      "url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf"
+    },
+    {
+      "source": "igib.res.in",
+      "url": "https://www.igib.res.in/PermanentPositions"
+    },
+    {
+      "source": "recruitment.igib.res.in",
+      "url": "https://recruitment.igib.res.in/"
+    }
+  ]
 }
