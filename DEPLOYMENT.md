@@ -34,7 +34,7 @@ hours. GitHub then redirects www -> apex domain automatically.
 - Site pages (homepage, legal pages, redirects): every push to `main`
   redeploys automatically (1-3 minutes).
 - Product apps (`/arrowout/`, `/crystalquest/`, `/sarkari-sarthi/`):
-  published by the "Sync product apps" workflow (daily 06:15 IST, or run
+  published by the "Sync product apps" workflow (daily 10:30 IST, or run
   it manually from the Actions tab). See README.md for how updates
   propagate from each product repository.
 
