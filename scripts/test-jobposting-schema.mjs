@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { injectJobPosting, iso } from "../sarkari-sarthi/assets/js/sarkari-schema-injector.js";
-import { isIndexableJob } from "./job-indexing-policy.mjs";
+import { buildJobRecordMap, isIndexableJob } from "./job-indexing-policy.mjs";
 
 assert.equal(iso("02-11-2026"), "2026-11-02T00:00:00.000Z", "DD-MM-YYYY must be interpreted as day-month-year");
 assert.equal(iso("2026-11-02"), "2026-11-02T00:00:00.000Z", "ISO date must remain unchanged");
@@ -90,9 +90,50 @@ assert.equal(isIndexableJob({ ...completeIndexableJob, published_date: null }), 
 assert.equal(isIndexableJob({ ...completeIndexableJob, location: null }), false, "JobPosting pages require a real locality");
 assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: null }), false, "JobPosting pages require a supported employment type");
 assert.equal(isIndexableJob({ ...completeIndexableJob, valid_through: null }), false, "JobPosting pages require a verified future expiry date");
-assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: "OTHER" }), true, "OTHER is a valid schema enum when the official notice does not classify employment type");
+
+const duplicateId = "duplicate-official-job";
+const officialDuplicate = { ...completeIndexableJob, id: duplicateId };
+const secondaryDuplicate = {
+  ...officialDuplicate,
+  verification_status: "secondary_source_only",
+  official_notification_url: null,
+  official_application_url: null
+};
+const policyTestNow = new Date("2026-12-17T12:00:00Z");
+assert.equal(
+  buildJobRecordMap([officialDuplicate, secondaryDuplicate], policyTestNow).get(duplicateId),
+  officialDuplicate,
+  "a later secondary-source duplicate must not overwrite an earlier indexable official record"
+);
+assert.equal(
+  buildJobRecordMap([secondaryDuplicate, officialDuplicate], policyTestNow).get(duplicateId),
+  officialDuplicate,
+  "an indexable official record must win regardless of duplicate ordering"
+);
 
 const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
+const currentManifest = JSON.parse(await readFile(new URL("../sarkari-sarthi/jobs/job_manifest.json", import.meta.url), "utf8"));
+const groupedManifestJobs = new Map();
+for (const job of currentManifest.jobs || []) {
+  const id = String(job?.id || "");
+  if (!id) continue;
+  if (!groupedManifestJobs.has(id)) groupedManifestJobs.set(id, []);
+  groupedManifestJobs.get(id).push(job);
+}
+const liveIndexableDuplicate = [...groupedManifestJobs.entries()].find(
+  ([, records]) => records.length > 1 && records.some(record => isIndexableJob(record))
+);
+if (liveIndexableDuplicate) {
+  const [duplicateJobId, records] = liveIndexableDuplicate;
+  const selected = buildJobRecordMap(records).get(duplicateJobId);
+  assert.equal(isIndexableJob(selected), true, "the central record map must retain an indexable duplicate candidate");
+  const selectedPage = await readFile(new URL("../sarkari-sarthi/job/" + duplicateJobId + "/index.html", import.meta.url), "utf8");
+  assert.match(selectedPage, /<meta name="robots" content="index,follow,max-image-preview:large">/, "a duplicate ID with an eligible official record must produce an indexable central detail page");
+  assert.match(selectedPage, /"@type": "JobPosting"/, "the official detail page must retain its JobPosting structured data");
+  assert.match(sitemap, new RegExp("sarkari-sarthi/job/" + duplicateJobId + "/"), "an eligible duplicate ID must remain in the central sitemap");
+}
+assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: "OTHER" }), true, "OTHER is a valid schema enum when the official notice does not classify employment type");
+
 const incompleteId = "en_e720d528a5699f9ac7d3cf27f799ce9c";
 const incompletePage = await readFile(new URL("../sarkari-sarthi/job/" + incompleteId + "/index.html", import.meta.url), "utf8");
 assert.match(incompletePage, /<meta name="robots" content="noindex,follow">/, "thin, unverified Employment News excerpts must remain directly accessible but noindex");

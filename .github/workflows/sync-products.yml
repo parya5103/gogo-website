@@ -12,6 +12,8 @@ on:
     paths:
       - '.github/workflows/sync-products.yml'
       - 'frontend/src/App.jsx'  # refresh product copies when homepage product links change
+      - 'scripts/apply-seo-enhancements.mjs'
+      - 'scripts/job-indexing-policy.mjs'  # republish products when central SEO indexation rules change
 
 permissions:
   contents: write
