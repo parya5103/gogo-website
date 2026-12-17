@@ -185,6 +185,7 @@ check('browser games do not ship empty website ad placeholders', () => {
 
 check('GoGo AdSense is restricted to explicitly approved publisher pages', () => {
   const home = read('index.html');
+  assert(home.includes('<meta name="google-adsense-account" content="ca-pub-2895136878543415">'), 'GoGo homepage must expose the owner-verified AdSense site verification meta tag');
   const about = read('about/index.html');
   const adsScript = read('assets/js/ads.js');
   assert(/<body\b[^>]*data-ads-eligible="true"/i.test(home), 'GoGo homepage must be explicitly eligible');
