@@ -116,6 +116,7 @@ GoGo `sync-pikanews` run `47552082167` successfully copied the new guide, passed
 ### 28-day baseline
 Source: connected OpenSEO project direct Google Search Console access for `sc-domain:gogocompany.in`, web search type, 2026-11-17 through 2026-12-14. This is the finalized window available at the time of review; later dashboard totals may include additional days.
 - 37 returned page rows aggregate to 1,748 impressions, 13 clicks and 0.74% CTR.
+- Recent 14 days (1–14 Dec): 1,281 impressions / 10 clicks / 0.78% CTR, versus the prior 14 days (17–30 Nov): 378 impressions / 3 clicks / 0.79% CTR. Visibility increased materially, but CTR remained flat.
 - Homepage: 928 impressions / 6 clicks / 0.65% CTR / average position 7.5.
 - Arrow Out landing page: 32 / 2 / 6.25% / position 10.7. Arrow Out guide: 34 impressions / 0 clicks / position 9.0. The visible `arrow out game tips` query had 4 impressions / position 21.5.
 - Sarkari Sarthi home: 46 impressions / 1 click / position 19.3. The MP dynamic jobs page had 56 impressions / 0 clicks / position 29.3 and is now correctly noindex while no matching live MP vacancy exists.
