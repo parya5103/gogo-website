@@ -45,10 +45,10 @@ How updates propagate:
 
 - Arrow Out / Crystal Quest: push to the product repo's `main` branch ->
   next sync run publishes it to `/arrowout/` or `/crystalquest/`.
-- Sarkari Sarthi: its own daily workflow (05:00 IST) scrapes jobs, commits
-  `jobs/` to its `main` and republishes its `gh-pages` branch -> our sync
-  (06:15 IST daily) copies that published site into `/sarkari-sarthi/`,
-  so job data stays current.
+- Sarkari Sarthi: its daily fetch/deploy workflow starts at 05:00 IST, but the latest published
+  `gh-pages` commit observed during the 2026-12-17 audit landed at 08:57 IST.
+  GoGo now syncs at 10:30 IST, leaving time for the source deployment to finish
+  before copying it into `/sarkari-sarthi/`.
 - PikaNews: its own collector workflow (every 30 minutes, :00/:30 UTC)
   fetches RSS feeds, commits fresh `news_json/` data, stats, the sitemap,
   the Google News sitemap (`news-sitemap.xml`), the RSS feed and the
