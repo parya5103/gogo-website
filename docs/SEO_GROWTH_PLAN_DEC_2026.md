@@ -109,3 +109,31 @@ GoGo `sync-pikanews` run `47552082167` successfully copied the new guide, passed
 - The GoGo Sync product apps run `47557650584` copied the upstream page, passed the new CTA verification guard, and committed central sync `b3cba7b`. GitHub Pages deployment `47557710975` succeeded.
 - A subsequent PikaNews sync `47557723034` succeeded and final Pages deployment `47557781167` succeeded on `dc9a3da`.
 - This fixes a user-journey defect and preserves a correct internal path; it is not evidence of increased rankings or organic traffic.
+
+
+## Latest direct Search Console and deployment update — 17 December 2026
+
+### 28-day baseline
+Source: connected OpenSEO project direct Google Search Console access for `sc-domain:gogocompany.in`, web search type, 2026-11-17 through 2026-12-14. This is the finalized window available at the time of review; later dashboard totals may include additional days.
+- 37 returned page rows aggregate to 1,748 impressions, 13 clicks and 0.74% CTR.
+- Homepage: 928 impressions / 6 clicks / 0.65% CTR / average position 7.5.
+- Arrow Out landing page: 32 / 2 / 6.25% / position 10.7. Arrow Out guide: 34 impressions / 0 clicks / position 9.0. The visible `arrow out game tips` query had 4 impressions / position 21.5.
+- Sarkari Sarthi home: 46 impressions / 1 click / position 19.3. The MP dynamic jobs page had 56 impressions / 0 clicks / position 29.3 and is now correctly noindex while no matching live MP vacancy exists.
+- Crystal Quest landing, guide and strategy pages: 31 combined impressions / 0 clicks. PikaNews: 72 / 0. AI hub: 12 / 0.
+- Visible queries are predominantly brand terms (`gogo`, `gogo company`). Non-brand query signals remain small: `mp govt job` 5 impressions / position 23.4; `government jobs in mp` 2 / position 32; `arrow out game tips` 4 / position 21.5.
+- Do not interpret low-volume query rows as a complete accounting; Search Console can suppress anonymized queries. Page totals are the more complete traffic baseline.
+
+### Technical and data fixes completed
+- GoGo PR #223 fixed duplicate-ID selection in the central SEO pass, restored the CSIR-IGIB detail page and JobPosting JSON-LD, and added the verified URL to the central Sarkari sitemap. Central sync run `50075557803` completed successfully.
+- Sarkari Sarthi PR #276 added `deduplicate_jobs_by_id()` and canonical job-file synchronization. It removed the stale secondary duplicate for CSIR-IGIB, preserved official source facts and attribution, and updated the old test that incorrectly expected the now-official recruitment to remain secondary-only.
+- Source deploy run `50077082687` succeeded and health check passed. GoGo central sync run `50078499774` succeeded; the central manifest now has 436 unique IDs (327 active, 109 expired), 2 official_verified records and 3 complete descriptions.
+- The CSIR-IGIB page is `index,follow`, retains JobPosting JSON-LD and is in the sitemap. Google URL Inspection still reports `URL is unknown to Google`; recrawl/indexing has not yet been confirmed. IndexNow submission is not proof of Google indexing.
+- PR #225 expanded sync-product path triggers to include central Sarkari manifest, sitemap and detail-page changes.
+
+### Traffic diagnosis and next actions
+- Key product pages are indexed; the main gap is non-brand relevance and authority, not missing titles, canonical tags or sitemaps. Do not churn metadata without a specific query/page opportunity.
+- Prioritize more genuinely official, complete Sarkari records and original guidance. The 327 active count includes 164 `needs_review` and 161 `secondary_source_only` records; only 2 active records are currently fully official and complete.
+- Arrow Out has the best product-page CTR and the clearest visible game query. Improve the existing guide around `arrow out game tips` with real board examples and internal links; do not create doorway pages.
+- Crystal Quest metadata already targets free online Match-3 intent; it has little non-brand visibility, so focus on original gameplay examples and relevant discovery rather than repeated title changes.
+- PikaNews has 0 clicks from 72 impressions. Aggregated RSS/Reddit excerpts alone are unlikely to build a strong search or AdSense value proposition; prioritize original explainers, named authorship, source attribution and substantive analysis.
+- OpenSEO project credits were 0. The work above used no-credit Search Console, URL inspection, existing crawl audit and free autocomplete suggestions; no paid keyword research or fresh paid audit was started.
