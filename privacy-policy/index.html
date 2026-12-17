@@ -76,7 +76,7 @@
           <li><strong>Strict ownership &amp; account deletion:</strong> Your cloud profile and game saves are accessible only to your authenticated account (and authorized GoGo administrators for account administration). You can permanently delete your GoGo Account and all associated Cloud Firestore data (<code>users/{uid}</code>, <code>marketingSubscribers/{uid}</code>, and <code>gameProfiles/{uid}/games/*</code>) at any time directly from the <a href="../account/">GoGo Account page</a> or the in-game account modal.</li>
           <li>We run no custom first-party analytics tracker of our own on this website.</li>
           <li>The Sarkari Sarthi portal loads public job-data files in your browser and does not use GoGo Accounts.</li>
-          <li>PikaNews is a fully static news site: it uses no GoGo Account, no tracking scripts of its own, and stores nothing in your browser beyond what your browser caches by default.</li>
+          <li>PikaNews does not require a GoGo Account. It stores theme, bookmarks, topic choices and notification onboarding/preferences in browser local storage. Browser push notifications are optional and require an explicit Enable action plus browser permission; only then does PikaNews register a scoped service worker and send a Firebase Cloud Messaging token, browser user-agent and notification preference to GoGo Central for delivery.</li>
         </ul>
 
         <h2>Optional Promotional Emails &amp; Marketing Subscribers</h2>
@@ -95,7 +95,7 @@
           <li><strong>Game progress:</strong> Arrow Out! and Crystal Quest store your progress, settings and saves in your own browser's local storage under gogocompany.in. For guest players, this data remains in your browser on your device. Signed-in players who use Cloud Save also store a synchronized copy of their game save in their private GoGo Account in Cloud Firestore.</li>
           <li><strong>Authentication session:</strong> When you sign in to a GoGo Account, Firebase Authentication stores your session token locally in your browser (IndexedDB / local storage) so you stay signed in across gogocompany.in, /arrowout/, and /crystalquest/.</li>
           <li><strong>Offline files:</strong> The games install a service worker that caches game and account-interface files on your device so the games work offline. You can remove all local data at any time by signing out and clearing site data in your browser.</li>
-          <li><strong>PikaNews:</strong> PikaNews ships no service worker and sets no cookies or local storage of its own; only your browser's normal cache applies.</li>
+          <li><strong>PikaNews:</strong> Theme, bookmarks, topic choices and notification onboarding/token data are stored in browser local storage. Its scoped push-notification service worker is registered only after you explicitly enable notifications and grant browser permission; it does not intercept normal page requests.</li>
         </ul>
 
         <h2>Cookies and similar technologies</h2>
@@ -107,7 +107,8 @@
 
         <h2>What touches our systems and service providers</h2>
         <ul>
-          <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> When you register or sign in to a GoGo Account, Google Firebase processes your authentication credentials and stores your account profile, marketing consent record, and game cloud saves on our behalf.</li>
+          <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> When you register or sign in to a GoGo Account, Google Firebase processes your authentication credentials and stores your account profile, marketing consent record, and game cloud saves on our behalf. For optional PikaNews notifications, Firebase Authentication (anonymous sign-in) and Firebase Cloud Messaging process the device push token only after you enable notifications.</li>
+          <li><strong>GoGo Central notifications API:</strong> When you opt in to PikaNews browser notifications, the service receives the PikaNews app identifier, FCM token, browser user-agent and notification preferences to register the device and deliver notifications. Turning notifications off requests that the device registration be removed.</li>
           <li><strong>Web server logs:</strong> Our static hosting provider (GitHub Pages) may log standard technical request data such as IP address, browser type and requested pages, for security and abuse prevention, governed by GitHub's privacy policy.</li>
           <li><strong>Emails you send us:</strong> If you email us, we keep your message and address only to reply to you or process your support/privacy request - including PikaNews correction, copyright or content-removal requests.</li>
         </ul>
