@@ -50,3 +50,24 @@ export function isIndexableJob(job, now = new Date()) {
   if (validThrough.getTime() !== deadline.getTime()) return false;
   return true;
 }
+
+
+/**
+ * Build the canonical job lookup used by central SEO processing.
+ * A duplicate ID must never let a secondary/incomplete row overwrite
+ * a complete, currently indexable official record. When both rows have
+ * the same indexability, retain the first row to match the source
+ * detail-page generator's deterministic first-record behavior.
+ */
+export function buildJobRecordMap(jobs, now = new Date()) {
+  const records = new Map();
+  for (const job of Array.isArray(jobs) ? jobs : []) {
+    if (!job || typeof job !== "object" || !job.id) continue;
+    const id = String(job.id);
+    const current = records.get(id);
+    if (!current || (!isIndexableJob(current, now) && isIndexableJob(job, now))) {
+      records.set(id, job);
+    }
+  }
+  return records;
+}
