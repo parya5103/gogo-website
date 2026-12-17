@@ -174,6 +174,6 @@ checklist.
 - Keep keyword use natural. Do not repeat exact-match phrases, inject generic SEO paragraphs into aggregated feeds, or create thin pages solely to target a query.
 - Keep page titles, descriptions, H1s, visible copy, canonical URLs, robots directives, structured data and sitemap membership aligned.
 - Use `npm run build:site` followed by the SEO/build validation commands in CI after homepage-source changes.
-- The December 2026 evidence-backed Search Console snapshot, GA4 measurement blocker and product growth priorities are recorded in [docs/SEO_GROWTH_PLAN_DEC_2026.md](docs/SEO_GROWTH_PLAN_DEC_2026.md).
+- The current 28-day Search Console baseline (2026-11-17 to 2026-12-14) is 1,748 impressions, 13 clicks and 0.74% CTR; visible query rows are dominated by brand terms. The evidence, GA4 measurement blocker and product growth priorities are recorded in [docs/SEO_GROWTH_PLAN_DEC_2026.md](docs/SEO_GROWTH_PLAN_DEC_2026.md) and the live repo status is in [knowledge.md](knowledge.md).
 - Off-page growth is editorial and relationship-led: earn relevant mentions through useful original guides, genuine partner/resource pages and product showcases. Do not buy links, use automated submissions, private blog networks or reciprocal-link schemes. See `docs/SEO_OFFPAGE_PLAN.md`.
 - Search Console impressions, clicks, indexing and Core Web Vitals are measured outcomes; code validation alone does not prove Google ranking or traffic growth.
