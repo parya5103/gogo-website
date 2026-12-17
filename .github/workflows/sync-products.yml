@@ -7,13 +7,16 @@ on:
   push:
     # Reviewed guide/content updates in source product repos are published by the
     # daily schedule; merging this workflow change triggers an immediate refresh.
-    # This refresh also republishes the Sarkari Sarthi mobile overflow fix from PR #254.
+    # This refresh also republishes verified Sarkari Sarthi data after the source deploy.
     branches: [main]
     paths:
       - '.github/workflows/sync-products.yml'
       - 'frontend/src/App.jsx'  # refresh product copies when homepage product links change
       - 'scripts/apply-seo-enhancements.mjs'
       - 'scripts/job-indexing-policy.mjs'  # republish products when central SEO indexation rules change
+      - 'sarkari-sarthi/jobs/job_manifest.json'
+      - 'sarkari-sarthi/sitemap.xml'
+      - 'sarkari-sarthi/job/**'
 
 permissions:
   contents: write
