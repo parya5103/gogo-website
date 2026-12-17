@@ -370,6 +370,7 @@ This section is historical only. Do not treat its “open”, “pending” or �
 ### Search Console evidence (direct GSC via OpenSEO, 2026-11-17 to 2026-12-14)
 - The OpenSEO project is connected to `sc-domain:gogocompany.in`; direct Search Console reads use no credits. SMEPost's free endpoint only exposes a shorter recent window, so use direct GSC for 28-day analysis.
 - Complete 28-day page aggregation: 1,748 impressions, 13 clicks, 0.74% CTR across 37 returned pages. GSC data ends 14 December because of reporting lag; a later dashboard view can show a few additional clicks.
+- Trend split: 17–30 November had 378 impressions / 3 clicks (0.79% CTR); 1–14 December had 1,281 impressions / 10 clicks (0.78% CTR). Visibility and clicks increased sharply in the latest 14 days, while CTR stayed flat; continue improving relevance and snippets rather than claiming a guaranteed uplift.
 - Homepage: 928 impressions, 6 clicks, 0.65% CTR, average position 7.5.
 - Arrow Out landing page: 32 impressions, 2 clicks, 6.25% CTR, average position 10.7. Arrow Out guide: 34 impressions, 0 clicks, average position 9.0. Visible query `arrow out game tips`: 4 impressions, average position 21.5.
 - Sarkari Sarthi home: 46 impressions, 1 click, average position 19.3. MP jobs hub: 56 impressions, 0 clicks, average position 29.3; its current dynamic page is noindex because no matching live MP vacancies are available. The separate official-portals resource page `/sarkari-sarthi/mp-government-jobs.html` remains indexable.
