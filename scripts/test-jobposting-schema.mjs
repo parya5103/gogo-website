@@ -111,6 +111,7 @@ assert.equal(
   "an indexable official record must win regardless of duplicate ordering"
 );
 
+const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
 const currentManifest = JSON.parse(await readFile(new URL("../sarkari-sarthi/jobs/job_manifest.json", import.meta.url), "utf8"));
 const groupedManifestJobs = new Map();
 for (const job of currentManifest.jobs || []) {
@@ -132,7 +133,6 @@ if (liveIndexableDuplicate) {
 }
 assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: "OTHER" }), true, "OTHER is a valid schema enum when the official notice does not classify employment type");
 
-const sitemap = await readFile(new URL("../sarkari-sarthi/sitemap.xml", import.meta.url), "utf8");
 const incompleteId = "en_e720d528a5699f9ac7d3cf27f799ce9c";
 const incompletePage = await readFile(new URL("../sarkari-sarthi/job/" + incompleteId + "/index.html", import.meta.url), "utf8");
 assert.match(incompletePage, /<meta name="robots" content="noindex,follow">/, "thin, unverified Employment News excerpts must remain directly accessible but noindex");
