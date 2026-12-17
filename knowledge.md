@@ -363,3 +363,32 @@ This section is historical only. Do not treat its “open”, “pending” or �
 - Post-merge PikaNews runs completed successfully: tests, collect-news, homepage SEO, analyze, Lighthouse, Trivy, Gitleaks and Scorecard. Source PR test suite: 194 passed, 1 existing pytest configuration warning.
 - GoGo checks on the workflow-triggering commit completed successfully for CI Tests, responsive regression, Lighthouse, CodeQL, Scorecard, Trivy and Gitleaks; the Pages build/deploy check associated with that specific commit was cancelled, so do not claim a confirmed public deployment from that check. Direct URL access via the web reader was unavailable. Repository sync is verified; public-page availability/Google recrawl still needs a separate check.
 - IndexNow accepted 10 changed URLs (HTTP 200). This is a notification acceptance, not proof of indexing or ranking changes.
+
+
+## 2026-12-17 SEO traffic diagnosis and verified-job indexing fix
+
+### Search Console evidence limits
+- The connected SMEPost/GSC SEO source currently exposes only `free_recent_three_days` data (12–14 December 2026), not a 28-day comparison. GSC Wizard's longer-range access is unavailable on the current connection. Do not describe this sample as monthly performance.
+- All-country/all-device homepage sample: 154 impressions, 1 click, 0.65% CTR, average position 6.57. India + mobile: 85 impressions, 1 click, 1.18% CTR, average position 6.47.
+- Page-level sample: PikaNews 19 impressions / 0 clicks / position 5.53; Arrow Out 10 / 0 / 10.9; Sarkari Sarthi root 2 / 0 / 8.5. AI hub, Free Online Games and Crystal Quest had no rows in this short sample. Treat missing rows as no returned data, not proof of deindexing.
+- Query visibility was predominantly navigational/brand terms such as `gogo` and `gogo company`; this sample did not show meaningful non-brand query traction.
+
+### Sarkari Sarthi data quality and duplicate-indexing bug
+- The central job manifest had 428 records: 319 marked active and 109 expired. Only 2 records were `official_verified`; only 3 had complete descriptions plus official notification and application URLs. The active count is not the number of SEO-ready vacancies.
+- A duplicate ID `b379a4216642ed20155ffecdfb64f61e` (CSIR-IGIB Technician) appeared twice: the first record was `official_verified` and complete; the later record was `secondary_source_only`.
+- The source detail-page generator kept the first record, but central SEO used a last-write-wins `Map`, so the later secondary row overrode the official row. Central incorrectly changed the page to `noindex` and removed it from the sitemap.
+- Fixed in GoGo website PR #223: `buildJobRecordMap()` now prefers a currently indexable record for duplicate IDs and keeps the first record on equal indexability; added regression tests; restored the official CSIR-IGIB detail page and JobPosting JSON-LD; restored its sitemap URL; central sync now runs when the SEO policy files change.
+- Central sync run `50075557803` completed successfully. Main branch now has the CSIR-IGIB page as `index,follow`, with JobPosting JSON-LD and the URL in the Sarkari sitemap. Google still needs to recrawl; do not claim a ranking or click increase yet.
+- Follow-up: deduplicate repeated IDs in the upstream Sarkari Sarthi manifest pipeline so the user-facing job list does not show duplicate cards. Continue to keep unverified or incomplete vacancies out of JobPosting indexation.
+
+### India keyword discovery (Google autocomplete; guest access, no volume metrics)
+- Sarkari Sarthi opportunities to validate against actual official vacancies: `10th pass sarkari naukri 2026 last date`, `sarkari naukri 2026 vacancy 10th pass`, `12th pass government jobs 2026 vacancy`, `12th pass government jobs 2026 last date`, and `bina exam ke sarkari naukri 2026`. Publish only when current verified records support the page.
+- Arrow Out intent: `tap away puzzle game online`, `arrow puzzle tap away game online free`, `arrow puzzle game online free without downloading`.
+- Crystal Quest intent: `match 3 puzzle game online free`, `match 3 puzzle games free online no download`.
+- Guest keyword suggestions provide autocomplete strings only when cached metrics are unavailable; do not invent search volumes or keyword difficulty.
+
+### Next SEO priorities
+1. Obtain a 28-day Search Console export (Queries and Pages) to identify actual high-impression/low-CTR URLs and non-brand query gaps.
+2. Fix upstream duplicate-ID handling and continue increasing the number of genuinely official, complete job detail pages; do not mass-index secondary-source excerpts.
+3. Improve the existing Arrow Out and Crystal Quest landing pages around the intent phrases above, with original gameplay explanations, screenshots, FAQs and internal links—not duplicate thin keyword pages.
+4. Build relevant external discovery and links for the games and useful career guides; technical SEO scores alone do not create search demand or authority.
