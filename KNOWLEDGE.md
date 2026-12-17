@@ -37,7 +37,7 @@ secrets here by design. Last updated: 2026-12-05 (GSC CTR review, SEO changes, P
 - Do NOT edit synced folders (arrowout/, crystalquest/, pikanews/,
   sarkari-sarthi/) by hand: the sync workflows overwrite them from
   the upstream repositories' main branches. Fix bugs upstream.
-- "Sync product apps" runs manually or on a 06:15 IST cron;
+- "Sync product apps" runs manually or on a 10:30 IST cron;
   "sync-pikanews" mirrors PikaNews. After merging an upstream fix,
   run the sync to propagate it here.
 - VERIFIED 2026-11-24: sync-products.yml currently checks out
