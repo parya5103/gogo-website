@@ -129,6 +129,7 @@ if (liveIndexableDuplicate) {
   assert.equal(isIndexableJob(selected), true, "the central record map must retain an indexable duplicate candidate");
   const selectedPage = await readFile(new URL("../sarkari-sarthi/job/" + duplicateJobId + "/index.html", import.meta.url), "utf8");
   assert.match(selectedPage, /<meta name="robots" content="index,follow,max-image-preview:large">/, "a duplicate ID with an eligible official record must produce an indexable central detail page");
+  assert.match(selectedPage, /"@type": "JobPosting"/, "the official detail page must retain its JobPosting structured data");
   assert.match(sitemap, new RegExp("sarkari-sarthi/job/" + duplicateJobId + "/"), "an eligible duplicate ID must remain in the central sitemap");
 }
 assert.equal(isIndexableJob({ ...completeIndexableJob, employment_type: "OTHER" }), true, "OTHER is a valid schema enum when the official notice does not classify employment type");
