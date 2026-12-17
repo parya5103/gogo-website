@@ -5,8 +5,8 @@ on:
     # Every 30 minutes at :10 and :40 UTC - 10 minutes after the
     # PikaNews news_collector runs (:00/:30 UTC), so the collector has
     # already pushed fresh news_json/ data before we publish it.
-    # A reviewed push to this workflow file is the supported immediate refresh
-    # after an upstream PikaNews collector run. The sync validates the new World,
+    # A reviewed workflow-file update also publishes reviewed upstream PikaNews privacy, feed and indexation fixes immediately.
+    # The sync validates the new World,
     # Science and guest-preference files; the schedule remains the fallback.
     - cron: '10,40 * * * *'
   workflow_dispatch:
