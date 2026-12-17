@@ -196,7 +196,12 @@ check('PikaNews AdSense is restricted to original editorial article pages', () =
   const adsScript = read('pikanews/js/ads.js');
   assert(adsScript.includes('getAttribute("data-ads-eligible") !== "true"'), 'PikaNews ad script must enforce the eligibility marker');
 
-  const aggregated = read('pikanews/news/50-years-later-one-of-the-greatest-film-franchises-of-all-ti-bf5a1c28/index.html');
+  const storyRoot = resolve(root, 'pikanews/news');
+  const storyDir = readdirSync(storyRoot, { withFileTypes: true }).find(entry =>
+    entry.isDirectory() && existsSync(join(storyRoot, entry.name, 'index.html'))
+  );
+  assert(storyDir, 'at least one generated PikaNews story page should exist');
+  const aggregated = read('pikanews/news/' + storyDir.name + '/index.html');
   assert(/<meta name="robots" content="noindex, follow">/i.test(aggregated), 'syndicated story must remain noindex');
   assert(/<body\b[^>]*data-ads-eligible="false"/i.test(aggregated), 'syndicated story must be ad-ineligible');
   assert(!aggregated.includes('adsbygoogle.js?client='), 'syndicated story must not load AdSense');
