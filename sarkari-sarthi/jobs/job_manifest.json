@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T14:35:28.393311",
+  "last_updated": "2026-12-18T02:38:15.750271",
   "total_jobs": 436,
-  "active_jobs": 327,
-  "expired_jobs": 109,
+  "active_jobs": 324,
+  "expired_jobs": 112,
   "jobs": [
     {
       "id": "csir_ra_02_2026",
@@ -7798,7 +7798,7 @@
       "original_source_url": "https://allgovernmentjobs.in/chennai-port-authority-notification-2026-apply-online-for-superintending-engineer-posts/45305",
       "last_verified": "2026-11-17T05:11:21.002674",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "Chennai Port Authority Notification 2026 - Apply Online for Superintending Engineer Posts",
       "valid_through": null
     },
@@ -7843,7 +7843,7 @@
       "original_source_url": "https://allgovernmentjobs.in/tmc-notification-2026-apply-online-for-various-clinical-research-coordinator-posts/45304",
       "last_verified": "2026-11-17T05:11:21.002698",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "TMC Notification 2026 - Apply Online for Various Clinical Research Coordinator Posts",
       "valid_through": null
     },
@@ -7888,7 +7888,7 @@
       "original_source_url": "https://allgovernmentjobs.in/iit-kanpur-recruitment-2026-apply-for-various-project-engineering-posts/45301",
       "last_verified": "2026-11-17T05:11:21.006712",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "IIT Kanpur Recruitment 2026 - Apply for Various Project Engineer Posts",
       "valid_through": null
     },
@@ -7933,7 +7933,7 @@
       "original_source_url": "https://allgovernmentjobs.in/dmho-yadadri-bhuvanagiri-notification-2026-apply-offline-for-18-staff-nurse-anm-physician-and-other-posts/45307",
       "last_verified": "2026-11-17T05:11:21.002653",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "DMHO Yadadri Bhuvanagiri Notification 2026 - Apply Offline for 18 Staff Nurse, ANM, Physician and Other Posts",
       "valid_through": null
     },
@@ -7980,7 +7980,7 @@
       "original_source_url": "https://allgovernmentjobs.in/sgpgims-notification-2026-apply-for-02-senior-project-assistant-and-data-entry-operator-posts/45333",
       "last_verified": "2026-11-17T19:34:56.518238",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "source_refs": [
         {
           "source": "allgovernmentjobs.in",
@@ -8033,7 +8033,7 @@
       "original_source_url": "https://allgovernmentjobs.in/iit-jodhpur-notification-2026-apply-online-for-project-associate-i-posts/45335",
       "last_verified": "2026-11-17T19:34:56.518238",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "source_refs": [
         {
           "source": "allgovernmentjobs.in",
@@ -8086,7 +8086,7 @@
       "original_source_url": "https://allgovernmentjobs.in/dlsa-west-champaran-notification-2026-apply-offline-for-150-para-legal-volunteer-posts/45336",
       "last_verified": "2026-11-17T19:34:56.518238",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "source_refs": [
         {
           "source": "allgovernmentjobs.in",
@@ -8139,7 +8139,7 @@
       "original_source_url": "https://allgovernmentjobs.in/tmc-notification-2026-walk-in-interview-for-various-senior-resident-posts/45340",
       "last_verified": "2026-11-17T19:34:56.518238",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "source_refs": [
         {
           "source": "allgovernmentjobs.in",
@@ -8192,7 +8192,7 @@
       "original_source_url": "https://allgovernmentjobs.in/iit-delhi-notification-2026-apply-offline-for-ml-engineer-posts/45332",
       "last_verified": "2026-11-17T19:34:56.518238",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "source_refs": [
         {
           "source": "allgovernmentjobs.in",
@@ -8245,7 +8245,7 @@
       "original_source_url": "https://allgovernmentjobs.in/dhs-theni-recruitment-2026-apply-offline-for-76-pharmacist-medical-officer-dental-assistant-and-other-posts/45338",
       "last_verified": "2026-11-17T19:34:56.518238",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "source_refs": [
         {
           "source": "allgovernmentjobs.in",
@@ -8254,54 +8254,6 @@
       ],
       "job_title": "DHS Theni Recruitment 2026 - Apply Offline for 76 Pharmacist, Medical Officer, Dental Assistant and Other Posts",
       "valid_through": null
-    },
-    {
-      "id": "5324a64c048e5daff6716245c3fbe782",
-      "title": "RSSB Notification 2026 - Apply Online for 874 Junior Engineer Posts",
-      "url": "https://allgovernmentjobs.in/rssb-notification-2026-apply-online-for-874-junior-engineer-posts/45342",
-      "source": "allgovernmentjobs.in",
-      "description": "The Rajasthan Staff Selection Board (RSSB), Jaipur, has officially released the notification to fill the vacancies of 874 Junior Engineer posts. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech, Diploma in Mechanical, Electrical, Civil Engineering can apply for the RSSB Notification 2026 . The interested applicants can apply in online mode. Here we have mentioned the educ...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "17-12-2026",
-        "found_date": "18-11-2026"
-      },
-      "category": "Engineering",
-      "skills": [
-        "Data Entry"
-      ],
-      "scraped_at": "2026-11-18T04:39:49.317801",
-      "links": [],
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/rssb-notification-2026-apply-online-for-874-junior-engineer-posts/45342",
-      "last_verified": "2026-11-18T04:39:49.317801",
-      "status": "active",
-      "verification_status": "secondary_source_only",
-      "job_title": "RSSB Notification 2026 - Apply Online for 874 Junior Engineer Posts",
-      "valid_through": "17-12-2026"
     },
     {
       "id": "f2ad21f3ccd3bab6ac07843b6ac49380",
@@ -13306,58 +13258,6 @@
       "verification_status": "secondary_source_only"
     },
     {
-      "id": "86ce390254324c4b8e5cec27465970d7",
-      "title": "KGMU Notification 2026 - Apply Offline for Junior Research Assistant Posts",
-      "url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912",
-      "source": "allgovernmentjobs.in",
-      "description": "King George’s Medical University (KGMU) has announced the latest job notification for 01 Junior Research Assistant position. Candidates who have qualified in M.Sc., M.Pharm, M.V.Sc., B.E/ B.Tech can grab this chance and apply for the KGMU Notification 2026 . Here we provide more details about the age limit, selection process, salary structure, education details, application fee, and how to apply for these posts. Interested and eligible candidates can attend the walk-in at the address below. I...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "17-12-2026",
-        "found_date": "17-12-2026"
-      },
-      "category": "Administrative",
-      "skills": [],
-      "scraped_at": "2026-12-12T12:26:21.578994",
-      "links": [],
-      "job_title": "KGMU Notification 2026 - Apply Offline for Junior Research Assistant Posts",
-      "valid_through": "17-12-2026",
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912",
-      "last_verified": "2026-12-13T10:11:45.343811",
-      "status": "active",
-      "verification_status": "secondary_source_only",
-      "source_refs": [
-        {
-          "source": "allgovernmentjobs.in",
-          "url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912"
-        }
-      ]
-    },
-    {
       "id": "ae801cdf1fc8b5c0ab5acbf0db44b120",
       "title": "NIMS Notification 2026 - Walk-in-Interview for Various Senior Resident Posts",
       "url": "https://allgovernmentjobs.in/nims-notification-2026-walk-in-interview-for-various-senior-resident-posts/45910",
@@ -13405,58 +13305,6 @@
         {
           "source": "allgovernmentjobs.in",
           "url": "https://allgovernmentjobs.in/nims-notification-2026-walk-in-interview-for-various-senior-resident-posts/45910"
-        }
-      ]
-    },
-    {
-      "id": "fa61f9b92516cfaa2ab71dc1c3bcd36a",
-      "title": "CUK Notification 2026 - Walk-in interview for Junior Engineer Posts",
-      "url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907",
-      "source": "allgovernmentjobs.in",
-      "description": "The Central University of Kerala (CUK)  has officially released the notification to fill the vacancies of 01 Junior Engineer post. Interested and eligible candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B. E./B. Tech or Diploma in Electrical Engineering can apply for the CUK Notification 2026. Interested applicants can attend the walk-in interview. Here we have mentioned the education details, age limit, sel...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "17-12-2026",
-        "found_date": "11-12-2026"
-      },
-      "category": "Engineering",
-      "skills": [],
-      "scraped_at": "2026-12-12T12:26:21.579111",
-      "links": [],
-      "job_title": "CUK Notification 2026 - Walk-in interview for Junior Engineer Posts",
-      "valid_through": "17-12-2026",
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907",
-      "last_verified": "2026-12-13T10:11:45.343811",
-      "status": "active",
-      "verification_status": "secondary_source_only",
-      "source_refs": [
-        {
-          "source": "allgovernmentjobs.in",
-          "url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907"
         }
       ]
     },
@@ -15154,9 +15002,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/pgimer-notification-2026-apply-offline-for-project-research-scientist-ii-posts/46007",
-      "last_verified": "2026-12-17T14:35:33.169110",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/pgimer-notification-2026-apply-offline-for-project-research-scientist-ii-posts/46007"
+        }
+      ]
     },
     {
       "id": "9194560b2db911f2233f308e6e95873e",
@@ -15202,9 +15056,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/rari-notification-2026-walk-in-interview-for-senior-research-fellow-posts/46006",
-      "last_verified": "2026-12-17T14:35:33.169125",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/rari-notification-2026-walk-in-interview-for-senior-research-fellow-posts/46006"
+        }
+      ]
     },
     {
       "id": "3d54f969f510beda12bb4ba94aa73b99",
@@ -15248,9 +15108,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/csl-notification-2026-apply-online-for-various-storekeeper-posts/46003",
-      "last_verified": "2026-12-17T14:35:33.169156",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/csl-notification-2026-apply-online-for-various-storekeeper-posts/46003"
+        }
+      ]
     },
     {
       "id": "a9392ef8151658020329039ba38d8539",
@@ -15293,9 +15159,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/iit-gandhinagar-notification-2026-apply-online-for-project-associate-i-posts/46005",
-      "last_verified": "2026-12-17T14:35:33.169141",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/iit-gandhinagar-notification-2026-apply-online-for-project-associate-i-posts/46005"
+        }
+      ]
     },
     {
       "id": "bcb425b4e81e246c4696f0b9e586c9c2",
@@ -15338,9 +15210,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/tmc-notification-2026-walk-in-interview-for-medical-officer-posts/46008",
-      "last_verified": "2026-12-17T14:35:33.169084",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/tmc-notification-2026-walk-in-interview-for-medical-officer-posts/46008"
+        }
+      ]
     },
     {
       "id": "b15ddb2ccb585b52fa680d10826ac9f1",
@@ -15384,9 +15262,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/aera-recruitment-2026-apply-offline-for-02-senior-consultant-posts/46001",
-      "last_verified": "2026-12-17T14:35:33.172113",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/aera-recruitment-2026-apply-offline-for-02-senior-consultant-posts/46001"
+        }
+      ]
     },
     {
       "id": "b9f331c5d7c4024d5437052287f93219",
@@ -15430,9 +15314,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/esic-recruitment-2026-walk-in-interview-for-32-senior-resident-posts/46004",
-      "last_verified": "2026-12-17T14:35:33.172075",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/esic-recruitment-2026-walk-in-interview-for-32-senior-resident-posts/46004"
+        }
+      ]
     },
     {
       "id": "7e33338fda4b252485d4b7723aa28762",
@@ -15475,9 +15365,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/aiims-delhi-recruitment-2026-apply-online-for-220-junior-resident-posts/46000",
-      "last_verified": "2026-12-17T14:35:33.172130",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/aiims-delhi-recruitment-2026-apply-online-for-220-junior-resident-posts/46000"
+        }
+      ]
     },
     {
       "id": "5d8862e23f70b5f0ecdead7d7f8263b9",
@@ -15520,9 +15416,119 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/csir-ncl-recruitment-2026-apply-online-for-02-project-associate-i-posts/46002",
-      "last_verified": "2026-12-17T14:35:33.172096",
+      "last_verified": "2026-12-18T02:38:15.750271",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/csir-ncl-recruitment-2026-apply-online-for-02-project-associate-i-posts/46002"
+        }
+      ]
+    },
+    {
+      "id": "86ce390254324c4b8e5cec27465970d7",
+      "title": "KGMU Notification 2026 - Apply Offline for Junior Research Assistant Posts",
+      "url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912",
+      "source": "allgovernmentjobs.in",
+      "description": "King George’s Medical University (KGMU) has announced the latest job notification for 01 Junior Research Assistant position. Candidates who have qualified in M.Sc., M.Pharm, M.V.Sc., B.E/ B.Tech can grab this chance and apply for the KGMU Notification 2026 . Here we provide more details about the age limit, selection process, salary structure, education details, application fee, and how to apply for these posts. Interested and eligible candidates can attend the walk-in at the address below. I...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "17-12-2026",
+        "found_date": "17-12-2026"
+      },
+      "category": "Administrative",
+      "skills": [],
+      "scraped_at": "2026-12-12T12:26:21.578994",
+      "links": [],
+      "job_title": "KGMU Notification 2026 - Apply Offline for Junior Research Assistant Posts",
+      "valid_through": "17-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912",
+      "last_verified": "2026-12-13T10:11:45.343811",
+      "status": "expired",
+      "verification_status": "expired",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-offline-for-junior-research-assistant-posts/45912"
+        }
+      ]
+    },
+    {
+      "id": "fa61f9b92516cfaa2ab71dc1c3bcd36a",
+      "title": "CUK Notification 2026 - Walk-in interview for Junior Engineer Posts",
+      "url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907",
+      "source": "allgovernmentjobs.in",
+      "description": "The Central University of Kerala (CUK)  has officially released the notification to fill the vacancies of 01 Junior Engineer post. Interested and eligible candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B. E./B. Tech or Diploma in Electrical Engineering can apply for the CUK Notification 2026. Interested applicants can attend the walk-in interview. Here we have mentioned the education details, age limit, sel...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "17-12-2026",
+        "found_date": "11-12-2026"
+      },
+      "category": "Engineering",
+      "skills": [],
+      "scraped_at": "2026-12-12T12:26:21.579111",
+      "links": [],
+      "job_title": "CUK Notification 2026 - Walk-in interview for Junior Engineer Posts",
+      "valid_through": "17-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907",
+      "last_verified": "2026-12-13T10:11:45.343811",
+      "status": "expired",
+      "verification_status": "expired",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907"
+        }
+      ]
     },
     {
       "id": "55c67e983b7b4bc7780a27af62787e92",
@@ -18534,6 +18540,54 @@
       "verification_status": "expired",
       "job_title": "NIPER Ahmedabad Jobs 2026 - Apply Online for Junior Research Fellow Posts",
       "valid_through": "30-11-2026"
+    },
+    {
+      "id": "5324a64c048e5daff6716245c3fbe782",
+      "title": "RSSB Notification 2026 - Apply Online for 874 Junior Engineer Posts",
+      "url": "https://allgovernmentjobs.in/rssb-notification-2026-apply-online-for-874-junior-engineer-posts/45342",
+      "source": "allgovernmentjobs.in",
+      "description": "The Rajasthan Staff Selection Board (RSSB), Jaipur, has officially released the notification to fill the vacancies of 874 Junior Engineer posts. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech, Diploma in Mechanical, Electrical, Civil Engineering can apply for the RSSB Notification 2026 . The interested applicants can apply in online mode. Here we have mentioned the educ...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "17-12-2026",
+        "found_date": "18-11-2026"
+      },
+      "category": "Engineering",
+      "skills": [
+        "Data Entry"
+      ],
+      "scraped_at": "2026-11-18T04:39:49.317801",
+      "links": [],
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/rssb-notification-2026-apply-online-for-874-junior-engineer-posts/45342",
+      "last_verified": "2026-11-18T04:39:49.317801",
+      "status": "expired",
+      "verification_status": "expired",
+      "job_title": "RSSB Notification 2026 - Apply Online for 874 Junior Engineer Posts",
+      "valid_through": "17-12-2026"
     },
     {
       "id": "0da8bfa0e4d82cd911130b00d021ad34",
