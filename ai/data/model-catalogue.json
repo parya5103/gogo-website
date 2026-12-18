@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:56:22.384036+00:00",
+  "generatedAt": "2026-12-18T09:41:25.759186+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -430,6 +430,20 @@
       "output": 7.5
     },
     {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "context": 1048576,
+      "input": 0.084,
+      "output": 0.24
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "context": 1048576,
+      "input": 0.042,
+      "output": 0.12
+    },
+    {
       "id": "google/lyria-4",
       "name": "Google: Lyria 4",
       "context": 1048576,
@@ -451,6 +465,13 @@
       "output": 0.15
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "context": 1048576,
+      "input": 0.6,
+      "output": 1.45
+    },
+    {
       "id": "meta/muse-ember-1.1",
       "name": "Meta: Muse Ember 1.1",
       "context": 1048576,
@@ -461,15 +482,22 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "context": 1048576,
-      "input": 0.02,
-      "output": 0.15
+      "input": 0.06,
+      "output": 0.36
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "context": 1048576,
-      "input": 0.029,
-      "output": 0.175
+      "input": 0.036,
+      "output": 0.22
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "context": 1048576,
+      "input": 0.8,
+      "output": 3.1
     },
     {
       "id": "z-ai/glm-5.4",
@@ -482,15 +510,15 @@
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "context": 1048576,
-      "input": 1.0,
-      "output": 3.0
+      "input": 0.78,
+      "output": 2.34
     },
     {
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "context": 1048576,
-      "input": 0.6375,
-      "output": 1.9875
+      "input": 0.85,
+      "output": 2.65
     },
     {
       "id": "~google/gemini-hydrogen-latest",
@@ -538,8 +566,8 @@
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "context": 1048576,
-      "input": 0.075,
-      "output": 0.3
+      "input": 0.02475,
+      "output": 0.099
     },
     {
       "id": "google/gemini-4-neon",
@@ -650,8 +678,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context": 1048576,
-      "input": 0.045,
-      "output": 0.25
+      "input": 0.1,
+      "output": 0.4
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -673,34 +701,6 @@
       "context": 1048576,
       "input": 0.125,
       "output": 0.4
-    },
-    {
-      "id": "meta/muse-spark-open",
-      "name": "Meta: Muse Spark Open",
-      "context": 1048576,
-      "input": 1.25,
-      "output": 4.25
-    },
-    {
-      "id": "nvidia/nemotron-3.5-super-vl",
-      "name": "NVIDIA: Nemotron 3.5 Super VL",
-      "context": 1048576,
-      "input": 0.15,
-      "output": 0.47
-    },
-    {
-      "id": "google/gemini-4-argon",
-      "name": "Google: Gemini 4 Argon",
-      "context": 1048576,
-      "input": 4.0,
-      "output": 20.0
-    },
-    {
-      "id": "google/gemini-4-argon:batch",
-      "name": "Google: Gemini 4 Argon (batch)",
-      "context": 1048576,
-      "input": 2.0,
-      "output": 10.0
     }
   ]
 }
