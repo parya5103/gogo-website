@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:41:25.759186+00:00",
+  "generatedAt": "2026-12-19T09:17:32.842691+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -430,6 +430,48 @@
       "output": 7.5
     },
     {
+      "id": "prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "context": 1048576,
+      "input": 0.1,
+      "output": 0.4
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "context": 1048576,
+      "input": 0.0,
+      "output": 0.0
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "context": 1048576,
+      "input": 0.3,
+      "output": 1.2
+    },
+    {
+      "id": "~google/gemini-helium-latest",
+      "name": "Google: Gemini Helium Latest",
+      "context": 1048576,
+      "input": 1.5,
+      "output": 7.5
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "context": 1048576,
+      "input": 1.5,
+      "output": 7.5
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "context": 1048576,
+      "input": 0.75,
+      "output": 3.75
+    },
+    {
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
       "context": 1048576,
@@ -454,8 +496,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
-      "input": 0.034,
-      "output": 0.46
+      "input": 0.15,
+      "output": 0.6
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -468,8 +510,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "context": 1048576,
-      "input": 0.6,
-      "output": 1.45
+      "input": 0.55,
+      "output": 1.4
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -482,15 +524,22 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "context": 1048576,
-      "input": 0.06,
-      "output": 0.36
+      "input": 0.02,
+      "output": 0.15
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "context": 1048576,
+      "input": 0.03,
+      "output": 0.18
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
       "name": "Qwen: Qwen4 35B A3B (TEE)",
       "context": 1048576,
-      "input": 0.036,
-      "output": 0.22
+      "input": 0.029,
+      "output": 0.175
     },
     {
       "id": "minimax/minimax-m4",
@@ -514,18 +563,18 @@
       "output": 2.34
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "context": 1048576,
+      "input": 0.5,
+      "output": 1.5
+    },
+    {
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "context": 1048576,
       "input": 0.85,
       "output": 2.65
-    },
-    {
-      "id": "~google/gemini-hydrogen-latest",
-      "name": "Google: Gemini Hydrogen Latest",
-      "context": 1048576,
-      "input": 1.5,
-      "output": 7.5
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -652,55 +701,6 @@
       "context": 1048576,
       "input": 0.07,
       "output": 0.5
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "context": 1048576,
-      "input": 0.207,
-      "output": 8.1
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro:batch",
-      "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
-      "context": 1048576,
-      "input": 0.372,
-      "output": 5.583
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "context": 1048576,
-      "input": 0.15,
-      "output": 0.6
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "context": 1048576,
-      "input": 0.1,
-      "output": 0.4
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
-      "context": 1048576,
-      "input": 0.035,
-      "output": 0.149
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "context": 1048576,
-      "input": 0.3,
-      "output": 1.2
-    },
-    {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "context": 1048576,
-      "input": 0.125,
-      "output": 0.4
     }
   ]
 }
