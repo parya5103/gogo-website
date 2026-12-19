@@ -357,8 +357,9 @@ jobs:
           fi
 
 
-      - name: Send GoGo Central product update notification
+      - name: Send GoGo Central product update notification (best effort)
         if: steps.publish.outputs.changed == 'true' && success()
+        continue-on-error: true
         env:
           CENTRAL_API: https://gogo-central-backend.onrender.com
         run: |
