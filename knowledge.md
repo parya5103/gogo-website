@@ -1,10 +1,34 @@
 # GoGo Company SEO & Repository Knowledge
 
-Last verified: 2026-12-05
+Last verified: 2026-12-20
 
-## Current status — 2026-12-05
+## Current status — 2026-12-20
 
-This section is authoritative and supersedes older dated PR/status snapshots below. Recheck GitHub and live production before treating an older “open”, “pending” or “not yet deployed” note as current.
+This section is authoritative and supersedes older dated status snapshots below. Recheck live Search Console and GitHub Actions before making claims about future rankings or indexing.
+
+### Verified automation and deployment
+- PikaNews PR #122 merged as `3272b08d9f48e70cb64681e0761d84a98f1cea00`, replacing a fixed-date topic-hub test fixture with current UTC time. CI, CodeQL and Security scan passed. Subsequent collector runs #50534211449, #50553390985, #50569407528 and #50572792858 completed successfully; the collector's sitemap/canonical/robots validation passed.
+- GoGo PR #226 merged as `9245efc72a9b651ed204c755398345893f575a76`: optional GoGo Central product-update notifications no longer turn an already-published sync into a failed workflow. The latest product sync #50586981997 and PikaNews sync #50587094099 succeeded; Pages deployment #50587140315 succeeded.
+- GoGo PR #227 merged as `fa179be1faece3af4448f70ee97cb85b6d3762a1`: root sitemap homepage lastmod corrected from 2026-12-05 to 2026-12-17, matching the latest root index.html generation commit. PR tests, SEO validation, responsive regression, CodeQL, Gitleaks and Trivy passed; post-merge Pages deployment is tracked separately.
+- Sarkari Sarthi published manifest on `gh-pages` is 452 records: 330 active, 122 expired, 2 `official_verified`. Its sitemap contains 5 URLs total (homepage, two evergreen guides/directories and only the 2 verified job detail pages). GoGo's synced manifest matches the upstream file SHA. The scheduled run #50568865357 passed tests, job fetch, fallback generation, commit/push, Pages deploy and health check; it failed only after deployment when Cloudflare challenged the GoGo Central notification request. The failure handler's Telegram response was `400 chat not found`. PR #277 is open to make post-deploy notifications best-effort; do not claim those notifications were delivered.
+- The Sarkari source publishes on a nominal 05:00 IST schedule. The central sync is being moved to 10:30 IST to avoid its old 06:15 IST schedule running before the source has published. The latest actual central sync succeeded, but the new schedule must pass checks and be merged before calling it permanent.
+
+### Current Search Console evidence and limits
+- SMEPost access remains `free_recent_three_days` only (no comparison or 28/90-day history). Latest settled window: 2026-12-15 through 2026-12-17, India mobile.
+- Homepage query `gogo`: 1 click / 76 impressions / 1.32% CTR / average position 6.74. Search Console lists homepage, /about/ and /about.html for the brand query; /about.html is already noindex with canonical/redirect to /about/, so treat residual rows as stale recrawl evidence rather than changing the alias again.
+- Page sample: /arrowout/ 10 impressions, 0 clicks, average position 6.8; /sarkari-sarthi/ 5 impressions, 0 clicks, average position 7.8; /pikanews/ 5 impressions, 0 clicks, average position 5.4; /crystalquest/ 1 impression, average position 28; /free-online-games/ returned no rows. This is too small to claim a non-brand ranking trend or traffic lift.
+- Live public crawl confirmed the GoGo homepage and PikaNews homepage return readable, indexable content. Direct live sitemap fetches were unavailable to the web reader; rely on repository and Pages workflow verification for sitemap publication, not a claimed direct HTTP sitemap inspection.
+
+### SEO safeguards and next actions
+- PikaNews topic hubs are dynamically eligible: only fresh, substantial excerpts from distinct publishers are indexable and listed. Latest/Trending remain noindex; third-party aggregated story pages remain noindex; the Google News sitemap stays empty until genuinely original, human-reviewed editorial qualifies.
+- Sarkari Sarthi must keep expired/incomplete/unverified job detail pages out of the indexable sitemap; do not increase job URL count without official-source verification.
+- Existing Arrow Out and Crystal Quest game guides/strategy pages and the Free Online Games hub are indexable and internally linked. Search Console currently has very low non-brand data; prioritize useful original content and observe a longer GSC window rather than manufacturing keyword pages.
+- Remaining access limitation: GSC Wizard trial is expired. Do not claim URL Inspection or 28/90-day Search Console analysis until a valid connection is restored.
+- After the pending Sarkari notification and central sync schedule PRs complete, verify their checks, merge only if green, and confirm the next source publish → central sync → Pages deployment sequence.
+
+## Historical status — 2026-12-05 (superseded by the 2026-12-20 update)
+
+This section is historical only. Recheck GitHub and live production before treating an older “open”, “pending” or “not yet deployed” note as current.
 
 ### Merged work and verified deployment
 - GoGo PR #190 merged as `4b388b960917ededce2c7dc1ad1729c3a699449f`: Vite 8.4.1 / Rolldown and esbuild 0.28.2. The Vite config now uses `build.rolldownOptions.output.codeSplitting`; do not restore the old Rollup `manualChunks` object.
