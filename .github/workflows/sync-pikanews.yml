@@ -12,6 +12,7 @@ on:
   workflow_dispatch:
   # A reviewed change to this workflow triggers an immediate source refresh;
   # otherwise the :10/:40 UTC schedule follows the upstream :07/:37 collector runs.
+  # The source collector also pre-renders homepage story cards; each sync copies the latest PikaNews main snapshot.
   push:
     branches: [main]
     paths:
