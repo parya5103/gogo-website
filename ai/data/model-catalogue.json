@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:17:32.842691+00:00",
+  "generatedAt": "2026-12-20T09:27:27.360879+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -496,7 +496,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6
     },
     {
