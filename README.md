@@ -49,7 +49,7 @@ How updates propagate:
   `jobs/` to its `main` and republishes its `gh-pages` branch -> our sync
   (10:30 IST daily) copies that published site into `/sarkari-sarthi/`,
   so job data stays current.
-- PikaNews: its own collector workflow (every 30 minutes, :00/:30 UTC)
+- PikaNews: its own collector workflow (every 30 minutes, :07/:37 UTC)
   fetches RSS feeds, commits fresh `news_json/` data, stats, the sitemap,
   the Google News sitemap (`news-sitemap.xml`), the RSS feed and the
   generated static article pages (`news/<slug>/`) to its `main` -> our
