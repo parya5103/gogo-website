@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T02:12:18.329115",
+  "last_updated": "2026-12-20T06:08:15.923721",
   "total_jobs": 452,
   "active_jobs": 330,
   "expired_jobs": 122,
@@ -15388,9 +15388,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/nhsrc-notification-2026-apply-online-for-various-consultant-posts/46048",
-      "last_verified": "2026-12-20T02:12:22.697058",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/nhsrc-notification-2026-apply-online-for-various-consultant-posts/46048"
+        }
+      ]
     },
     {
       "id": "ff672d40291b8e51a53ca176cb9e0498",
@@ -15434,9 +15440,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/svnit-notification-2026-walk-in-interview-for-teaching-assistant-posts/46053",
-      "last_verified": "2026-12-20T02:12:22.696971",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/svnit-notification-2026-walk-in-interview-for-teaching-assistant-posts/46053"
+        }
+      ]
     },
     {
       "id": "f56a32eba2ae5abee9a02589cf260c6d",
@@ -15480,9 +15492,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-online-for-various-project-research-scientist-i-posts/46049",
-      "last_verified": "2026-12-20T02:12:22.697029",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/kgmu-notification-2026-apply-online-for-various-project-research-scientist-i-posts/46049"
+        }
+      ]
     },
     {
       "id": "fd4d8b3daed753db9f8580edba6b5bf5",
@@ -15526,9 +15544,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/railtel-notification-2026-walk-in-interview-for-various-manager-posts/46052",
-      "last_verified": "2026-12-20T02:12:22.696999",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/railtel-notification-2026-walk-in-interview-for-various-manager-posts/46052"
+        }
+      ]
     },
     {
       "id": "e33827c3b28744ef41dfd5a7fa7d155a",
@@ -15571,9 +15595,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/svnit-notification-2026-walk-in-interview-for-various-medical-officer-posts/46046",
-      "last_verified": "2026-12-20T02:12:22.697077",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/svnit-notification-2026-walk-in-interview-for-various-medical-officer-posts/46046"
+        }
+      ]
     },
     {
       "id": "064a6d5cafd45ebcde8f17b368508b87",
@@ -15616,9 +15646,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/pgimer-recruitment-2026-apply-for-junior-research-fellow-posts/46055",
-      "last_verified": "2026-12-20T02:12:22.699193",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/pgimer-recruitment-2026-apply-for-junior-research-fellow-posts/46055"
+        }
+      ]
     },
     {
       "id": "3940ef5728c78045aced287c06d91718",
@@ -15662,9 +15698,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/niftem-recruitment-2026-apply-online-for-professional-executive-posts/46050",
-      "last_verified": "2026-12-20T02:12:22.699240",
+      "last_verified": "2026-12-20T06:08:15.923721",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/niftem-recruitment-2026-apply-online-for-professional-executive-posts/46050"
+        }
+      ]
     },
     {
       "id": "e66552f6da7f1d2d9fa872b763fb9000",
