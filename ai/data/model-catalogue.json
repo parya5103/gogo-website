@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-21T10:41:32.360525+00:00",
+  "generatedAt": "2026-12-22T10:20:01.443871+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "context": 4194304,
+      "input": 0.05,
+      "output": 0.25
+    },
     {
       "id": "x-ai/grok-4.20-multi-agent",
       "name": "SpaceXSI: Grok 4.20 Multi-Agent",
@@ -50,6 +57,13 @@
       "context": 1310720,
       "input": 0.1,
       "output": 0.3
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "context": 1050000,
+      "input": 40.0,
+      "output": 200.0
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -497,14 +511,14 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.46
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context": 1048576,
       "input": 0.045,
-      "output": 0.191
+      "output": 0.194
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -566,8 +580,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "context": 1048576,
-      "input": 0.5,
-      "output": 1.5
+      "input": 0.438,
+      "output": 1.33
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -596,6 +610,13 @@
       "context": 1048576,
       "input": 0.2298,
       "output": 8.991
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "context": 1048576,
+      "input": 4.0,
+      "output": 20.0
     },
     {
       "id": "stepfun/step-5",
@@ -679,27 +700,6 @@
       "name": "Meta: Muse Ember",
       "context": 1048576,
       "input": 0.1,
-      "output": 0.5
-    },
-    {
-      "id": "tencent/hy4",
-      "name": "Tencent: Hy4",
-      "context": 1048576,
-      "input": 0.417,
-      "output": 1.2505
-    },
-    {
-      "id": "z-ai/glm-5.3-flashx-legal",
-      "name": "Z.ai: GLM 5.3 FlashX Legal",
-      "context": 1048576,
-      "input": 0.37,
-      "output": 1.25
-    },
-    {
-      "id": "particle-ai/particle-1",
-      "name": "Particle AI: Particle-1",
-      "context": 1048576,
-      "input": 0.07,
       "output": 0.5
     }
   ]
