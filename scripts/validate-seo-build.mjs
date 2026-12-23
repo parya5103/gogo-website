@@ -14,7 +14,7 @@ const homepage = await read("index.html");
 const about = await read("about/index.html");
 const aboutTitle = about.split("<title>")[1]?.split("</title>")[0] || "";
 const aboutDescription = about.match(/<meta name="description" content="([^"]*)"/i)?.[1] || "";
-assert.equal(aboutTitle, "About GoGo Company India | Founder & Products", "about page must target company/about intent rather than repeat homepage product categories");
+assert.equal(aboutTitle, "GoGo Company: Our Story, Founder &amp; Products", "about page must target company/about intent rather than repeat homepage product categories");
 assert.match(aboutDescription, /founded by Pratik Arya in Indore/i, "about description must identify the verified founder and location");
 assert.match(about, /Crystal Quest: Gem Legends/, "about page must use the full Crystal Quest product name");
 assert.match(about, /government recruitment information portal with source links and verification context/i, "about page must describe Sarkari Sarthi's mixed-source verification model accurately");
