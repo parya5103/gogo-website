@@ -137,7 +137,7 @@ npm test                # Runs unit tests, ESLint security rules check, and upst
 
 ## Architecture
 
-- GitHub Pages serves static output at `gogocompany.in`. The root homepage is authored in `frontend/src/App.jsx` and `frontend/src/styles.css`, built with Vite 8.4.1 (Rolldown) and prerendered to `index.html` plus fingerprinted `assets/gogo-home/*`; no Node server runtime is required in production. The GoGo Account bundle is separately pre-bundled from TypeScript (`src/gogo-account.ts`) to `assets/js/gogo-account.js`.
+- GitHub Pages serves static output at `gogocompany.in`. The root homepage is authored in `frontend/src/App.jsx` and `frontend/src/styles.css`, built with Vite 8.4.4 (Rolldown) and prerendered to `index.html` plus fingerprinted `assets/gogo-home/*`; no Node server runtime is required in production. The GoGo Account bundle is separately pre-bundled from TypeScript (`src/gogo-account.ts`) to `assets/js/gogo-account.js`.
 - Legacy/static content and product pages may use `assets/js/main.js` for the shared header and footer (single source of truth: `NAV_LINKS` / `FOOTER_COLS`); the React homepage owns its navigation in `frontend/src/App.jsx`.
   Pages declare `<html data-root="./">` (root pages) or `<html data-root="../">`
   (nested pages) so relative links resolve correctly, and
@@ -159,7 +159,7 @@ npm test                # Runs unit tests, ESLint security rules check, and upst
 - Install the committed dependency graph with `npm ci --no-audit --no-fund`.
 - Build the React homepage and prerendered static output with `npm run build:site`.
 - Run the full repository suite with `npm test`; build the GoGo Account bundle with `npm run build`.
-- The current frontend toolchain is Vite 8.4.1, Rolldown code splitting, and esbuild 0.28.2. Keep the Vite 8 `build.rolldownOptions.output.codeSplitting` configuration; do not restore the old Rollup `manualChunks` object.
+- The current frontend toolchain is Vite 8.4.4, Rolldown code splitting, and esbuild 0.28.2. Keep the Vite 8 `build.rolldownOptions.output.codeSplitting` configuration; do not restore the old Rollup `manualChunks` object.
 - Firebase client SDK: 13.4.0. Firestore rules tests: `@firebase/rules-unit-testing` 6.0.0.
 
 ## Deployment (GitHub Pages + custom domain)
