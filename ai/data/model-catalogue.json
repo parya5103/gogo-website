@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:11:06.660349+00:00",
+  "generatedAt": "2026-12-24T10:28:06.199883+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -444,6 +444,13 @@
       "output": 7.5
     },
     {
+      "id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "context": 1048576,
+      "input": 0.035,
+      "output": 0.1405
+    },
+    {
       "id": "prime-intellect/intellect-4",
       "name": "Prime Intellect: INTELLECT-4",
       "context": 1048576,
@@ -510,22 +517,22 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
-      "input": 0.019,
-      "output": 0.13
+      "input": 0.02,
+      "output": 0.1
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context": 1048576,
-      "input": 0.03,
-      "output": 0.114
+      "input": 0.035,
+      "output": 0.133
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "context": 1048576,
-      "input": 0.55,
-      "output": 1.4
+      "input": 0.21,
+      "output": 1.1
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -580,8 +587,8 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "context": 1048576,
-      "input": 0.448,
-      "output": 1.357
+      "input": 0.485,
+      "output": 1.466
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -636,8 +643,8 @@
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "context": 1048576,
-      "input": 0.06,
-      "output": 0.24
+      "input": 0.02475,
+      "output": 0.099
     },
     {
       "id": "google/gemini-4-neon",
@@ -657,8 +664,8 @@
       "id": "tencent/hy4-flash",
       "name": "Tencent: Hy4 flash",
       "context": 1048576,
-      "input": 0.07,
-      "output": 0.281
+      "input": 0.035,
+      "output": 0.1405
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -693,13 +700,6 @@
       "name": "Thinking Machines: Inkling 2 Small",
       "context": 1048576,
       "input": 0.15,
-      "output": 0.5
-    },
-    {
-      "id": "meta/muse-ember",
-      "name": "Meta: Muse Ember",
-      "context": 1048576,
-      "input": 0.1,
       "output": 0.5
     }
   ]
