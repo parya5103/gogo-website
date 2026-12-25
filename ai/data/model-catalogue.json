@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:28:06.199883+00:00",
+  "generatedAt": "2026-12-25T10:40:08.065865+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -517,15 +517,15 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
-      "input": 0.02,
-      "output": 0.1
+      "input": 0.013,
+      "output": 0.21
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context": 1048576,
-      "input": 0.035,
-      "output": 0.133
+      "input": 0.027,
+      "output": 0.159
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
