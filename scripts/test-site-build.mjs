@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { readFile, stat } from 'node:fs/promises';
 const root = process.cwd();
 const html = await readFile(root + '/index.html','utf8');
+const adsTxt = await readFile(root + '/ads.txt','utf8');
+assert.match(adsTxt, /^google\\.com, pub-2895136878543415, DIRECT, f08c47fec0942fa0\\s*$/m, 'root ads.txt must retain the verified AdSense publisher authorization');
 assert.match(html, /GoGo Company: Browser Games, AI &amp; Digital Media/, 'homepage has a descriptive SSR SEO heading');
 assert.match(html, /<title>GoGo Company India \| Browser Games, AI & Digital Media<\/title>/, 'homepage title clearly identifies the Indian brand');
 assert.match(html, /GoGo Company is an independent Indian digital products organization/, 'homepage description disambiguates the brand');
