@@ -39,14 +39,12 @@ assert "<loc>https://gogocompany.in/pikanews/</loc>" in pika_sitemap
 for name in ("latest","trending","bollywood","hollywood","entertainment","technology","gaming","business","sports","world","science"):
  hub=(root/"pikanews"/(name+".html")).read_text(encoding="utf-8")
  listed=f"<loc>https://gogocompany.in/pikanews/{name}.html</loc>" in pika_sitemap
- if name=="trending" or not listed:
-  assert re.search(r'<meta name="robots" content="noindex, ?follow">',hub,re.I), f"PikaNews hub {name} must stay noindex unless it passes the listing quality gate"
- else:
-  assert re.search(r'<meta name="robots" content="index, ?follow">',hub,re.I), f"Indexable PikaNews hub {name} must declare index,follow"
-assert "<loc>https://gogocompany.in/pikanews/trending.html</loc>" not in pika_sitemap
+ assert re.search(r'<meta name="robots" content="noindex, ?follow">',hub,re.I), f"Automated PikaNews feed hub {name} must stay noindex until it has substantial reviewed original editorial value"
+ assert not listed, f"Noindexed automated PikaNews hub {name} must not appear in the sitemap"
 ET.parse(root/"ai/feed.xml")
 sitemap=(root/"sitemap.xml").read_text(encoding="utf-8")
-assert "https://gogocompany.in/ai/" in sitemap
+assert re.search(r'<meta name="robots" content="noindex,follow">',page,re.I), "Automated AI feed hub must remain noindex until it contains substantial reviewed original analysis"
+assert "https://gogocompany.in/ai/" not in sitemap, "Noindexed AI feed hub must not appear in the main sitemap"
 robots=(root/"robots.txt").read_text(encoding="utf-8")
 assert "Sitemap: https://gogocompany.in/sitemap.xml" in robots
 print("PASS: AI Hub SEO, source links, model metadata, RSS and sitemap.")

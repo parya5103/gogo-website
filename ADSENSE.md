@@ -78,3 +78,16 @@ Recommended routine: weekly review of Page RPM, Impression RPM, impressions and 
 - Manual units always carry a visible "Advertisement" label.
 - Exactly one AdSense loader per page; never add a second script tag.
 - Never change approval or consent flags in code without verifying the real account configuration first.
+
+
+## 6. Low-value feed guardrails (reviewed 2026-12-26)
+
+The 26 December 2026 public-site review found that three automatically populated PikaNews topic pages (Business, Entertainment and Science) still declared `index,follow`, while the other automated topic feeds and syndicated story details were already noindexed. The GoGo AI Intelligence landing page is also primarily a frequently refreshed collection of third-party news and research abstracts rather than a reviewed original analysis publication.
+
+- Business, Entertainment and Science topic feeds now use `noindex,follow`; they remain available to visitors and internal navigation.
+- The automated GoGo AI Intelligence feed now uses `noindex,follow` until it contains substantial, reviewed original analysis that adds clear value beyond the linked source material.
+- Those four automated feed hubs are removed from their XML sitemaps while noindexed. Re-add a URL only after a human-reviewed content audit confirms original analysis, useful context and a maintained page experience.
+- Keep PikaNews's source directory, editorial/corrections policy and original news-literacy guide available as distinct informational resources. Syndicated story details, search results and automated topic feeds remain ad-free.
+- Do not remove noindex or add ad code merely to increase indexed-page counts. Reassess each page individually when original editorial work is genuinely published.
+- This is a search-quality and monetization-safety measure, not a guarantee of AdSense approval. The owner must still review AdSense Policy Centre and submit a site review only after the full site is ready.
+
