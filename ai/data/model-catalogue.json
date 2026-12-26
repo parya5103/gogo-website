@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:40:08.065865+00:00",
+  "generatedAt": "2026-12-26T10:06:58.251040+00:00",
   "note": "Provider-declared catalogue metadata, not quality benchmarks. Verify current rates with providers.",
   "models": [
     {
@@ -444,11 +444,25 @@
       "output": 7.5
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "context": 1048576,
+      "input": 0.3,
+      "output": 1.2
+    },
+    {
       "id": "tencent/hy4.1-flash",
       "name": "Tencent: Hy4.1 flash",
       "context": 1048576,
       "input": 0.035,
       "output": 0.1405
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "context": 1048576,
+      "input": 0.15,
+      "output": 0.6
     },
     {
       "id": "prime-intellect/intellect-4",
@@ -517,15 +531,15 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context": 1048576,
-      "input": 0.013,
-      "output": 0.21
+      "input": 0.02,
+      "output": 0.1
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context": 1048576,
-      "input": 0.027,
-      "output": 0.159
+      "input": 0.026,
+      "output": 0.151
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -687,20 +701,6 @@
       "context": 1048576,
       "input": 4.0,
       "output": 20.0
-    },
-    {
-      "id": "google/gemini-4-carbon:batch",
-      "name": "Google: Gemini 4 Carbon (batch)",
-      "context": 1048576,
-      "input": 2.0,
-      "output": 10.0
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "name": "Thinking Machines: Inkling 2 Small",
-      "context": 1048576,
-      "input": 0.15,
-      "output": 0.5
     }
   ]
 }

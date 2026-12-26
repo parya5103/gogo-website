@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:40:07.999228+00:00",
+  "generatedAt": "2026-12-26T10:06:58.142075+00:00",
   "successfulFeeds": 15,
   "articles": [
     {
@@ -1467,17 +1467,17 @@
     {
       "source": "arXiv AI",
       "ok": true,
-      "items": 211
+      "items": 0
     },
     {
       "source": "arXiv ML",
       "ok": true,
-      "items": 168
+      "items": 0
     },
     {
       "source": "arXiv NLP",
       "ok": true,
-      "items": 103
+      "items": 0
     },
     {
       "source": "MIT Technology Review",
@@ -1502,7 +1502,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "Microsoft Research",
