@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25T03:19:18.278520",
+  "last_updated": "2026-12-26T03:16:49.509583",
   "total_jobs": 480,
-  "active_jobs": 339,
-  "expired_jobs": 141,
+  "active_jobs": 336,
+  "expired_jobs": 144,
   "jobs": [
     {
       "id": "5ccd399e8537b84c5a77d05981e8dc67",
@@ -9514,7 +9514,7 @@
       "original_source_url": "https://allgovernmentjobs.in/aiims-jodhpur-notification-2026-walk-in-interview-for-various-research-coordinator-posts/45528",
       "last_verified": "2026-11-25T05:37:27.344965",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "AIIMS Jodhpur Notification 2026 - Walk-in-Interview for Various Research Coordinator Posts",
       "valid_through": null
     },
@@ -9559,7 +9559,7 @@
       "original_source_url": "https://allgovernmentjobs.in/nhpc-recruitment-2026-apply-online-for-205-trainee-engineer-posts/45523",
       "last_verified": "2026-11-25T05:37:27.349501",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "NHPC Recruitment 2026 - Apply Online for 205 Trainee Engineer Posts",
       "valid_through": null
     },
@@ -9606,7 +9606,7 @@
       "original_source_url": "https://allgovernmentjobs.in/nit-raipur-notification-2026-walk-in-interview-for-02-data-entry-operator-posts/45530",
       "last_verified": "2026-11-25T05:37:27.344930",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "NIT Raipur Notification 2026 - Walk-in-Interview for 02 Data Entry Operator Posts",
       "valid_through": null
     },
@@ -9651,7 +9651,7 @@
       "original_source_url": "https://allgovernmentjobs.in/angrau-notification-2026-walk-in-interview-for-research-associate-posts/45525",
       "last_verified": "2026-11-25T05:37:27.345020",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "ANGRAU Notification 2026 - Walk-in-Interview for Research Associate Posts",
       "valid_through": null
     },
@@ -9698,7 +9698,7 @@
       "original_source_url": "https://allgovernmentjobs.in/pgimer-notification-2026-apply-online-for-02-project-technical-support-iii-posts/45526",
       "last_verified": "2026-11-25T05:37:27.344993",
       "status": "active",
-      "verification_status": "secondary_source_only",
+      "verification_status": "needs_review",
       "job_title": "PGIMER Notification 2026 - Apply Online for 02 Project Technical Support III Posts",
       "valid_through": null
     },
@@ -12321,52 +12321,6 @@
       "verification_status": "secondary_source_only"
     },
     {
-      "id": "b1281e92e71cf1ef52478a636cf5b4e8",
-      "title": "IIT Kharagpur Jobs 2026 - Apply Online for Junior Research Fellow Posts",
-      "url": "https://allgovernmentjobs.in/iit-kharagpur-jobs-2026-apply-online-for-junior-research-fellow-posts/45881",
-      "source": "allgovernmentjobs.in",
-      "description": "The Indian Institute of Technology Kharagpur (IIT Kharagpur) has officially released the notification to fill the vacancies of 01 Junior Research Fellow post. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B. Pharm, B.E./B. Tech, or M.Sc. can apply for the IIT Kharagpur Jobs 2026 . The interested applicants can apply in online. Here we have mentioned the education details, age limit...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "25-12-2026",
-        "found_date": "11-12-2026"
-      },
-      "category": "General",
-      "skills": [],
-      "scraped_at": "2026-12-11T12:15:05.475046",
-      "links": [],
-      "job_title": "IIT Kharagpur Jobs 2026 - Apply Online for Junior Research Fellow Posts",
-      "valid_through": "25-12-2026",
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/iit-kharagpur-jobs-2026-apply-online-for-junior-research-fellow-posts/45881",
-      "last_verified": "2026-12-11T12:15:05.475046",
-      "status": "active",
-      "verification_status": "secondary_source_only"
-    },
-    {
       "id": "a342d67ff4e7db8ae2e8ca38d4f586c1",
       "title": "IIT Hyderabad Jobs 2026 - Apply Online for Junior Research Fellow Posts",
       "url": "https://allgovernmentjobs.in/iit-hyderabad-jobs-2026-apply-online-for-junior-research-fellow-posts/45872",
@@ -12905,52 +12859,6 @@
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/anna-university-jobs-2026-apply-online-for-05-cybersecurity-internship-posts/45918",
       "last_verified": "2026-12-14T10:57:18.775519",
-      "status": "active",
-      "verification_status": "secondary_source_only"
-    },
-    {
-      "id": "d9045dae682989f48e7562291a3e1e67",
-      "title": "IIT Tirupati Jobs 2026 - Apply Online for Junior Research Fellow Posts",
-      "url": "https://allgovernmentjobs.in/iit-tirupati-jobs-2026-apply-online-for-junior-research-fellow-posts/45927",
-      "source": "allgovernmentjobs.in",
-      "description": "The Indian Institute of Technology Tirupati (IIT Tirupati) has officially released the notification to fill the vacancies of 01 Junior Research Fellow Posts. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech, M.E./M. Tech in Computer Science Engineering can apply for the IIT Tirupati Jobs 2026. The interested applicants can apply in online mode. Here we have mentioned the ...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "25-12-2026",
-        "found_date": "11-12-2026"
-      },
-      "category": "General",
-      "skills": [],
-      "scraped_at": "2026-12-14T10:57:18.775461",
-      "links": [],
-      "job_title": "IIT Tirupati Jobs 2026 - Apply Online for Junior Research Fellow Posts",
-      "valid_through": "25-12-2026",
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/iit-tirupati-jobs-2026-apply-online-for-junior-research-fellow-posts/45927",
-      "last_verified": "2026-12-14T10:57:18.775461",
       "status": "active",
       "verification_status": "secondary_source_only"
     },
@@ -15043,52 +14951,6 @@
       "verification_status": "secondary_source_only"
     },
     {
-      "id": "339b2d686e63b10f15b7de7fb62c1965",
-      "title": "GMRC Recruitment 2026 - Apply Online for Chief General Manager/ General Manager Posts",
-      "url": "https://allgovernmentjobs.in/gmrc-recruitment-2026-apply-online-for-chief-general-manager-general-manager-posts/45867",
-      "source": "allgovernmentjobs.in",
-      "description": "The Gujarat Metro Rail Corporation (GMRC) has officially released the notification to fill the vacancies of 01 Chief General Manager/ General Manager post. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech in Electrical, Electronics, and Mechanical Engineering can apply for the GMRC Recruitment 2026. The interested applicants can apply in online mode. Here we have mentione...",
-      "pdf_link": null,
-      "important_dates": {
-        "last_date": "25-12-2026",
-        "found_date": "10-12-2026"
-      },
-      "category": "General",
-      "skills": [],
-      "scraped_at": "2026-12-23T03:32:54.321047",
-      "links": [],
-      "job_title": "GMRC Recruitment 2026 - Apply Online for Chief General Manager/ General Manager Posts",
-      "valid_through": "25-12-2026",
-      "organization": null,
-      "department": null,
-      "recruitment_board": null,
-      "location": null,
-      "state": null,
-      "district": null,
-      "vacancies": null,
-      "advertisement_no": null,
-      "qualification": null,
-      "minimum_qualification": null,
-      "age_limit": null,
-      "age_min": null,
-      "age_max": null,
-      "age_relaxation": null,
-      "salary": null,
-      "pay_scale": null,
-      "application_fee": null,
-      "selection_process": null,
-      "employment_type": null,
-      "official_notification_url": null,
-      "official_application_url": null,
-      "official_website": null,
-      "description_summary": null,
-      "published_date": null,
-      "original_source_url": "https://allgovernmentjobs.in/gmrc-recruitment-2026-apply-online-for-chief-general-manager-general-manager-posts/45867",
-      "last_verified": "2026-12-23T03:32:54.321047",
-      "status": "active",
-      "verification_status": "secondary_source_only"
-    },
-    {
       "id": "75b2926c9cad9064e848a7b483d1c730",
       "title": "ACTREC Notification 2026 - Walk-in-Interview for Various Technician Electrical Posts",
       "url": "https://allgovernmentjobs.in/actrec-notification-2026-walk-in-interview-for-various-technician-electrical-posts/46042",
@@ -15665,9 +15527,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/jkssb-notification-2026-apply-online-for-458-junior-engineer-posts/46114",
-      "last_verified": "2026-12-25T03:19:23.114819",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/jkssb-notification-2026-apply-online-for-458-junior-engineer-posts/46114"
+        }
+      ]
     },
     {
       "id": "a25c800a2006d75b8a94d16d5379b3a7",
@@ -15711,9 +15579,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/upums-notification-2026-walk-in-interview-for-05-lab-assistant-research-scientist-posts/46110",
-      "last_verified": "2026-12-25T03:19:23.114838",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/upums-notification-2026-walk-in-interview-for-05-lab-assistant-research-scientist-posts/46110"
+        }
+      ]
     },
     {
       "id": "5ba4007d049b7ce0e7582cae16cd82c6",
@@ -15757,9 +15631,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/ggsgh-notification-2026-walk-in-interview-for-03-senior-resident-posts/46117",
-      "last_verified": "2026-12-25T03:19:23.114785",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/ggsgh-notification-2026-walk-in-interview-for-03-senior-resident-posts/46117"
+        }
+      ]
     },
     {
       "id": "8e444367813ccaa76e8610e5b878ea17",
@@ -15803,9 +15683,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/iti-limited-recruitment-2026-walk-in-interview-for-18-apprentices-posts/46116",
-      "last_verified": "2026-12-25T03:19:23.116796",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/iti-limited-recruitment-2026-walk-in-interview-for-18-apprentices-posts/46116"
+        }
+      ]
     },
     {
       "id": "835c4ac929eba77726f306a8640345e0",
@@ -15849,9 +15735,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/rites-recruitment-2026-apply-online-for-02-general-manager-joint-general-manager-posts/46112",
-      "last_verified": "2026-12-25T03:19:23.116819",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/rites-recruitment-2026-apply-online-for-02-general-manager-joint-general-manager-posts/46112"
+        }
+      ]
     },
     {
       "id": "24f5524ec1379caa9bde463871cc3a18",
@@ -15895,9 +15787,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/irctc-recruitment-2026-apply-offline-for-04-consultant-posts/46109",
-      "last_verified": "2026-12-25T03:19:23.116862",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/irctc-recruitment-2026-apply-offline-for-04-consultant-posts/46109"
+        }
+      ]
     },
     {
       "id": "7fbef81ab9d421311deacd94707aded4",
@@ -15941,9 +15839,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/echs-recruitment-2026-apply-offline-for-09-clerk-driver-and-other-posts/46111",
-      "last_verified": "2026-12-25T03:19:23.116843",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/echs-recruitment-2026-apply-offline-for-09-clerk-driver-and-other-posts/46111"
+        }
+      ]
     },
     {
       "id": "17e2919959235e00f9ac6bc1e165677b",
@@ -15987,9 +15891,15 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/aiims-rajkot-jobs-2026-apply-online-for-34-junior-resident-posts/46115",
-      "last_verified": "2026-12-25T03:19:23.118907",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/aiims-rajkot-jobs-2026-apply-online-for-34-junior-resident-posts/46115"
+        }
+      ]
     },
     {
       "id": "7a4dee0a4b1f8edba3a7b0c14dce0773",
@@ -16033,9 +15943,61 @@
       "description_summary": null,
       "published_date": null,
       "original_source_url": "https://allgovernmentjobs.in/western-railway-jobs-2026-apply-online-for-6473-railway-apprentice-posts/46108",
-      "last_verified": "2026-12-25T03:19:23.118942",
+      "last_verified": "2026-12-26T03:16:49.509583",
       "status": "active",
-      "verification_status": "secondary_source_only"
+      "verification_status": "secondary_source_only",
+      "source_refs": [
+        {
+          "source": "allgovernmentjobs.in",
+          "url": "https://allgovernmentjobs.in/western-railway-jobs-2026-apply-online-for-6473-railway-apprentice-posts/46108"
+        }
+      ]
+    },
+    {
+      "id": "339b2d686e63b10f15b7de7fb62c1965",
+      "title": "GMRC Recruitment 2026 - Apply Online for Chief General Manager/ General Manager Posts",
+      "url": "https://allgovernmentjobs.in/gmrc-recruitment-2026-apply-online-for-chief-general-manager-general-manager-posts/45867",
+      "source": "allgovernmentjobs.in",
+      "description": "The Gujarat Metro Rail Corporation (GMRC) has officially released the notification to fill the vacancies of 01 Chief General Manager/ General Manager post. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech in Electrical, Electronics, and Mechanical Engineering can apply for the GMRC Recruitment 2026. The interested applicants can apply in online mode. Here we have mentione...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "25-12-2026",
+        "found_date": "10-12-2026"
+      },
+      "category": "General",
+      "skills": [],
+      "scraped_at": "2026-12-23T03:32:54.321047",
+      "links": [],
+      "job_title": "GMRC Recruitment 2026 - Apply Online for Chief General Manager/ General Manager Posts",
+      "valid_through": "25-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/gmrc-recruitment-2026-apply-online-for-chief-general-manager-general-manager-posts/45867",
+      "last_verified": "2026-12-23T03:32:54.321047",
+      "status": "expired",
+      "verification_status": "expired"
     },
     {
       "id": "ff672d40291b8e51a53ca176cb9e0498",
@@ -16492,6 +16454,52 @@
       "verification_status": "expired"
     },
     {
+      "id": "d9045dae682989f48e7562291a3e1e67",
+      "title": "IIT Tirupati Jobs 2026 - Apply Online for Junior Research Fellow Posts",
+      "url": "https://allgovernmentjobs.in/iit-tirupati-jobs-2026-apply-online-for-junior-research-fellow-posts/45927",
+      "source": "allgovernmentjobs.in",
+      "description": "The Indian Institute of Technology Tirupati (IIT Tirupati) has officially released the notification to fill the vacancies of 01 Junior Research Fellow Posts. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B.E./B. Tech, M.E./M. Tech in Computer Science Engineering can apply for the IIT Tirupati Jobs 2026. The interested applicants can apply in online mode. Here we have mentioned the ...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "25-12-2026",
+        "found_date": "11-12-2026"
+      },
+      "category": "General",
+      "skills": [],
+      "scraped_at": "2026-12-14T10:57:18.775461",
+      "links": [],
+      "job_title": "IIT Tirupati Jobs 2026 - Apply Online for Junior Research Fellow Posts",
+      "valid_through": "25-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/iit-tirupati-jobs-2026-apply-online-for-junior-research-fellow-posts/45927",
+      "last_verified": "2026-12-14T10:57:18.775461",
+      "status": "expired",
+      "verification_status": "expired"
+    },
+    {
       "id": "a158a864510145f5810561a570a448c9",
       "title": "IIT Kanpur Recruitment 2026 - Apply Online for Project Engineer Posts",
       "url": "https://allgovernmentjobs.in/iit-kanpur-recruitment-2026-apply-online-for-project-engineer-posts/45921",
@@ -16788,6 +16796,52 @@
           "url": "https://allgovernmentjobs.in/cuk-notification-2026-walk-in-interview-for-junior-engineer-posts/45907"
         }
       ]
+    },
+    {
+      "id": "b1281e92e71cf1ef52478a636cf5b4e8",
+      "title": "IIT Kharagpur Jobs 2026 - Apply Online for Junior Research Fellow Posts",
+      "url": "https://allgovernmentjobs.in/iit-kharagpur-jobs-2026-apply-online-for-junior-research-fellow-posts/45881",
+      "source": "allgovernmentjobs.in",
+      "description": "The Indian Institute of Technology Kharagpur (IIT Kharagpur) has officially released the notification to fill the vacancies of 01 Junior Research Fellow post. Interested and eligibile candidates can use this opportunity to apply for these posts before the last date of application. Candidates who have completed their B. Pharm, B.E./B. Tech, or M.Sc. can apply for the IIT Kharagpur Jobs 2026 . The interested applicants can apply in online. Here we have mentioned the education details, age limit...",
+      "pdf_link": null,
+      "important_dates": {
+        "last_date": "25-12-2026",
+        "found_date": "11-12-2026"
+      },
+      "category": "General",
+      "skills": [],
+      "scraped_at": "2026-12-11T12:15:05.475046",
+      "links": [],
+      "job_title": "IIT Kharagpur Jobs 2026 - Apply Online for Junior Research Fellow Posts",
+      "valid_through": "25-12-2026",
+      "organization": null,
+      "department": null,
+      "recruitment_board": null,
+      "location": null,
+      "state": null,
+      "district": null,
+      "vacancies": null,
+      "advertisement_no": null,
+      "qualification": null,
+      "minimum_qualification": null,
+      "age_limit": null,
+      "age_min": null,
+      "age_max": null,
+      "age_relaxation": null,
+      "salary": null,
+      "pay_scale": null,
+      "application_fee": null,
+      "selection_process": null,
+      "employment_type": null,
+      "official_notification_url": null,
+      "official_application_url": null,
+      "official_website": null,
+      "description_summary": null,
+      "published_date": null,
+      "original_source_url": "https://allgovernmentjobs.in/iit-kharagpur-jobs-2026-apply-online-for-junior-research-fellow-posts/45881",
+      "last_verified": "2026-12-11T12:15:05.475046",
+      "status": "expired",
+      "verification_status": "expired"
     },
     {
       "id": "69156f2d75c24621f7ab6f5848c37aa5",
