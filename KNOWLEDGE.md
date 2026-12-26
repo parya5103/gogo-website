@@ -235,3 +235,13 @@ secrets here by design. Last updated: 2026-12-17 (28-day GSC baseline, Sarkari d
 - Central SEO regression tests should assert the invariant `sitemap membership === robots is indexable` for every hub, rather than hardcoding which hubs qualify on a given day.
 
 - Central PikaNews sync verified 2026-11-27: rerun of sync workflow run `45942749653` (job `140354383956`) completed successfully after upstream PR #97. Central main commit is `ab6f195c2bc91d0073a29e868067c96c49fcb65f`; central `pikanews/sitemap.xml` blob `cdf0d3a1072237693c2f4d515fc0291a879652bc` exactly matches upstream `PikaNews/frontend/sitemap.xml`. The 12-URL sitemap excludes Latest, Business and Sports while those pages are noindex; indexable hubs are Hollywood, Entertainment, Technology, World and Science. GitHub Pages build/deployment run `45953496377` completed successfully.
+
+
+## 2026-12-26 — canonical game guides and product-sync hardening
+
+- Arrow Out upstream PR #77 merged as `19616373`; Crystal Quest upstream PR #53 merged as `d98915f`. Both product source repositories now own their `strategy.html` pages so the central `rsync --delete` sync cannot remove them.
+- Product game navigation links directly to the canonical `/guide/` routes. Legacy Arrow Out `about.html` and Crystal Quest `guide.html` remain noindex compatibility aliases with canonical social/structured-data URLs.
+- Offline guide navigation is preserved: Arrow Out service-worker/display cache is `v52`; Crystal Quest cache is `cq-v27`. Both precache the canonical guide and strategy page while retaining their legacy aliases.
+- Strategy-page FAQ structured data now matches the visible FAQ questions and answers; regression tests enforce that match.
+- Root sitemap `REQUIRED` now includes both strategy URLs as well as both canonical guide URLs. Their `lastmod` values were updated to 2026-12-26 after the content/link changes.
+- The source-repository CI suites passed for both products, including full game regression, SEO/internal-link, PWA/launch-readiness and security checks. Central copies are synced in this PR; the normal daily product-sync workflow remains unchanged.
