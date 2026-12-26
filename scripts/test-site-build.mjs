@@ -59,3 +59,13 @@ for (const path of ['arrowout/index.html','crystalquest/index.html','sarkari-sar
   await stat(root + '/' + path);
 }
 console.log('PASS: prerendered homepage, game-guide discovery links and protected deployment assets verified.');
+
+for (const path of ['pikanews/business.html','pikanews/entertainment.html','pikanews/science.html','ai/index.html']) {
+  const page = await readFile(root + '/' + path, 'utf8');
+  assert.match(page, /<meta name="robots" content="noindex,follow">/, path + ' is an automated feed hub and must remain out of search until it has substantial original editorial value');
+  assert.doesNotMatch(page, /data-ads-eligible="true"|adsbygoogle\.js\?client=/, path + ' must not be monetized as an automated feed page');
+}
+for (const path of ['pikanews/business.html','pikanews/entertainment.html','pikanews/science.html']) {
+  assert.doesNotMatch(await readFile(root + '/pikanews/sitemap.xml', 'utf8'), new RegExp('https://gogocompany\\.in/' + path.replace(/[.*+?^${}()|[\\]\\]/g, '\\$&')), path + ' must not be submitted in the PikaNews sitemap while noindexed');
+}
+assert.doesNotMatch(await readFile(root + '/sitemap.xml', 'utf8'), /https:\/\/gogocompany\.in\/ai\//, 'automated AI news feed must not be submitted in the main sitemap while noindexed');
