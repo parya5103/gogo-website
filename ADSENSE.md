@@ -44,9 +44,9 @@ Rules:
 
 ## 3. Owner dashboard actions (require AdSense account access)
 
-Last recorded owner-reported status: **Rejected — Low value content** (2026-12-06). The owner is preparing another application; confirm the live status in AdSense → Sites before submission. The current code still has `cmpReady: false`, so all website ad requests remain disabled for every visitor. Do not change consent or serving flags just to force ads to appear.
+Owner-reported status: **site review submitted** (2026-12-26). Do not submit duplicate review requests or change serving/consent gates while Google is reviewing. Check AdSense → Sites and Policy centre for Google's actual status and any page-level actions; submission itself is not approval. The current code still has `cmpReady: false`, so all website ad requests remain disabled for every visitor. Do not change consent or serving flags just to force ads to appear.
 
-1. In AdSense → Sites, confirm the rejection is still "Low value content". After the fixes are live, review the entire site and only then submit a new review when the owner explicitly decides to do so. Ads serve only after Google approves the site; empty placements before approval are expected.
+1. In AdSense → Sites, monitor the submitted review and read any new status or issue details. Do not send another review request unless Google asks for one. Ads serve only after Google approves the site; empty placements before approval are expected.
 2. Privacy & messaging: enable Google's built-in consent messaging for EEA/UK (this is a Google-certified CMP; it requires no extra site code). Verify the consent message preview.
 3. Keep `cmpReady: false` while the site is rejected or while the certified CMP is not live and verified. Only after approval and a verified consent configuration should the owner consider changing the flag in all three product ad configs. Keep the per-page `data-ads-eligible` gate intact.
 4. After approval, start with conservative in-page formats only. Do not enable anchors, vignettes or other intrusive formats during the first review period. Use the dashboard previews and verify that ads never appear on excluded pages.
