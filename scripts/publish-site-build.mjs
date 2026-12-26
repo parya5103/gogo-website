@@ -5,7 +5,7 @@ import { join, resolve } from 'node:path';
 
 const root = process.cwd();
 const output = resolve(root, '.site-build');
-const protectedFiles = ['CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js'];
+const protectedFiles = ['ads.txt','CNAME','robots.txt','sitemap.xml','firebase-messaging-sw.js','assets/js/gogo-account.js','assets/js/gogo-notifications.min.js'];
 const protectedDirs = ['arrowout','crystalquest','sarkari-sarthi','pikanews'];
 async function digest(path) {
   try { return createHash('sha256').update(await readFile(join(root,path))).digest('hex'); }
