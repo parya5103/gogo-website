@@ -3,6 +3,7 @@
 This file applies to work in parya5103/gogo-website.
 
 ## Repository architecture
+- Read `knowledge.md` for the latest dated SEO, Search Console, deployment and product-sync snapshot before making status claims. After substantial SEO or deployment work, update that dated snapshot with exact source windows, workflow IDs and merge/deploy evidence; retain older dated entries as history.
 - Keep the root homepage on its existing React + Vite + static-site-generation architecture. Do not replace it with a different framework for routine visual changes.
 - Current build toolchain: Node.js 24.12.0+, Vite 8.4.1 with Rolldown code splitting, esbuild 0.28.2, Firebase 13.4.0 and `@firebase/rules-unit-testing` 6.0.0. Keep package-lock.json synchronized and validate it with `npm ci`.
 - Preserve the public product routes: /arrowout/, /crystalquest/, /sarkari-sarthi/, /pikanews/, /gta6/, and the /ai/ intelligence hub.
