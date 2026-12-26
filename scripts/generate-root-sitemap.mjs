@@ -15,7 +15,8 @@ const REQUIRED = [
   "/", "/about/", "/contact/", "/privacy-policy/", "/terms-and-conditions/",
   "/disclaimer/", "/free-online-games/", "/gta6/", "/arrowout/",
   "/crystalquest/", "/sarkari-sarthi/", "/ai/",
-  "/arrowout/guide/", "/crystalquest/guide/"
+  "/arrowout/guide/", "/arrowout/strategy.html",
+  "/crystalquest/guide/", "/crystalquest/strategy.html"
 ];
 
 function fileForPath(path) {
