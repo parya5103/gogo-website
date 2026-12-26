@@ -132,9 +132,9 @@ check('About page targets company-story intent instead of leading with the brand
   const about = read('about/index.html');
   assert.equal(titleOf(about), 'Our Story &amp; Products | GoGo Company',
     'About title should lead with story intent and place the brand at the end');
-  assert.match(about, /<h1>Our Story &amp; Products<\\/h1>/,
+  assert.ok(about.includes('<h1>Our Story &amp; Products</h1>'),
     'About H1 should describe the page purpose, not repeat the company-name query');
-  assert.match(about, /<meta name="description" content="Meet the independent Indian digital studio founded in Indore\\./,
+  assert.ok(about.includes('content="Meet the independent Indian digital studio founded in Indore.'),
     'About description should explain the story/product intent');
 });
 
