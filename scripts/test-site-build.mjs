@@ -40,7 +40,7 @@ for (const path of ['about/index.html','contact/index.html','disclaimer/index.ht
   assert.ok(!page.includes('adsbygoogle.js?client='), path + ' must not load AdSense directly and bypass the consent gate');
 }
 const aboutPage = await readFile(root + '/about/index.html', 'utf8');
-assert.match(aboutPage, /<title>Our Story &amp; Products \| About Us<\/title>/, 'About page title is distinct from the homepage brand title');
+assert.match(aboutPage, /<title>About GoGo Company India \\| Our Story &amp; Products<\\/title>/, 'About page title is distinct from the homepage brand title');
 assert.match(aboutPage, /Discover GoGo Company, an independent digital products studio in Indore, India/, 'About page snippet targets company-story intent');
 assert.ok(aboutPage.includes('assets/js/ads.js'), 'about page uses the guarded central ad loader for its reserved slot');
 
