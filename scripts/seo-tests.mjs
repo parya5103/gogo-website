@@ -130,12 +130,12 @@ for (const [page, expectedCanonical, isIndexable] of ownedPages) {
 
 check('About page targets company-story intent instead of leading with the brand query', () => {
   const about = read('about/index.html');
-  assert.equal(titleOf(about), 'Our Story &amp; Products | GoGo Company',
+  assert(titleOf(about) === 'Our Story &amp; Products | GoGo Company',
     'About title should lead with story intent and place the brand at the end');
-  assert.ok(about.includes('<h1>Our Story &amp; Products</h1>'),
+  assert(about.includes('<h1>Our Story &amp; Products</h1>'),
     'About H1 should describe the page purpose, not repeat the company-name query');
-  assert.ok(about.includes('content="Meet the independent Indian digital studio founded in Indore.'),
-    'About description should explain the story/product intent');
+  assert(about.includes('content="Meet the independent Indian digital studio founded by Pratik Arya in Indore.'),
+    'About description should explain the story/product intent and retain verified founder context');
 });
 
 check('SEO post-sync metadata upsert removes duplicate tags on product landing pages', () => {
