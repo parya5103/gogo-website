@@ -230,6 +230,7 @@ jobs:
 
       - name: Send GoGo Central notification for newly published PikaNews articles
         if: steps.publish.outputs.changed == 'true' && success()
+        continue-on-error: true
         env:
           CENTRAL_API: https://gogo-central-backend.onrender.com
         run: |
