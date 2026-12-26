@@ -5,7 +5,7 @@ const root = process.cwd();
 const html = await readFile(root + '/index.html','utf8');
 assert.match(html, /GoGo Company: Browser Games, AI &amp; Digital Media/, 'homepage has a descriptive SSR SEO heading');
 assert.match(html, /<title>GoGo Company India \| Browser Games, AI & Digital Media<\/title>/, 'homepage title clearly identifies the Indian brand');
-assert.match(html, /GoGo Company is an independent Indian digital products organization/, 'homepage description disambiguates the brand');
+assert.match(html, /Official website of GoGo Company India/, 'homepage description clearly identifies the brand');
 assert.match(html, /href="\/arrowout\//, 'Arrow Out link is crawlable');
 assert.match(html, /href="\/crystalquest\//, 'Crystal Quest link is crawlable');
 assert.match(html, /href="\/sarkari-sarthi\//, 'Sarkari Sarthi link is crawlable');
@@ -40,6 +40,8 @@ for (const path of ['about/index.html','contact/index.html','disclaimer/index.ht
   assert.ok(!page.includes('adsbygoogle.js?client='), path + ' must not load AdSense directly and bypass the consent gate');
 }
 const aboutPage = await readFile(root + '/about/index.html', 'utf8');
+assert.match(aboutPage, /<title>About GoGo Company India \| Our Story &amp; Products<\/title>/, 'About page title is distinct from the homepage brand title');
+assert.match(aboutPage, /Meet GoGo Company, founded by Pratik Arya in Indore, India/, 'About page snippet targets company-story intent');
 assert.ok(aboutPage.includes('assets/js/ads.js'), 'about page uses the guarded central ad loader for its reserved slot');
 
 const pikanews = await readFile(root + '/pikanews/index.html','utf8');
