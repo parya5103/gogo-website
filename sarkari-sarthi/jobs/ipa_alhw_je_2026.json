@@ -1,0 +1,62 @@
+{
+  "id": "ipa_alhw_je_2026",
+  "title": "Junior Engineer (Civil & Mechanical) — Andaman Lakshadweep Harbour Works",
+  "organization": "Andaman Lakshadweep Harbour Works (ALHW)",
+  "department": "Ministry of Ports, Shipping & Waterways",
+  "recruitment_board": "Indian Ports Association (IPA)",
+  "category": "Engineering",
+  "location": {
+    "addressCountry": "IN",
+    "addressRegion": "Andaman and Nicobar Islands and Lakshadweep Islands"
+  },
+  "vacancies": "28",
+  "advertisement_no": "2026/ALHW/01",
+  "qualification": "Junior Engineer (Civil): Diploma in Civil Engineering from a recognized institution. Junior Engineer (Mechanical): Diploma in Mechanical Engineering from a recognized institution. Higher qualifications in the same discipline (B.E./B.Tech. or M.E./M.Tech.) are also eligible, subject to the official notice.",
+  "age_limit": "Maximum 30 years as stated in the official advertisement.",
+  "salary": "Pay Level 6: Rs. 35,400–1,12,400.",
+  "application_fee": "Unreserved: Rs. 400; OBC/EWS: Rs. 300; SC/ST/Women/PwBD: no fee.",
+  "selection_process": "Online computer-based test (CBT) followed by document verification.",
+  "description": "Indian Ports Association (IPA), on behalf of Andaman Lakshadweep Harbour Works (ALHW) under the Ministry of Ports, Shipping & Waterways, invites applications for 28 permanent Junior Engineer posts: 20 Civil and 8 Mechanical. The official advertisement specifies a diploma in the relevant engineering discipline from a recognized institution; higher qualifications in the same discipline are also eligible. Maximum age is 30 years. Pay Level 6 is Rs. 35,400–1,12,400. Selection is through an online computer-based test followed by document verification. The official IPA careers page confirms the application deadline as 7 January 2027 and links to the IPA online application portal. Applicants should read the official notice and verify eligibility, age relaxation, fees and instructions before submitting.",
+  "description_complete": true,
+  "important_dates": {
+    "found_date": "27-11-2026",
+    "application_start_date": "07-12-2026",
+    "last_date": "07-01-2027"
+  },
+  "published_date": "27-11-2026",
+  "official_notification_url": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf",
+  "official_website": "https://ipa.org.in/",
+  "official_application_url": "https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts",
+  "source": "ipa.org.in",
+  "url": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf",
+  "original_source_url": "https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts",
+  "links": [
+    "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf",
+    "https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts",
+    "https://jobapply.in/IPA2026ALHW/"
+  ],
+  "source_refs": [
+    {
+      "source": "ipa.org.in",
+      "url": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf"
+    }
+  ],
+  "scraped_at": "2026-12-26T00:00:00+05:30",
+  "last_verified": "2026-12-26T00:00:00+05:30",
+  "manual_verified": true,
+  "manual_verification_note": "Fields checked against the official IPA advertisement dated 27 November 2026, the official IPA recruitment detail page, and the linked IPA-2026 online application portal. The application portal identifies Advertisement No. 2026/ALHW/01 and confirms the 07-Jan-2027 deadline. The direct portal is stored separately as an application_portal_url; the official_application_url remains the IPA-owned recruitment detail page.",
+  "employment_type": "OTHER",
+  "application_portal_url": "https://jobapply.in/IPA2026ALHW/",
+  "job_title": "Junior Engineer (Civil & Mechanical) — Andaman Lakshadweep Harbour Works",
+  "valid_through": "07-01-2027",
+  "state": null,
+  "district": null,
+  "minimum_qualification": null,
+  "age_min": null,
+  "age_max": null,
+  "age_relaxation": null,
+  "pay_scale": null,
+  "description_summary": null,
+  "status": "active",
+  "verification_status": "official_verified"
+}
