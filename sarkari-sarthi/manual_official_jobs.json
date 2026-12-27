@@ -48,7 +48,8 @@
       "manual_verified": true,
       "manual_verification_note": "Fields checked against the official IPA advertisement dated 27 November 2026, the official IPA recruitment detail page, and the linked IPA-2026 online application portal. The application portal identifies Advertisement No. 2026/ALHW/01 and confirms the 07-Jan-2027 deadline. The direct portal is stored separately as an application_portal_url; the official_application_url remains the IPA-owned recruitment detail page.",
       "employment_type": "OTHER",
-      "application_portal_url": "https://jobapply.in/IPA2026ALHW/"
+      "application_portal_url": "https://jobapply.in/IPA2026ALHW/",
+      "employment_type_label": "Permanent (Group B, Non-Gazetted)"
     }
   ]
 }
